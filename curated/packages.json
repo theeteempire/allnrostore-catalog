@@ -15,7 +15,11 @@
       "target": "sdmc:/switch/abreloaded",
       "icon": "https://github.com/githubuser77777.png?size=200",
       "source": "Curated",
-      "category": "other"
+      "category": "other",
+      "stars": 3,
+      "activity_score": 74,
+      "downloads": 91,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "akira",
@@ -33,7 +37,11 @@
       "icon": "https://github.com/chiaki-ng.png?size=200",
       "size": 23195068,
       "source": "Curated",
-      "category": "network"
+      "category": "network",
+      "stars": 17,
+      "activity_score": 75,
+      "downloads": 31,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "bad-apple-switch",
@@ -50,7 +58,11 @@
       "target": "sdmc:/switch",
       "icon": "https://github.com/souldbminerr.png?size=200",
       "source": "Curated",
-      "category": "media"
+      "category": "media",
+      "stars": 4,
+      "activity_score": 77,
+      "downloads": 201,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "BeatsaberNS2",
@@ -84,7 +96,11 @@
       "target": "sdmc:/switch/blacklist-tool",
       "icon": "https://github.com/s8n.png?size=200",
       "source": "Curated",
-      "category": "system"
+      "category": "system",
+      "stars": 75,
+      "activity_score": 90,
+      "downloads": 573,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "brewstore",
@@ -101,7 +117,11 @@
       "target": "sdmc:/switch",
       "icon": "https://github.com/HerXayah.png?size=200",
       "source": "Curated",
-      "category": "system"
+      "category": "system",
+      "stars": 28,
+      "activity_score": 85,
+      "downloads": 375,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "cemu-switch2",
@@ -118,7 +138,11 @@
       "target": "sdmc:/switch/cemu-nx2",
       "icon": "https://github.com/TheAJLive.png?size=200",
       "source": "Curated",
-      "category": "emulator"
+      "category": "emulator",
+      "stars": 30,
+      "activity_score": 85,
+      "downloads": 370,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "Checkpoint-hen",
@@ -135,7 +159,11 @@
       "target": "sdmc:/switch/checkpoint",
       "icon": "https://github.com/wowilookgood.png?size=200",
       "source": "Curated",
-      "category": "system"
+      "category": "system",
+      "stars": 16,
+      "activity_score": 87,
+      "downloads": 1094,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "chromium-nx2",
@@ -152,7 +180,11 @@
       "target": "sdmc:/switch/chromium-nx",
       "icon": "https://github.com/shodowlo.png?size=200",
       "source": "Curated",
-      "category": "network"
+      "category": "network",
+      "stars": 103,
+      "activity_score": 90,
+      "downloads": 429,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "dekopon-v0.9.1",
@@ -169,7 +201,11 @@
       "target": "sdmc:/switch",
       "icon": "https://github.com/Olmectron.png?size=200",
       "source": "Curated",
-      "category": "other"
+      "category": "other",
+      "stars": 9,
+      "activity_score": 78,
+      "downloads": 121,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "devilutionx",
@@ -186,7 +222,11 @@
       "target": "sdmc:/switch",
       "icon": "https://github.com/Cerebral-Context.png?size=200",
       "source": "Curated",
-      "category": "ports"
+      "category": "ports",
+      "stars": 1,
+      "activity_score": 66,
+      "downloads": 14,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "dkc2",
@@ -204,7 +244,11 @@
       "icon": "https://github.com/souldbminerr.png?size=200",
       "size": 15755714,
       "source": "Curated",
-      "category": "ports"
+      "category": "ports",
+      "stars": 5,
+      "activity_score": 69,
+      "downloads": 15,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "dkc3",
@@ -223,7 +267,11 @@
       "source": "Curated",
       "size": 13054303,
       "published": 1795909084,
-      "category": "ports"
+      "category": "ports",
+      "stars": 7,
+      "activity_score": 65,
+      "downloads": 3,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "dolphin",
@@ -240,7 +288,11 @@
       "target": "sdmc:/switch/dolphin",
       "icon": "https://github.com/MegaCadeDev.png?size=200",
       "source": "Curated",
-      "category": "emulator"
+      "category": "emulator",
+      "stars": 22,
+      "activity_score": 84,
+      "downloads": 367,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "Donut",
@@ -257,7 +309,11 @@
       "target": "sdmc:/switch",
       "icon": "https://github.com/Rix565.png?size=200",
       "source": "Curated",
-      "category": "other"
+      "category": "other",
+      "stars": 4,
+      "activity_score": 75,
+      "downloads": 116,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "doom",
@@ -274,7 +330,11 @@
       "target": "sdmc:/switch/chocolate-doom",
       "icon": "https://github.com/kurumuz.png?size=200",
       "source": "Curated",
-      "category": "ports"
+      "category": "ports",
+      "stars": 2,
+      "activity_score": 69,
+      "downloads": 28,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "dusklight",
@@ -291,7 +351,11 @@
       "marker": "sdmc:/brewstore/apps/dusklight/dusklight.nro",
       "icon": "https://github.com/wowilookgood.png?size=200",
       "source": "Curated",
-      "category": "ports"
+      "category": "ports",
+      "stars": 11,
+      "activity_score": 82,
+      "downloads": 418,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "eden-switch2",
@@ -308,7 +372,11 @@
       "target": "sdmc:/switch/eden-nx2",
       "icon": "https://github.com/davidkalil10.png?size=200",
       "source": "Curated",
-      "category": "emulator"
+      "category": "emulator",
+      "stars": 33,
+      "activity_score": 84,
+      "downloads": 300,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "game-vault",
@@ -325,7 +393,11 @@
       "target": "sdmc:/switch/game-vault",
       "icon": "https://github.com/flex36ty.png?size=200",
       "source": "Curated",
-      "category": "system"
+      "category": "system",
+      "stars": 66,
+      "activity_score": 88,
+      "downloads": 451,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "green-nx-switch2",
@@ -342,7 +414,11 @@
       "target": "sdmc:/switch/green-nx",
       "icon": "https://github.com/davidkalil10.png?size=200",
       "source": "Curated",
-      "category": "other"
+      "category": "other",
+      "stars": 6,
+      "activity_score": 75,
+      "downloads": 87,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "InternalSpeaker",
@@ -359,7 +435,11 @@
       "target": "sdmc:/switch/internalspeaker",
       "icon": "https://github.com/souldbminerr.png?size=200",
       "source": "Curated",
-      "category": "system"
+      "category": "system",
+      "stars": 2,
+      "activity_score": 75,
+      "downloads": 163,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "iz2s-cheese",
@@ -377,7 +457,11 @@
       "icon": "https://github.com/byizmysh.png?size=200",
       "size": 1279419,
       "source": "Curated",
-      "category": "system"
+      "category": "system",
+      "stars": 14,
+      "activity_score": 77,
+      "downloads": 65,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "IZtwiNS2-0.11.0",
@@ -394,7 +478,11 @@
       "target": "sdmc:/switch",
       "icon": "https://github.com/byizmysh.png?size=200",
       "source": "Curated",
-      "category": "system"
+      "category": "system",
+      "stars": 3,
+      "activity_score": 68,
+      "downloads": 16,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "kaidump",
@@ -413,7 +501,11 @@
       "source": "Curated",
       "size": 19840553,
       "published": 1795909332,
-      "category": "system"
+      "category": "system",
+      "stars": 30,
+      "activity_score": 74,
+      "downloads": 13,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "KaiKart-0.4.1",
@@ -430,7 +522,11 @@
       "target": "sdmc:/switch/kaikart",
       "icon": "https://github.com/6rimson.png?size=200",
       "source": "Curated",
-      "category": "ports"
+      "category": "ports",
+      "stars": 13,
+      "activity_score": 75,
+      "downloads": 34,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "KaiPlayer",
@@ -448,7 +544,11 @@
       "icon": "https://github.com/mizuiroame.png?size=200",
       "size": 20901681,
       "source": "Curated",
-      "category": "media"
+      "category": "media",
+      "stars": 11,
+      "activity_score": 73,
+      "downloads": 26,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "KaiRadio",
@@ -465,7 +565,11 @@
       "target": "sdmc:/switch/kairadio",
       "icon": "https://github.com/mizuiroame.png?size=200",
       "source": "Curated",
-      "category": "media"
+      "category": "media",
+      "stars": 3,
+      "activity_score": 72,
+      "downloads": 48,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "KaiReader",
@@ -483,7 +587,11 @@
       "icon": "https://github.com/mizuiroame.png?size=200",
       "size": 27298530,
       "source": "Curated",
-      "category": "media"
+      "category": "media",
+      "stars": 5,
+      "activity_score": 70,
+      "downloads": 17,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "KaiTube-beta0.0.2",
@@ -517,7 +625,11 @@
       "target": "sdmc:/switch/kaivideo",
       "icon": "https://github.com/mizuiroame.png?size=200",
       "source": "Curated",
-      "category": "media"
+      "category": "media",
+      "stars": 10,
+      "activity_score": 75,
+      "downloads": 44,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "kaizhar-2126.2-kaizhar3",
@@ -534,7 +646,11 @@
       "target": "sdmc:/switch",
       "icon": "https://github.com/wowilookgood.png?size=200",
       "source": "Curated",
-      "category": "ports"
+      "category": "ports",
+      "stars": 21,
+      "activity_score": 82,
+      "downloads": 199,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "lswtcs-sx2",
@@ -551,7 +667,11 @@
       "target": "sdmc:/switch/lswtcs-sx2",
       "icon": "https://github.com/AlvaroEPena.png?size=200",
       "source": "Curated",
-      "category": "ports"
+      "category": "ports",
+      "stars": 1,
+      "activity_score": 66,
+      "downloads": 13,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "melee-switch2-port",
@@ -570,7 +690,11 @@
       "source": "Curated",
       "size": 32981852,
       "published": 1795886828,
-      "category": "ports"
+      "category": "ports",
+      "stars": 6,
+      "activity_score": 66,
+      "downloads": 6,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "mgba",
@@ -587,7 +711,11 @@
       "target": "sdmc:/switch/mgba-catalog",
       "icon": "https://github.com/jackspence7.png?size=200",
       "source": "Curated",
-      "category": "emulator"
+      "category": "emulator",
+      "stars": 6,
+      "activity_score": 78,
+      "downloads": 185,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "Moader",
@@ -605,7 +733,11 @@
       "icon": "https://github.com/H644b.png?size=200",
       "size": 3073629,
       "source": "Curated",
-      "category": "system"
+      "category": "system",
+      "stars": 11,
+      "activity_score": 73,
+      "downloads": 29,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "nces-switch2",
@@ -622,7 +754,11 @@
       "target": "sdmc:/switch",
       "icon": "https://github.com/PennyLoafer5.png?size=200",
       "source": "Curated",
-      "category": "emulator"
+      "category": "emulator",
+      "stars": 4,
+      "activity_score": 73,
+      "downloads": 66,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "netsurf-switch2",
@@ -639,7 +775,11 @@
       "target": "sdmc:/switch/netsurf",
       "icon": "https://github.com/davidkalil10.png?size=200",
       "source": "Curated",
-      "category": "network"
+      "category": "network",
+      "stars": 1,
+      "activity_score": 68,
+      "downloads": 30,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "NFSHP2-Switch2",
@@ -656,7 +796,11 @@
       "target": "sdmc:/switch/NFSHP2-Switch2",
       "icon": "https://github.com/HDErick.png?size=200",
       "source": "Curated",
-      "category": "ports"
+      "category": "ports",
+      "stars": 3,
+      "activity_score": 71,
+      "downloads": 40,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "nhse",
@@ -673,7 +817,11 @@
       "target": "sdmc:/switch/nhse",
       "icon": "https://github.com/sh00kapic.png?size=200",
       "source": "Curated",
-      "category": "system"
+      "category": "system",
+      "stars": 7,
+      "activity_score": 71,
+      "downloads": 21,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "ns2-fwftp",
@@ -690,7 +838,11 @@
       "target": "sdmc:/switch",
       "icon": "https://github.com/onijuiku-rgb.png?size=200",
       "source": "Curated",
-      "category": "network"
+      "category": "network",
+      "stars": 5,
+      "activity_score": 75,
+      "downloads": 92,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "nx2-brerun",
@@ -707,7 +859,11 @@
       "target": "sdmc:/switch/nx2-brerun",
       "icon": "https://github.com/byizmysh.png?size=200",
       "source": "Curated",
-      "category": "ports"
+      "category": "ports",
+      "stars": 24,
+      "activity_score": 80,
+      "downloads": 115,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "nx2-torrent-player",
@@ -724,7 +880,11 @@
       "target": "sdmc:/switch/torrent",
       "icon": "https://github.com/shodowlo.png?size=200",
       "source": "Curated",
-      "category": "media"
+      "category": "media",
+      "stars": 42,
+      "activity_score": 80,
+      "downloads": 72,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "nxengine",
@@ -741,7 +901,11 @@
       "target": "sdmc:/switch/nxengine",
       "icon": "https://github.com/ya-v-ia.png?size=200",
       "source": "Curated",
-      "category": "ports"
+      "category": "ports",
+      "stars": 1,
+      "activity_score": 70,
+      "downloads": 46,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "NXGallery-hen",
@@ -758,7 +922,11 @@
       "target": "sdmc:/switch/nxgallery",
       "icon": "https://github.com/wowilookgood.png?size=200",
       "source": "Curated",
-      "category": "media"
+      "category": "media",
+      "stars": 8,
+      "activity_score": 80,
+      "downloads": 280,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "openrct2",
@@ -775,7 +943,11 @@
       "target": "sdmc:/switch/openrct2",
       "icon": "https://github.com/souldbminerr.png?size=200",
       "source": "Curated",
-      "category": "ports"
+      "category": "ports",
+      "stars": 5,
+      "activity_score": 75,
+      "downloads": 75,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "ouncemtp",
@@ -792,7 +964,11 @@
       "target": "sdmc:/switch/ouncemtp",
       "icon": "https://github.com/venustrikes.png?size=200",
       "source": "Curated",
-      "category": "network"
+      "category": "network",
+      "stars": 17,
+      "activity_score": 85,
+      "downloads": 586,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "PKForge",
@@ -811,7 +987,11 @@
       "source": "Curated",
       "size": 69384189,
       "published": 1795551125,
-      "category": "system"
+      "category": "system",
+      "stars": 2,
+      "activity_score": 64,
+      "downloads": 5,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "PKSM-hen",
@@ -828,7 +1008,11 @@
       "target": "sdmc:/switch/PKSM",
       "icon": "https://github.com/wowilookgood.png?size=200",
       "source": "Curated",
-      "category": "system"
+      "category": "system",
+      "stars": 5,
+      "activity_score": 79,
+      "downloads": 263,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "PPSSPP-switch2",
@@ -845,7 +1029,11 @@
       "target": "sdmc:/switch/ppsspp",
       "icon": "https://github.com/davidkalil10.png?size=200",
       "source": "Curated",
-      "category": "emulator"
+      "category": "emulator",
+      "stars": 4,
+      "activity_score": 75,
+      "downloads": 124,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "psp2i",
@@ -863,7 +1051,11 @@
       "icon": "https://github.com/Prlxd.png?size=200",
       "size": 112237296,
       "source": "Curated",
-      "category": "emulator"
+      "category": "emulator",
+      "stars": 1,
+      "activity_score": 61,
+      "downloads": 3,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "punktfunk",
@@ -880,7 +1072,11 @@
       "target": "sdmc:/switch/punktfunk",
       "icon": "https://github.com/d0vere.png?size=200",
       "source": "Curated",
-      "category": "network"
+      "category": "network",
+      "stars": 2,
+      "activity_score": 70,
+      "downloads": 39,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "stremnx2",
@@ -897,7 +1093,11 @@
       "target": "sdmc:/switch/stremnx2",
       "icon": "https://github.com/davidkalil10.png?size=200",
       "source": "Curated",
-      "category": "network"
+      "category": "network",
+      "stars": 5,
+      "activity_score": 74,
+      "downloads": 63,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "super-moonlight",
@@ -914,7 +1114,11 @@
       "target": "sdmc:/switch/moonlight",
       "icon": "https://github.com/davidkalil10.png?size=200",
       "source": "Curated",
-      "category": "network"
+      "category": "network",
+      "stars": 19,
+      "activity_score": 79,
+      "downloads": 89,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "sw2nes",
@@ -932,7 +1136,11 @@
       "icon": "https://github.com/Rodpad.png?size=200",
       "size": 23191550,
       "source": "Curated",
-      "category": "emulator"
+      "category": "emulator",
+      "stars": 23,
+      "activity_score": 74,
+      "downloads": 20,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "sw2ps2",
@@ -950,7 +1158,11 @@
       "icon": "https://github.com/Rodpad.png?size=200",
       "size": 44723561,
       "source": "Curated",
-      "category": "emulator"
+      "category": "emulator",
+      "stars": 14,
+      "activity_score": 75,
+      "downloads": 37,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "sw2snes",
@@ -968,7 +1180,11 @@
       "icon": "https://github.com/Rodpad.png?size=200",
       "size": 22741740,
       "source": "Curated",
-      "category": "emulator"
+      "category": "emulator",
+      "stars": 4,
+      "activity_score": 69,
+      "downloads": 17,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "Switch2-HBmenu-Home",
@@ -986,7 +1202,11 @@
       "icon": "https://github.com/ImDella.png?size=200",
       "size": 12221731,
       "source": "Curated",
-      "category": "system"
+      "category": "system",
+      "stars": 8,
+      "activity_score": 71,
+      "downloads": 19,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "Switch_90DNS_tester",
@@ -1003,7 +1223,11 @@
       "target": "sdmc:/switch/90dns",
       "icon": "https://github.com/souldbminerr.png?size=200",
       "source": "Curated",
-      "category": "network"
+      "category": "network",
+      "stars": 6,
+      "activity_score": 83,
+      "downloads": 837,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "SwitchfinNX2",
@@ -1020,7 +1244,11 @@
       "target": "sdmc:/switch/SwitchfinNX2",
       "icon": "https://github.com/Lucaspec72.png?size=200",
       "source": "Curated",
-      "category": "media"
+      "category": "media",
+      "stars": 6,
+      "activity_score": 75,
+      "downloads": 76,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "SwitchNOW-switch2",
@@ -1037,7 +1265,11 @@
       "target": "sdmc:/switch/switch2now",
       "icon": "https://github.com/davidkalil10.png?size=200",
       "source": "Curated",
-      "category": "other"
+      "category": "other",
+      "stars": 5,
+      "activity_score": 75,
+      "downloads": 76,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "toronja-switch2",
@@ -1054,7 +1286,11 @@
       "target": "sdmc:/switch/toronja",
       "icon": "https://github.com/Olmectron.png?size=200",
       "source": "Curated",
-      "category": "other"
+      "category": "other",
+      "stars": 9,
+      "activity_score": 77,
+      "downloads": 86,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "uninstalled-ButtonBreakSwitch2",
@@ -1073,7 +1309,11 @@
       "source": "Curated",
       "size": 525828,
       "published": 1795901485,
-      "category": "other"
+      "category": "other",
+      "stars": 1,
+      "activity_score": 59,
+      "downloads": 1,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "uninstalled-LIGH_IS_GREEN",
@@ -1090,7 +1330,11 @@
       "marker": "sdmc:/uninstalled:LIGH_IS_GREEN",
       "icon": "https://github.com/elzerdodata.png?size=200",
       "source": "Curated",
-      "category": "ports"
+      "category": "ports",
+      "stars": 23,
+      "activity_score": 73,
+      "downloads": 246,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "uninstalled-melonds-nx2",
@@ -1126,7 +1370,11 @@
       "source": "Curated",
       "size": 2502180,
       "published": 1795065581,
-      "category": "other"
+      "category": "other",
+      "stars": 7,
+      "activity_score": 73,
+      "downloads": 32,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "uninstalled-ouncedash",
@@ -1143,7 +1391,11 @@
       "marker": "sdmc:/uninstalled:ouncedash",
       "icon": "https://github.com/Malev0.png?size=200",
       "source": "Curated",
-      "category": "system"
+      "category": "system",
+      "stars": 2,
+      "activity_score": 69,
+      "downloads": 27,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "uninstalled-switch2iptv",
@@ -1160,7 +1412,11 @@
       "marker": "sdmc:/uninstalled:switch2iptv",
       "icon": "https://github.com/davidkalil10.png?size=200",
       "source": "Curated",
-      "category": "media"
+      "category": "media",
+      "stars": 4,
+      "activity_score": 72,
+      "downloads": 54,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "uninstalled-touncehle",
@@ -1193,7 +1449,11 @@
       "target": "sdmc:/switch",
       "icon": "https://github.com/Lightmaxifrvr.png?size=200",
       "source": "Curated",
-      "category": "ports"
+      "category": "ports",
+      "stars": 3,
+      "activity_score": 75,
+      "downloads": 108,
+      "metrics_at": "2026-11-29T01:39:33Z"
     },
     {
       "name": "Vita3K-NX2",
@@ -1210,7 +1470,11 @@
       "target": "sdmc:/switch/vita3k",
       "icon": "https://github.com/NaGaa95.png?size=200",
       "source": "Curated",
-      "category": "emulator"
+      "category": "emulator",
+      "stars": 190,
+      "activity_score": 87,
+      "downloads": 165,
+      "metrics_at": "2026-11-29T01:39:33Z"
     }
   ]
 }
