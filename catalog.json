@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_version": "2.3.0",
-  "updated_at": "2026-11-29T19:54:28Z",
+  "updated_at": "2026-11-29T20:19:28Z",
   "count": 81,
   "categories": [
     {
@@ -118,7 +118,7 @@
       "name": "hbmenu-root",
       "title": "hbmenu (root, protected)",
       "author": "ouncebrew",
-      "description": "Protected root hbmenu.nro delivered inside the official kaiHEN 20261128.1 package. SW2 Store reports it for completeness only; do not overwrite or auto-update /hbmenu.nro from the store. Update it with the official kaiHEN release.",
+      "description": "Protected root hbmenu.nro from the official kaiHEN 20261128.1 package. HEN starts when a native game is opened with R held; the second launch onwards opens hbmenu. SW2 Store reports this only for completeness; do not overwrite or auto-update /hbmenu.nro. Update it with the official kaiHEN release.",
       "url": "https://github.com/ouncebrew/kaihen",
       "version": "20261128.1",
       "sha256": "4217fb0ba9d9f6e742c398f48ab870d8c315ed11f61526b419c2c0fb94234370",
@@ -268,7 +268,7 @@
       "name": "n-launcher",
       "title": "N Launcher",
       "author": "davidkalil10",
-      "description": "Switch 2 homebrew launcher. Installs the official n-launcher.nro; no game data or NUP files are included.",
+      "description": "Switch 2 homebrew launcher for user-supplied NUP backups. Press − (Folder) to pick a single .nup or a split 00/01 folder; the choice is saved in /switch/n-launcher/menu.cfg. L — App settings toggles Português/English. No game data, keys or NUP files are included; experimental with title-specific compatibility.",
       "url": "https://github.com/davidkalil10/n-launcher",
       "shortcut": true,
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/n-launcher.jpg",
@@ -1236,7 +1236,7 @@
       "name": "SwitchNOW-switch2",
       "title": "SwitchNOW-switch2",
       "author": "davidkalil10",
-      "description": "Native GeForce NOW client for Switch 2 homebrew, ported by davidkalil10 from Blade-Punisher's project. Requires a valid GeForce NOW account; availability, queues and session length depend on NVIDIA membership and region. v1.3.0: default NVIDIA login may fail; ABYA provider is the documented workaround. No games bundled.",
+      "description": "Native GeForce NOW client for Switch 2 homebrew, ported by davidkalil10 from Blade-Punisher's project. Requires a valid GeForce NOW account; availability, queues and session length depend on NVIDIA membership and region. v1.3.0 documents NVIDIA login failure, empty library, HTTP 403 ENTITLEMENT_FAILURE_STATUS and post-login freeze; selecting the ABYA provider is the verified workaround. Upstream fork has an unreleased video-viewport patch; no newer stable release.",
       "url": "https://github.com/davidkalil10/Switch2NOW",
       "version": "1.3.0",
       "release_tag": "v1.3.0",
