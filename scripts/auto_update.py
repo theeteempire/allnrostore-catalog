@@ -21,7 +21,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_catalog import build, validate, OUT  # noqa: E402
+from build_catalog import build, validate, OUT, CURATED, COMMUNITY  # noqa: E402
 
 API = "https://api.github.com"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
@@ -68,10 +68,39 @@ def normalize(tag: str) -> str:
     return tag[1:] if tag.startswith("v") else tag
 
 
+def sync_source_fields(updates: dict[str, dict]) -> set[str]:
+    """Write verified upstream changes back to curated/community source files.
+
+    catalog.json is a generated output. Leaving updates only in that file makes
+    `build_catalog.py --check` fail and lets the next build revert the versions.
+    """
+    applied: set[str] = set()
+    for folder in (CURATED, COMMUNITY):
+        if not folder.is_dir():
+            continue
+        for path in sorted(folder.glob("*.json")):
+            data = json.loads(path.read_text(encoding="utf-8"))
+            items = data.get("packages", []) if isinstance(data, dict) else data
+            dirty = False
+            for item in items:
+                name = str(item.get("name", ""))
+                if name in updates:
+                    item.update(updates[name])
+                    applied.add(name)
+                    dirty = True
+            if dirty:
+                path.write_text(
+                    json.dumps(data, ensure_ascii=False, indent=2) + "\n",
+                    encoding="utf-8", newline="\n",
+                )
+    return applied
+
+
 def main() -> int:
     catalog = json.loads(OUT.read_text(encoding="utf-8"))
     changed = []
     skipped = []
+    updates: dict[str, dict] = {}
 
     for package in catalog.get("packages", []):
         parts = repo_parts(str(package.get("url", "")))
@@ -118,7 +147,7 @@ def main() -> int:
             skipped.append((package.get("name"), "invalid SHA-256"))
             continue
 
-        package.update({
+        fields = {
             "version": normalize(tag)[:31],
             "release_tag": tag[:63],
             "asset": str(asset.get("name"))[:127],
@@ -128,8 +157,11 @@ def main() -> int:
             "published": int(dt.datetime.fromisoformat(
                 str(release.get("published_at", "1970-01-01T00:00:00Z")).replace("Z", "+00:00")
             ).timestamp()),
-        })
-        changed.append(package.get("name"))
+        }
+        package.update(fields)
+        name = str(package.get("name", ""))
+        updates[name] = fields
+        changed.append(name)
 
     errors = validate(catalog.get("packages", []))
     if errors:
@@ -137,8 +169,17 @@ def main() -> int:
         return 1
 
     if changed:
-        catalog["updated_at"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        catalog["count"] = len(catalog["packages"])
+        applied = sync_source_fields(updates)
+        missing = [name for name in changed if name not in applied]
+        if missing:
+            print(f"ERROR: updated packages missing from source files: {missing}", file=sys.stderr)
+            return 1
+        # Regenerate from the corrected source files so source and output agree.
+        catalog = build()
+        errors = validate(catalog.get("packages", []))
+        if errors:
+            print("\n".join(errors), file=sys.stderr)
+            return 1
         OUT.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n",
                        encoding="utf-8", newline="\n")
 

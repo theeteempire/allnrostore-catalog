@@ -1,0 +1,5 @@
+# Local verification artifacts (not catalog sources)
+catalog-*.json
+endpoint-*.json
+scripts/__pycache__/
+*.pyc
