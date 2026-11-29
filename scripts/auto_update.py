@@ -7,7 +7,7 @@ supported: archives are downloaded once, hashed, opened locally, and the exact
 NRO member is hashed separately. Nothing is trusted blind. Local-only entries
 are never auto-updated.
 
-Run by .github/workflows/auto-update.yml every 6 hours.
+Run by .github/workflows/auto-update.yml every hour.
 """
 from __future__ import annotations
 
