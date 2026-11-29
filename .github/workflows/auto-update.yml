@@ -2,7 +2,11 @@ name: Auto-update releases
 
 on:
   schedule:
+    # Three chances per hour; scripts/auto_update.py keeps one successful
+    # check every 55 minutes so extra attempts do not duplicate API work.
     - cron: "0 * * * *"
+    - cron: "20 * * * *"
+    - cron: "40 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -32,7 +36,7 @@ jobs:
         run: |
           git config user.name "sw2store-bot"
           git config user.email "sw2store-bot@users.noreply.github.com"
-          git add catalog.json curated community discovered
+          git add catalog.json curated community discovered auto_update_status.json
           if git diff --cached --quiet; then
             echo "No catalog changes."
           else

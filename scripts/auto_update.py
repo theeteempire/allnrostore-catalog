@@ -7,7 +7,9 @@ supported: archives are downloaded once, hashed, opened locally, and the exact
 NRO member is hashed separately. Nothing is trusted blind. Local-only entries
 are never auto-updated.
 
-Run by .github/workflows/auto-update.yml every hour.
+Run by .github/workflows/auto-update.yml at minutes 0/20/40 of each hour.
+The workflow keeps at most one successful check every 55 minutes; manual
+dispatches bypass that guard.
 """
 from __future__ import annotations
 
@@ -31,6 +33,10 @@ from build_catalog import (build, validate, OUT, CURATED, COMMUNITY,  # noqa: E4
 
 API = "https://api.github.com"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
+ROOT = Path(__file__).resolve().parent.parent
+STATUS = ROOT / "auto_update_status.json"
+MIN_INTERVAL_MINUTES = 55
+SCHEDULE_MINUTES = (0, 20, 40)
 
 
 def request(url: str) -> dict:
@@ -224,14 +230,90 @@ def sync_source_fields(updates: dict[str, dict]) -> set[str]:
     return applied
 
 
+def parse_timestamp(value: str) -> dt.datetime | None:
+    """Parse an ISO-8601 UTC timestamp; return None when unusable."""
+    try:
+        parsed = dt.datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except (TypeError, ValueError):
+        return None
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=dt.timezone.utc)
+    return parsed.astimezone(dt.timezone.utc)
+
+
+def last_success_time() -> dt.datetime | None:
+    """Read the last successful run from the generated status file."""
+    if not STATUS.is_file():
+        return None
+    try:
+        data = json.loads(STATUS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    if not isinstance(data, dict):
+        return None
+    return parse_timestamp(data.get("last_successful_run", ""))
+
+
+def force_run() -> bool:
+    """Manual dispatch and explicit local override bypass the interval guard."""
+    return (os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+            or os.environ.get("AUTO_UPDATE_FORCE") == "1")
+
+
+def guard(now_dt: dt.datetime) -> dict | None:
+    """Return a skip payload when a recent success makes this run redundant."""
+    if force_run():
+        return None
+    last = last_success_time()
+    if last is None:
+        return None
+    elapsed = (now_dt - last).total_seconds()
+    if elapsed < MIN_INTERVAL_MINUTES * 60:
+        return {
+            "skipped": "recent successful update",
+            "last_successful_run": last.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "next_eligible_at": (
+                last + dt.timedelta(minutes=MIN_INTERVAL_MINUTES)
+            ).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "minimum_interval_minutes": MIN_INTERVAL_MINUTES,
+        }
+    return None
+
+
+def write_status(now_dt: dt.datetime, catalog: dict, changed: list[str],
+                 metric_changed: list[str]) -> dict:
+    """Write the generated health/status file after a successful check."""
+    stamp = now_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    status = {
+        "last_successful_run": stamp,
+        "last_checked_at": stamp,
+        "catalog_sha256": hashlib.sha256(OUT.read_bytes()).hexdigest().lower(),
+        "package_count": len(catalog.get("packages", [])),
+        "updated_packages": changed,
+        "metrics_updated": metric_changed,
+        "trigger": os.environ.get("GITHUB_EVENT_NAME", "local"),
+        "schedule_minutes": list(SCHEDULE_MINUTES),
+        "minimum_interval_minutes": MIN_INTERVAL_MINUTES,
+    }
+    STATUS.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n",
+                      encoding="utf-8", newline="\n")
+    return status
+
+
 def main() -> int:
+    now_dt = dt.datetime.now(dt.timezone.utc)
+    now = now_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    skip = guard(now_dt)
+    if skip:
+        print(json.dumps(skip, ensure_ascii=False, indent=2))
+        return 0
+
     catalog = json.loads(OUT.read_text(encoding="utf-8"))
     changed: list[str] = []
     metric_changed: list[str] = []
     skipped: list[tuple[str, str]] = []
     updates: dict[str, dict] = {}
     repo_cache: dict[str, dict] = {}
-    now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     for package in catalog.get("packages", []):
         name = str(package.get("name", ""))
@@ -357,11 +439,13 @@ def main() -> int:
         OUT.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n",
                        encoding="utf-8", newline="\n")
 
+    status = write_status(now_dt, catalog, changed, metric_changed)
     print(json.dumps({
         "updated": changed,
         "metrics_updated": metric_changed,
         "skipped": skipped,
         "total": len(catalog.get("packages", [])),
+        "status": status,
     }, ensure_ascii=False, indent=2))
     return 0
 
