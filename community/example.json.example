@@ -1,0 +1,14 @@
+{
+  "name": "my-app",
+  "title": "My App",
+  "author": "owner",
+  "description": "وصف مختصر وواقعي من README الرسمي.",
+  "url": "https://github.com/owner/repo",
+  "version": "1.2.3",
+  "release_tag": "v1.2.3",
+  "asset": "my-app.nro",
+  "download_url": "https://github.com/owner/repo/releases/download/v1.2.3/my-app.nro",
+  "sha256": "replace_with_64_lowercase_hex_characters_from_real_asset",
+  "icon": "https://github.com/owner.png?size=200",
+  "target": "sdmc:/switch"
+}
