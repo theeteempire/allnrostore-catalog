@@ -2,8 +2,9 @@
 """Hybrid integrity check for the SW2 Store source and its GitHub catalog.
 
 The catalog part always runs. When `--store-src` is supplied, the script also
-checks that the NRO source still exposes the categories, metrics and safety
-features that the catalog provides. It never modifies files.
+checks that the NRO source still exposes touch, strict dedupe, archive-member
+extraction, local-only handling and the metrics that the catalog provides. It
+never modifies files.
 """
 from __future__ import annotations
 
@@ -14,7 +15,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_catalog import CATEGORIES, OUT, build, validate  # noqa: E402
+from build_catalog import (CATEGORIES, OUT, build, derived_path,  # noqa: E402
+                           normalize_url, validate)
 
 
 def check_catalog(expected_version: str | None) -> list[str]:
@@ -36,29 +38,35 @@ def check_catalog(expected_version: str | None) -> list[str]:
             f"catalog_version is {catalog.get('catalog_version')}, expected {expected_version}"
         )
 
-    names: set[str] = set()
-    titles: set[str] = set()
-    urls: set[str] = set()
-    downloads: set[str] = set()
+    claims: dict[str, str] = {}
     for package in packages:
         name = str(package.get("name", "")).lower()
-        title = str(package.get("title", "")).strip().lower()
-        url = str(package.get("url", "")).strip().lower().rstrip("/")
-        asset_url = str(package.get("download_url", "")).strip().lower().rstrip("/")
-        if name in names:
-            errors.append(f"duplicate name: {name}")
-        if title in titles:
-            errors.append(f"duplicate display name: {title}")
-        if url in urls:
-            errors.append(f"duplicate canonical repository URL: {url}")
-        if asset_url in downloads:
-            errors.append(f"duplicate direct asset URL: {asset_url}")
-        names.add(name)
-        titles.add(title)
-        urls.add(url)
-        downloads.add(asset_url)
-        if not asset_url.endswith(".nro"):
-            errors.append(f"{name}: asset URL is not a direct .nro")
+        variant = str(package.get("variant") or "").lower()
+        keys = [
+            "name:" + name,
+            "title:" + str(package.get("title", "")).strip().lower(),
+            "repo:" + normalize_url(package.get("url")) + "|" + variant,
+            "sha:" + str(package.get("sha256") or "").lower() + "|" + variant,
+            "path:" + derived_path(package),
+        ]
+        if package.get("download_url"):
+            keys.append("asset:" + normalize_url(package["download_url"]) + "|" + variant)
+        if package.get("archive_sha256"):
+            keys.append("archive:" + str(package["archive_sha256"]).lower() + "|" + variant)
+        if package.get("alias"):
+            keys.append("alias:" + str(package["alias"]).rstrip("/").lower())
+        for key in keys:
+            if key in claims and claims[key] != name:
+                errors.append(f"{name}: duplicate catalog identity {key}")
+            claims[key] = name
+
+        if not package.get("local_only"):
+            asset_url = str(package.get("download_url", "")).strip().lower().rstrip("/")
+            if package.get("member"):
+                if not asset_url.endswith((".zip", ".tar", ".tar.gz", ".tgz", ".tar.xz", ".txz")):
+                    errors.append(f"{name}: member entry needs an archive download_url")
+            elif not asset_url.endswith(".nro"):
+                errors.append(f"{name}: asset URL is not a direct .nro")
         for key in ("downloads", "stars", "activity_score"):
             if key in package and (
                 isinstance(package[key], bool)
@@ -82,7 +90,9 @@ def check_store_source(store_src: Path, expected_version: str) -> list[str]:
     manifest = store_src / "source" / "manifest.h"
     main = store_src / "source" / "main.c"
     catalog_c = store_src / "source" / "catalog.c"
-    for path in (makefile, manifest, main, catalog_c):
+    archive_c = store_src / "source" / "archive.c"
+    zip_c = store_src / "source" / "zip.c"
+    for path in (makefile, manifest, main, catalog_c, archive_c, zip_c):
         if not path.is_file():
             errors.append(f"missing store source file: {path}")
     if errors:
@@ -94,7 +104,8 @@ def check_store_source(store_src: Path, expected_version: str) -> list[str]:
         errors.append(f"APP_VERSION is not {expected_version}")
 
     manifest_text = manifest.read_text(encoding="utf-8")
-    for field in ("category", "downloads", "stars", "activity_score"):
+    for field in ("category", "downloads", "stars", "activity_score", "install_as",
+                  "alias", "member", "variant", "local_only", "archive_sha256"):
         if not re.search(rf"\b{field}\b", manifest_text):
             errors.append(f"manifest.h is missing the {field} field")
 
@@ -102,24 +113,36 @@ def check_store_source(store_src: Path, expected_version: str) -> list[str]:
     required_strings = (
         "CAT_SYSTEM", "CAT_EMULATORS", "CAT_MEDIA", "CAT_NETWORK", "CAT_PORTS",
         "ZR  Delete", "Sync GitHub catalog", "L3 find", "RS ver",
+        "hidInitializeTouchScreen", "HidTouchScreenState", "g_touch",
+        "canonical_repo_key", "package_install_path", "local_only",
+        "A install",
     )
     for token in required_strings:
         if token not in main_text:
             errors.append(f"main.c is missing preserved feature: {token}")
 
     catalog_text = catalog_c.read_text(encoding="utf-8")
-    for token in ('"category"', '"downloads"', '"stars"', '"activity_score"'):
+    for token in ('"category"', '"downloads"', '"stars"', '"activity_score"',
+                  '"install_as"', '"alias"', '"member"', '"variant"', '"local_only"',
+                  '"archive_sha256"', 'sdmc:/iz2s/'):
         if token not in catalog_text:
             errors.append(f"catalog.c does not parse {token}")
+
+    archive_text = archive_c.read_text(encoding="utf-8")
+    if "member" not in archive_text:
+        errors.append("archive.c does not support archive members")
+    zip_text = zip_c.read_text(encoding="utf-8")
+    if "member" not in zip_text:
+        errors.append("zip.c does not support archive members")
     return errors
 
 
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--store-src", type=Path, help="optional store/src source directory")
-    parser.add_argument("--expected-version", default="2.3",
+    parser.add_argument("--expected-version", default="2.4",
                         help="expected SW2 Store APP_VERSION")
-    parser.add_argument("--expected-catalog-version", default="2.2.0")
+    parser.add_argument("--expected-catalog-version", default="2.3.0")
     args = parser.parse_args()
 
     errors = check_catalog(args.expected_catalog_version)

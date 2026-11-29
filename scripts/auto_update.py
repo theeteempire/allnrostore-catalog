@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Continuously search upstream GitHub releases and refresh SW2 Store entries.
 
-For every package whose URL is a GitHub repository, the latest stable release
-is queried. If its tag changed and the release has a direct .nro asset, the
-catalog entry is updated with the verified SHA-256. Assets without a published
-digest are downloaded once and hashed locally; nothing is trusted blind.
+For every downloadable package whose URL is a GitHub repository, the latest
+stable release is queried. Direct NRO assets and archive members are both
+supported: archives are downloaded once, hashed, opened locally, and the exact
+NRO member is hashed separately. Nothing is trusted blind. Local-only entries
+are never auto-updated.
 
 Run by .github/workflows/auto-update.yml every 6 hours.
 """
@@ -16,14 +17,17 @@ import json
 import math
 import os
 import sys
+import tarfile
+import tempfile
 import urllib.error
 import urllib.parse
 import urllib.request
+import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_catalog import (build, validate, OUT, CURATED, COMMUNITY,  # noqa: E402
-                           DISCOVERED)
+                           DISCOVERED, ARCHIVE_RE)
 
 API = "https://api.github.com"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
@@ -55,6 +59,66 @@ def download_sha256(url: str) -> str:
                 break
             digest.update(block)
     return digest.hexdigest().lower()
+
+
+def download_archive_member_sha256(url: str, member: str) -> tuple[str, str, int]:
+    """Return (archive digest, member digest, archive size), all verified.
+
+    Archives are downloaded to a temporary file, hashed, then opened locally.
+    The member name is honoured exactly after normalising a leading './'.
+    """
+    wanted = str(member or "").strip().lstrip("./")
+    if not wanted or ".." in wanted:
+        raise ValueError("invalid archive member")
+    with tempfile.TemporaryDirectory(prefix="sw2store-") as folder:
+        archive = Path(folder) / "asset"
+        digest = hashlib.sha256()
+        request_obj = urllib.request.Request(url, headers={"User-Agent": "sw2store-catalog-bot/2.0"})
+        if TOKEN:
+            request_obj.add_header("Authorization", f"Bearer {TOKEN}")
+        with urllib.request.urlopen(request_obj, timeout=300) as response, archive.open("wb") as out:
+            while True:
+                block = response.read(1 << 20)
+                if not block:
+                    break
+                digest.update(block)
+                out.write(block)
+        archive_sha = digest.hexdigest().lower()
+        size = archive.stat().st_size
+        member_digest = hashlib.sha256()
+        found = False
+        if zipfile.is_zipfile(archive):
+            with zipfile.ZipFile(archive) as container:
+                for info in container.infolist():
+                    name = info.filename.lstrip("./")
+                    if name == wanted and not info.is_dir():
+                        with container.open(info) as source:
+                            while True:
+                                block = source.read(1 << 20)
+                                if not block:
+                                    break
+                                member_digest.update(block)
+                        found = True
+                        break
+        else:
+            with tarfile.open(archive, "r:*") as container:
+                for info in container.getmembers():
+                    name = info.name.lstrip("./")
+                    if name == wanted and info.isfile():
+                        source = container.extractfile(info)
+                        if source is None:
+                            continue
+                        with source:
+                            while True:
+                                block = source.read(1 << 20)
+                                if not block:
+                                    break
+                                member_digest.update(block)
+                        found = True
+                        break
+        if not found:
+            raise ValueError(f"archive member not found: {member}")
+        return archive_sha, member_digest.hexdigest().lower(), size
 
 
 def repo_parts(url: str):
@@ -171,6 +235,9 @@ def main() -> int:
 
     for package in catalog.get("packages", []):
         name = str(package.get("name", ""))
+        if package.get("local_only"):
+            skipped.append((name, "local-only; no verified download"))
+            continue
         parts = repo_parts(str(package.get("url", "")))
         if not parts:
             skipped.append((name, "not a GitHub repository"))
@@ -206,27 +273,51 @@ def main() -> int:
         if normalize(tag) == normalize(package.get("release_tag", "")):
             continue
 
-        assets = [
-            asset for asset in release.get("assets", [])
-            if str(asset.get("name", "")).lower().endswith(".nro")
-        ]
-        if not assets:
-            skipped.append((name, "no direct .nro asset"))
-            continue
-        preferred = [asset for asset in assets if asset.get("name") == package.get("asset")]
-        asset = (preferred or assets)[0]
-
-        declared = str(asset.get("digest") or "").lower()
-        if declared.startswith("sha256:"):
-            sha = declared.split(":", 1)[1].strip().lower()
-        else:
-            try:
-                sha = download_sha256(str(asset.get("browser_download_url") or ""))
-            except Exception as exc:  # noqa: BLE001
-                skipped.append((name, f"hash failed: {type(exc).__name__}"))
+        member = str(package.get("member") or "")
+        if member:
+            wanted = str(package.get("asset") or "")
+            assets = [
+                asset for asset in release.get("assets", [])
+                if ARCHIVE_RE.search(str(asset.get("name", "")))
+            ]
+            if wanted:
+                assets = [asset for asset in assets if str(asset.get("name")) == wanted] or assets
+            if not assets:
+                skipped.append((name, "no archive asset"))
                 continue
+            asset = assets[0]
+            try:
+                archive_sha, sha, downloaded_size = download_archive_member_sha256(
+                    str(asset.get("browser_download_url") or ""), member)
+            except Exception as exc:  # noqa: BLE001
+                skipped.append((name, f"archive hash failed: {type(exc).__name__}"))
+                continue
+        else:
+            assets = [
+                asset for asset in release.get("assets", [])
+                if str(asset.get("name", "")).lower().endswith(".nro")
+            ]
+            if not assets:
+                skipped.append((name, "no direct .nro asset"))
+                continue
+            preferred = [asset for asset in assets if asset.get("name") == package.get("asset")]
+            asset = (preferred or assets)[0]
+            declared = str(asset.get("digest") or "").lower()
+            if declared.startswith("sha256:"):
+                sha = declared.split(":", 1)[1].strip().lower()
+            else:
+                try:
+                    sha = download_sha256(str(asset.get("browser_download_url") or ""))
+                except Exception as exc:  # noqa: BLE001
+                    skipped.append((name, f"hash failed: {type(exc).__name__}"))
+                    continue
+            archive_sha = ""
+            downloaded_size = 0
         if len(sha) != 64 or any(c not in "0123456789abcdef" for c in sha):
             skipped.append((name, "invalid SHA-256"))
+            continue
+        if archive_sha and len(archive_sha) != 64:
+            skipped.append((name, "invalid archive SHA-256"))
             continue
 
         fields = {
@@ -235,11 +326,13 @@ def main() -> int:
             "asset": str(asset.get("name"))[:127],
             "download_url": str(asset.get("browser_download_url"))[:1023],
             "sha256": sha,
-            "size": int(asset.get("size") or 0),
+            "size": int(asset.get("size") or downloaded_size or 0),
             "published": int(dt.datetime.fromisoformat(
                 str(release.get("published_at", "1970-01-01T00:00:00Z")).replace("Z", "+00:00")
             ).timestamp()),
         }
+        if archive_sha:
+            fields["archive_sha256"] = archive_sha
         package.update(fields)
         updates.setdefault(name, {}).update(fields)
         changed.append(name)
