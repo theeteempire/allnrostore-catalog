@@ -13,6 +13,7 @@ from __future__ import annotations
 import datetime as dt
 import hashlib
 import json
+import math
 import os
 import sys
 import urllib.error
@@ -21,7 +22,8 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_catalog import build, validate, OUT, CURATED, COMMUNITY  # noqa: E402
+from build_catalog import (build, validate, OUT, CURATED, COMMUNITY,  # noqa: E402
+                           DISCOVERED)
 
 API = "https://api.github.com"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
@@ -68,6 +70,66 @@ def normalize(tag: str) -> str:
     return tag[1:] if tag.startswith("v") else tag
 
 
+def activity_score(downloads: int | None, stars: int, published: int,
+                   source: str) -> int:
+    """Transparent 0-100 activity score. It is not a quality or usage count."""
+    score = 25  # Verified direct .nro with SHA-256.
+    if downloads and downloads > 0:
+        score += min(25, int(math.log10(downloads + 1) * 8))
+    if stars > 0:
+        score += min(20, int(math.log10(stars + 1) * 7))
+    age_days = max(0, (int(dt.datetime.now(dt.timezone.utc).timestamp()) - published) // 86400)
+    if age_days <= 30:
+        score += 20
+    elif age_days <= 90:
+        score += 15
+    elif age_days <= 180:
+        score += 10
+    elif age_days <= 365:
+        score += 5
+    if source == "Curated":
+        score += 10
+    elif source in {"Community", "Discovered"}:
+        score += 5
+    return max(0, min(100, score))
+
+
+def repo_metrics(package: dict, owner: str, repo: str, release: dict,
+                 repo_cache: dict[str, dict]) -> dict:
+    key = f"{owner}/{repo}".lower()
+    info = repo_cache.get(key)
+    if info is None:
+        info = request(f"{API}/repos/{urllib.parse.quote(owner)}/"
+                       f"{urllib.parse.quote(repo)}")
+        repo_cache[key] = info
+    stars = max(0, int(info.get("stargazers_count") or 0))
+    wanted_name = str(package.get("asset") or "")
+    wanted_url = str(package.get("download_url") or "").lower().rstrip("/")
+    downloads: int | None = None
+    for asset in release.get("assets", []):
+        if not isinstance(asset, dict):
+            continue
+        if (wanted_name and str(asset.get("name")) == wanted_name) or (
+            wanted_url and str(asset.get("browser_download_url")).lower().rstrip("/") == wanted_url
+        ):
+            downloads = max(0, int(asset.get("download_count") or 0))
+            break
+    try:
+        published = int(dt.datetime.fromisoformat(
+            str(release.get("published_at", "1970-01-01T00:00:00Z")).replace("Z", "+00:00")
+        ).timestamp())
+    except ValueError:
+        published = 0
+    fields = {
+        "stars": stars,
+        "activity_score": activity_score(downloads, stars, published,
+                                         str(package.get("source") or "")),
+    }
+    if downloads is not None:
+        fields["downloads"] = downloads
+    return fields
+
+
 def sync_source_fields(updates: dict[str, dict]) -> set[str]:
     """Write verified upstream changes back to curated/community source files.
 
@@ -75,7 +137,7 @@ def sync_source_fields(updates: dict[str, dict]) -> set[str]:
     `build_catalog.py --check` fail and lets the next build revert the versions.
     """
     applied: set[str] = set()
-    for folder in (CURATED, COMMUNITY):
+    for folder in (CURATED, COMMUNITY, DISCOVERED):
         if not folder.is_dir():
             continue
         for path in sorted(folder.glob("*.json")):
@@ -85,9 +147,11 @@ def sync_source_fields(updates: dict[str, dict]) -> set[str]:
             for item in items:
                 name = str(item.get("name", ""))
                 if name in updates:
-                    item.update(updates[name])
                     applied.add(name)
-                    dirty = True
+                    for key, value in updates[name].items():
+                        if item.get(key) != value:
+                            item[key] = value
+                            dirty = True
             if dirty:
                 path.write_text(
                     json.dumps(data, ensure_ascii=False, indent=2) + "\n",
@@ -98,30 +162,48 @@ def sync_source_fields(updates: dict[str, dict]) -> set[str]:
 
 def main() -> int:
     catalog = json.loads(OUT.read_text(encoding="utf-8"))
-    changed = []
-    skipped = []
+    changed: list[str] = []
+    metric_changed: list[str] = []
+    skipped: list[tuple[str, str]] = []
     updates: dict[str, dict] = {}
+    repo_cache: dict[str, dict] = {}
+    now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     for package in catalog.get("packages", []):
+        name = str(package.get("name", ""))
         parts = repo_parts(str(package.get("url", "")))
         if not parts:
-            skipped.append((package.get("name"), "not a GitHub repository"))
+            skipped.append((name, "not a GitHub repository"))
             continue
         owner, repo = parts
         try:
             release = request(f"{API}/repos/{owner}/{repo}/releases/latest")
         except urllib.error.HTTPError as exc:
-            skipped.append((package.get("name"), f"HTTP {exc.code}"))
+            skipped.append((name, f"HTTP {exc.code}"))
             continue
         except Exception as exc:  # noqa: BLE001
-            skipped.append((package.get("name"), type(exc).__name__))
+            skipped.append((name, type(exc).__name__))
             continue
 
         tag = str(release.get("tag_name") or "")
-        if normalize(tag) == normalize(package.get("release_tag", "")):
-            continue
         if release.get("draft") or release.get("prerelease"):
-            skipped.append((package.get("name"), "prerelease"))
+            skipped.append((name, "prerelease"))
+            continue
+
+        try:
+            metrics = repo_metrics(package, owner, repo, release, repo_cache)
+        except Exception as exc:  # noqa: BLE001
+            skipped.append((name, f"metrics: {type(exc).__name__}"))
+            metrics = None
+        if metrics:
+            comparable = {key: value for key, value in metrics.items()
+                          if key != "metrics_at"}
+            if any(package.get(key) != value for key, value in comparable.items()):
+                metrics["metrics_at"] = now
+                updates.setdefault(name, {}).update(metrics)
+                metric_changed.append(name)
+
+        if normalize(tag) == normalize(package.get("release_tag", "")):
             continue
 
         assets = [
@@ -129,7 +211,7 @@ def main() -> int:
             if str(asset.get("name", "")).lower().endswith(".nro")
         ]
         if not assets:
-            skipped.append((package.get("name"), "no direct .nro asset"))
+            skipped.append((name, "no direct .nro asset"))
             continue
         preferred = [asset for asset in assets if asset.get("name") == package.get("asset")]
         asset = (preferred or assets)[0]
@@ -141,10 +223,10 @@ def main() -> int:
             try:
                 sha = download_sha256(str(asset.get("browser_download_url") or ""))
             except Exception as exc:  # noqa: BLE001
-                skipped.append((package.get("name"), f"hash failed: {type(exc).__name__}"))
+                skipped.append((name, f"hash failed: {type(exc).__name__}"))
                 continue
         if len(sha) != 64 or any(c not in "0123456789abcdef" for c in sha):
-            skipped.append((package.get("name"), "invalid SHA-256"))
+            skipped.append((name, "invalid SHA-256"))
             continue
 
         fields = {
@@ -159,8 +241,7 @@ def main() -> int:
             ).timestamp()),
         }
         package.update(fields)
-        name = str(package.get("name", ""))
-        updates[name] = fields
+        updates.setdefault(name, {}).update(fields)
         changed.append(name)
 
     errors = validate(catalog.get("packages", []))
@@ -168,9 +249,9 @@ def main() -> int:
         print("\n".join(errors), file=sys.stderr)
         return 1
 
-    if changed:
+    if updates:
         applied = sync_source_fields(updates)
-        missing = [name for name in changed if name not in applied]
+        missing = [name for name in updates if name not in applied]
         if missing:
             print(f"ERROR: updated packages missing from source files: {missing}", file=sys.stderr)
             return 1
@@ -185,6 +266,7 @@ def main() -> int:
 
     print(json.dumps({
         "updated": changed,
+        "metrics_updated": metric_changed,
         "skipped": skipped,
         "total": len(catalog.get("packages", [])),
     }, ensure_ascii=False, indent=2))

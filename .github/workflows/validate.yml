@@ -5,6 +5,8 @@ on:
     paths:
       - "curated/**"
       - "community/**"
+      - "discovered/**"
+      - "discovery/**"
       - "catalog.json"
       - "scripts/**"
   push:
@@ -22,4 +24,6 @@ jobs:
       - name: Validate JSON and catalog rules
         run: |
           python -m json.tool catalog.json >/dev/null
+          python -m py_compile scripts/*.py
           python scripts/build_catalog.py --check
+          python scripts/hybrid_check.py

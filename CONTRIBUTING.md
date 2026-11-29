@@ -18,7 +18,8 @@
   "download_url": "https://github.com/owner/repo/releases/download/v1.2.3/my-app.nro",
   "sha256": "64 lowercase hex characters",
   "icon": "https://github.com/owner.png?size=200",
-  "target": "sdmc:/switch"
+  "target": "sdmc:/switch",
+  "category": "system"
 }
 ```
 
@@ -26,6 +27,10 @@
 4. افتح Pull Request. سيفشل الفحص تلقائياً إذا كان الرابط غير مباشر، أو
    SHA-256 غير صالح، أو الاسم مكرراً، أو الملف أرشيفاً بدل `.nro`، أو إذا لم
    يكن `catalog.json` مطابقاً للملفات المصدرية.
+
+القيم المسموحة لـ `category` هي: `system`, `emulator`, `media`, `network`,
+`ports`, `other`. لا تضف حقول `downloads` أو `stars` أو `activity_score` يدوياً؛
+سيضيفها `auto_update.py` من GitHub فقط عند توفرها.
 
 ## تعديل برنامج موجود
 

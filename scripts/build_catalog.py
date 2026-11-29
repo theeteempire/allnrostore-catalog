@@ -17,11 +17,21 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CURATED = ROOT / "curated"
 COMMUNITY = ROOT / "community"
+DISCOVERED = ROOT / "discovered"
 OUT = ROOT / "catalog.json"
 
 NAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,62}$")
 SHA_RE = re.compile(r"^[0-9a-f]{64}$")
 REQUIRED = ("name", "url", "release_tag", "asset", "download_url", "sha256")
+CATEGORIES = ("system", "emulator", "media", "network", "ports", "other")
+CATEGORY_TITLES = {
+    "system": "System",
+    "emulator": "Emulators",
+    "media": "Media",
+    "network": "Network",
+    "ports": "Ports",
+    "other": "Other",
+}
 
 
 def load_entries(folder: Path, source: str) -> list[dict]:
@@ -69,30 +79,53 @@ def validate(entries: list[dict]) -> list[str]:
         asset = str(package.get("asset", ""))
         if not asset or any(c in asset for c in ("/", "\\", ":", "..")):
             errors.append(f"{label}: invalid asset filename")
+        category = package.get("category", "other")
+        if category not in CATEGORIES:
+            errors.append(f"{label}: category must be one of {', '.join(CATEGORIES)}")
         for key, limit in (
             ("title", 95), ("author", 63), ("description", 511),
             ("version", 31), ("release_tag", 63), ("download_url", 1023),
-            ("source", 31),
+            ("source", 31), ("category", 31),
         ):
             if len(str(package.get(key, ""))) > limit:
                 errors.append(f"{label}: {key} exceeds {limit} characters")
+        for key, maximum in (("downloads", 10**12), ("stars", 10**9),
+                            ("activity_score", 100)):
+            if key in package:
+                value = package[key]
+                if isinstance(value, bool) or not isinstance(value, int) or value < 0:
+                    errors.append(f"{label}: {key} must be a non-negative integer")
+                elif value > maximum:
+                    errors.append(f"{label}: {key} is out of range")
+        if "metrics_at" in package and len(str(package["metrics_at"])) > 31:
+            errors.append(f"{label}: metrics_at exceeds 31 characters")
     return errors
 
 
 def build() -> dict:
-    entries = load_entries(CURATED, "Curated") + load_entries(COMMUNITY, "Community")
+    entries = (load_entries(CURATED, "Curated") +
+               load_entries(COMMUNITY, "Community") +
+               load_entries(DISCOVERED, "Discovered"))
     errors = validate(entries)
     if errors:
         raise ValueError("\n".join(errors))
     for package in entries:
         description = str(package.get("description", "")).replace("Brewstore", "SW2 Store")
         package["description"] = description[:511]
-    entries.sort(key=lambda item: str(item.get("title", item["name"])).lower())
+        package.setdefault("category", "other")
+    entries.sort(key=lambda item: (
+        CATEGORIES.index(str(item.get("category", "other"))),
+        str(item.get("title", item["name"])).lower(),
+    ))
     return {
         "schema_version": 1,
-        "catalog_version": "2.0.0",
+        "catalog_version": "2.2.0",
         "updated_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "count": len(entries),
+        "categories": [
+            {"id": category, "title": CATEGORY_TITLES[category]}
+            for category in CATEGORIES
+        ],
         "packages": entries,
     }
 

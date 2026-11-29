@@ -20,7 +20,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Search upstream releases and verify assets
+      - name: Discover trusted Switch 2 projects
+        run: python scripts/discover.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Refresh releases and verified metrics
         run: python scripts/auto_update.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -28,7 +32,7 @@ jobs:
         run: |
           git config user.name "sw2store-bot"
           git config user.email "sw2store-bot@users.noreply.github.com"
-          git add catalog.json curated community
+          git add catalog.json curated community discovered
           if git diff --cached --quiet; then
             echo "No catalog changes."
           else

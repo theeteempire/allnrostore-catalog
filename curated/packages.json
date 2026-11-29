@@ -14,7 +14,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/abreloaded",
       "icon": "https://github.com/githubuser77777.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "other"
     },
     {
       "name": "akira",
@@ -31,7 +32,8 @@
       "target": "sdmc:/switch/akira",
       "icon": "https://github.com/chiaki-ng.png?size=200",
       "size": 23195068,
-      "source": "Curated"
+      "source": "Curated",
+      "category": "network"
     },
     {
       "name": "bad-apple-switch",
@@ -47,7 +49,8 @@
       "shortcut": true,
       "target": "sdmc:/switch",
       "icon": "https://github.com/souldbminerr.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "media"
     },
     {
       "name": "BeatsaberNS2",
@@ -63,7 +66,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/beat-saber-quest",
       "icon": "https://github.com/RobinVRL.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "ports"
     },
     {
       "name": "blacklist-tool-switch2",
@@ -79,7 +83,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/blacklist-tool",
       "icon": "https://github.com/s8n.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "system"
     },
     {
       "name": "brewstore",
@@ -95,7 +100,8 @@
       "shortcut": true,
       "target": "sdmc:/switch",
       "icon": "https://github.com/HerXayah.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "system"
     },
     {
       "name": "cemu-switch2",
@@ -111,7 +117,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/cemu-nx2",
       "icon": "https://github.com/TheAJLive.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "emulator"
     },
     {
       "name": "Checkpoint-hen",
@@ -127,7 +134,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/checkpoint",
       "icon": "https://github.com/wowilookgood.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "system"
     },
     {
       "name": "chromium-nx2",
@@ -143,7 +151,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/chromium-nx",
       "icon": "https://github.com/shodowlo.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "network"
     },
     {
       "name": "dekopon-v0.9.1",
@@ -159,7 +168,8 @@
       "shortcut": true,
       "target": "sdmc:/switch",
       "icon": "https://github.com/Olmectron.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "other"
     },
     {
       "name": "devilutionx",
@@ -175,7 +185,8 @@
       "shortcut": true,
       "target": "sdmc:/switch",
       "icon": "https://github.com/Cerebral-Context.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "ports"
     },
     {
       "name": "dkc2",
@@ -192,7 +203,8 @@
       "marker": "sdmc:/brewstore/apps/dkc2/dkc2.nro",
       "icon": "https://github.com/souldbminerr.png?size=200",
       "size": 15755714,
-      "source": "Curated"
+      "source": "Curated",
+      "category": "ports"
     },
     {
       "name": "dkc3",
@@ -210,7 +222,8 @@
       "icon": "https://github.com/souldbminerr.png?size=200",
       "source": "Curated",
       "size": 13054303,
-      "published": 1795909084
+      "published": 1795909084,
+      "category": "ports"
     },
     {
       "name": "dolphin",
@@ -226,7 +239,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/dolphin",
       "icon": "https://github.com/MegaCadeDev.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "emulator"
     },
     {
       "name": "Donut",
@@ -242,7 +256,8 @@
       "shortcut": true,
       "target": "sdmc:/switch",
       "icon": "https://github.com/Rix565.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "other"
     },
     {
       "name": "doom",
@@ -258,7 +273,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/chocolate-doom",
       "icon": "https://github.com/kurumuz.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "ports"
     },
     {
       "name": "dusklight",
@@ -274,7 +290,8 @@
       "shortcut": true,
       "marker": "sdmc:/brewstore/apps/dusklight/dusklight.nro",
       "icon": "https://github.com/wowilookgood.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "ports"
     },
     {
       "name": "eden-switch2",
@@ -290,7 +307,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/eden-nx2",
       "icon": "https://github.com/davidkalil10.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "emulator"
     },
     {
       "name": "game-vault",
@@ -306,7 +324,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/game-vault",
       "icon": "https://github.com/flex36ty.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "system"
     },
     {
       "name": "green-nx-switch2",
@@ -322,7 +341,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/green-nx",
       "icon": "https://github.com/davidkalil10.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "other"
     },
     {
       "name": "InternalSpeaker",
@@ -338,7 +358,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/internalspeaker",
       "icon": "https://github.com/souldbminerr.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "system"
     },
     {
       "name": "iz2s-cheese",
@@ -355,7 +376,8 @@
       "target": "sdmc:/switch/iz2s-cheese",
       "icon": "https://github.com/byizmysh.png?size=200",
       "size": 1279419,
-      "source": "Curated"
+      "source": "Curated",
+      "category": "system"
     },
     {
       "name": "IZtwiNS2-0.11.0",
@@ -371,7 +393,8 @@
       "shortcut": true,
       "target": "sdmc:/switch",
       "icon": "https://github.com/byizmysh.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "system"
     },
     {
       "name": "kaidump",
@@ -389,7 +412,8 @@
       "icon": "https://github.com/BlafKing.png?size=200",
       "source": "Curated",
       "size": 19840553,
-      "published": 1795909332
+      "published": 1795909332,
+      "category": "system"
     },
     {
       "name": "KaiKart-0.4.1",
@@ -405,7 +429,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/kaikart",
       "icon": "https://github.com/6rimson.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "ports"
     },
     {
       "name": "KaiPlayer",
@@ -422,7 +447,8 @@
       "target": "sdmc:/switch/kaiplayer",
       "icon": "https://github.com/mizuiroame.png?size=200",
       "size": 20901681,
-      "source": "Curated"
+      "source": "Curated",
+      "category": "media"
     },
     {
       "name": "KaiRadio",
@@ -438,7 +464,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/kairadio",
       "icon": "https://github.com/mizuiroame.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "media"
     },
     {
       "name": "KaiReader",
@@ -455,7 +482,8 @@
       "target": "sdmc:/switch/kaireader",
       "icon": "https://github.com/mizuiroame.png?size=200",
       "size": 27298530,
-      "source": "Curated"
+      "source": "Curated",
+      "category": "media"
     },
     {
       "name": "KaiTube-beta0.0.2",
@@ -471,7 +499,8 @@
       "shortcut": true,
       "target": "sdmc:/switch",
       "icon": "https://github.com/Sank-kab.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "media"
     },
     {
       "name": "KaiVideo",
@@ -487,7 +516,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/kaivideo",
       "icon": "https://github.com/mizuiroame.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "media"
     },
     {
       "name": "kaizhar-2126.2-kaizhar3",
@@ -503,7 +533,8 @@
       "shortcut": true,
       "target": "sdmc:/switch",
       "icon": "https://github.com/wowilookgood.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "ports"
     },
     {
       "name": "lswtcs-sx2",
@@ -519,7 +550,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/lswtcs-sx2",
       "icon": "https://github.com/AlvaroEPena.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "ports"
     },
     {
       "name": "melee-switch2-port",
@@ -537,7 +569,8 @@
       "icon": "https://github.com/Prlxd.png?size=200",
       "source": "Curated",
       "size": 32981852,
-      "published": 1795886828
+      "published": 1795886828,
+      "category": "ports"
     },
     {
       "name": "mgba",
@@ -553,7 +586,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/mgba-catalog",
       "icon": "https://github.com/jackspence7.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "emulator"
     },
     {
       "name": "Moader",
@@ -570,7 +604,8 @@
       "target": "sdmc:/switch/moader",
       "icon": "https://github.com/H644b.png?size=200",
       "size": 3073629,
-      "source": "Curated"
+      "source": "Curated",
+      "category": "system"
     },
     {
       "name": "nces-switch2",
@@ -586,7 +621,8 @@
       "shortcut": true,
       "target": "sdmc:/switch",
       "icon": "https://github.com/PennyLoafer5.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "emulator"
     },
     {
       "name": "netsurf-switch2",
@@ -602,7 +638,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/netsurf",
       "icon": "https://github.com/davidkalil10.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "network"
     },
     {
       "name": "NFSHP2-Switch2",
@@ -618,7 +655,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/NFSHP2-Switch2",
       "icon": "https://github.com/HDErick.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "ports"
     },
     {
       "name": "nhse",
@@ -634,7 +672,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/nhse",
       "icon": "https://github.com/sh00kapic.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "system"
     },
     {
       "name": "ns2-fwftp",
@@ -650,7 +689,8 @@
       "shortcut": true,
       "target": "sdmc:/switch",
       "icon": "https://github.com/onijuiku-rgb.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "network"
     },
     {
       "name": "nx2-brerun",
@@ -666,7 +706,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/nx2-brerun",
       "icon": "https://github.com/byizmysh.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "ports"
     },
     {
       "name": "nx2-torrent-player",
@@ -682,7 +723,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/torrent",
       "icon": "https://github.com/shodowlo.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "media"
     },
     {
       "name": "nxengine",
@@ -698,7 +740,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/nxengine",
       "icon": "https://github.com/ya-v-ia.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "ports"
     },
     {
       "name": "NXGallery-hen",
@@ -714,7 +757,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/nxgallery",
       "icon": "https://github.com/wowilookgood.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "media"
     },
     {
       "name": "openrct2",
@@ -730,7 +774,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/openrct2",
       "icon": "https://github.com/souldbminerr.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "ports"
     },
     {
       "name": "ouncemtp",
@@ -746,7 +791,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/ouncemtp",
       "icon": "https://github.com/venustrikes.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "network"
     },
     {
       "name": "PKForge",
@@ -764,7 +810,8 @@
       "icon": "https://github.com/sh00kapic.png?size=200",
       "source": "Curated",
       "size": 69384189,
-      "published": 1795551125
+      "published": 1795551125,
+      "category": "system"
     },
     {
       "name": "PKSM-hen",
@@ -780,7 +827,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/PKSM",
       "icon": "https://github.com/wowilookgood.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "system"
     },
     {
       "name": "PPSSPP-switch2",
@@ -796,7 +844,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/ppsspp",
       "icon": "https://github.com/davidkalil10.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "emulator"
     },
     {
       "name": "psp2i",
@@ -813,7 +862,8 @@
       "target": "sdmc:/switch/psp2i",
       "icon": "https://github.com/Prlxd.png?size=200",
       "size": 112237296,
-      "source": "Curated"
+      "source": "Curated",
+      "category": "emulator"
     },
     {
       "name": "punktfunk",
@@ -829,7 +879,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/punktfunk",
       "icon": "https://github.com/d0vere.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "network"
     },
     {
       "name": "stremnx2",
@@ -845,7 +896,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/stremnx2",
       "icon": "https://github.com/davidkalil10.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "network"
     },
     {
       "name": "super-moonlight",
@@ -861,7 +913,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/moonlight",
       "icon": "https://github.com/davidkalil10.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "network"
     },
     {
       "name": "sw2nes",
@@ -878,7 +931,8 @@
       "target": "sdmc:/switch/sw2nes",
       "icon": "https://github.com/Rodpad.png?size=200",
       "size": 23191550,
-      "source": "Curated"
+      "source": "Curated",
+      "category": "emulator"
     },
     {
       "name": "sw2ps2",
@@ -895,7 +949,8 @@
       "target": "sdmc:/switch/sw2ps2",
       "icon": "https://github.com/Rodpad.png?size=200",
       "size": 44723561,
-      "source": "Curated"
+      "source": "Curated",
+      "category": "emulator"
     },
     {
       "name": "sw2snes",
@@ -912,7 +967,8 @@
       "target": "sdmc:/switch/sw2snes",
       "icon": "https://github.com/Rodpad.png?size=200",
       "size": 22741740,
-      "source": "Curated"
+      "source": "Curated",
+      "category": "emulator"
     },
     {
       "name": "Switch2-HBmenu-Home",
@@ -929,7 +985,8 @@
       "target": "sdmc:/switch",
       "icon": "https://github.com/ImDella.png?size=200",
       "size": 12221731,
-      "source": "Curated"
+      "source": "Curated",
+      "category": "system"
     },
     {
       "name": "Switch_90DNS_tester",
@@ -945,7 +1002,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/90dns",
       "icon": "https://github.com/souldbminerr.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "network"
     },
     {
       "name": "SwitchfinNX2",
@@ -961,7 +1019,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/SwitchfinNX2",
       "icon": "https://github.com/Lucaspec72.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "media"
     },
     {
       "name": "SwitchNOW-switch2",
@@ -977,7 +1036,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/switch2now",
       "icon": "https://github.com/davidkalil10.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "other"
     },
     {
       "name": "toronja-switch2",
@@ -993,7 +1053,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/toronja",
       "icon": "https://github.com/Olmectron.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "other"
     },
     {
       "name": "uninstalled-ButtonBreakSwitch2",
@@ -1011,7 +1072,8 @@
       "icon": "https://github.com/StrongEnough295.png?size=200",
       "source": "Curated",
       "size": 525828,
-      "published": 1795901485
+      "published": 1795901485,
+      "category": "other"
     },
     {
       "name": "uninstalled-LIGH_IS_GREEN",
@@ -1027,7 +1089,8 @@
       "shortcut": true,
       "marker": "sdmc:/uninstalled:LIGH_IS_GREEN",
       "icon": "https://github.com/elzerdodata.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "ports"
     },
     {
       "name": "uninstalled-melonds-nx2",
@@ -1043,7 +1106,8 @@
       "shortcut": true,
       "marker": "sdmc:/uninstalled:melonds-nx2",
       "icon": "https://github.com/Clutch0011.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "emulator"
     },
     {
       "name": "uninstalled-mzmnx",
@@ -1061,7 +1125,8 @@
       "icon": "https://github.com/JJTapiaXX.png?size=200",
       "source": "Curated",
       "size": 2502180,
-      "published": 1795065581
+      "published": 1795065581,
+      "category": "other"
     },
     {
       "name": "uninstalled-ouncedash",
@@ -1077,7 +1142,8 @@
       "shortcut": true,
       "marker": "sdmc:/uninstalled:ouncedash",
       "icon": "https://github.com/Malev0.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "system"
     },
     {
       "name": "uninstalled-switch2iptv",
@@ -1093,7 +1159,8 @@
       "shortcut": true,
       "marker": "sdmc:/uninstalled:switch2iptv",
       "icon": "https://github.com/davidkalil10.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "media"
     },
     {
       "name": "uninstalled-touncehle",
@@ -1108,7 +1175,8 @@
       "sha256": "526818d2d0fc8692e473ac5cd18b988365616682adb1725dcedca970d55762d2",
       "shortcut": true,
       "marker": "sdmc:/uninstalled:touncehle",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "other"
     },
     {
       "name": "UnleashedRecomp",
@@ -1124,7 +1192,8 @@
       "shortcut": true,
       "target": "sdmc:/switch",
       "icon": "https://github.com/Lightmaxifrvr.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "ports"
     },
     {
       "name": "Vita3K-NX2",
@@ -1140,7 +1209,8 @@
       "shortcut": true,
       "target": "sdmc:/switch/vita3k",
       "icon": "https://github.com/NaGaa95.png?size=200",
-      "source": "Curated"
+      "source": "Curated",
+      "category": "emulator"
     }
   ]
 }
