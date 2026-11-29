@@ -1739,6 +1739,22 @@
       "activity_score": 82,
       "metrics_at": "2026-11-29T19:53:57Z",
       "downloads": 196
+    },
+    {
+      "name": "civ-autoloader",
+      "title": "Civ-Autoloader (info only)",
+      "author": "SeanHeuc",
+      "description": "Civilization VII autoloader research entry, informational only (not installable from SW2 Store). Stage 1 needs a physical Civilization VII 1.0.0 cartridge and Switch 2 firmware 23.0.1; an ESP32-S3, Switch 1 NRO host or Linux PC prepares one save over the game's LDN lobby. Stage 2 boots kaiHEN on Load Game but still requires holding R on a game for hbmenu. v1.3-beta; no keys, games or firmware are bundled.",
+      "url": "https://github.com/SeanHeuc/Civ-Autoloader",
+      "version": "1.3-beta",
+      "release_tag": "v1.3-beta",
+      "asset": "civ-autoloader-nx.nro",
+      "sha256": "97af52e00aba33df3c272c8f2bc6b5015275642bdab90b2353ced35a442b8248",
+      "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/civ-autoloader.jpg",
+      "shortcut": false,
+      "source": "Curated",
+      "category": "system",
+      "local_only": true
     }
   ]
 }
