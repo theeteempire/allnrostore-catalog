@@ -7,3 +7,9 @@ build/
 BUGS.md
 
 tests/test_catalog
+
+# Published build artifacts are intentionally kept in the cloud.
+!dist/
+!dist/*.nro
+!dist/*.nacp
+!dist/*.elf
