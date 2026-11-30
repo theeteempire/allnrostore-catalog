@@ -195,8 +195,17 @@ static UiGif g_progress_gif;
 static bool g_progress_gif_loaded;
 static int g_progress_gif_frame;
 static u64 g_progress_gif_next_tick;
-static CachedIcon g_icons[24];
+/* Keep decoded icons for the whole catalog. Each entry is 96x96 RGBA, so a
+ * few hundred icons still fit comfortably and pointers stay valid while the
+ * background worker adds more. */
+#define ICON_MAX_CACHE 256
+#define ICON_SNAPSHOT_MAX (LIST_VISIBLE_COUNT * 2 + 4)
+static CachedIcon g_icons[ICON_MAX_CACHE];
 static int g_icon_count;
+static Mutex g_icon_lock;
+static Mutex g_icon_snapshot_lock;
+static char g_icon_targets[ICON_SNAPSHOT_MAX][64];
+static int g_icon_target_count;
 static Ui* g_ui;
 static u64 g_previous_keys[4];
 static HidTouchScreenState g_touch;
@@ -1340,9 +1349,11 @@ static bool tick_scroll_inertia(float dt_ms, bool* changed) {
 }
 
 static void free_icons(void) {
+    mutexLock(&g_icon_lock);
     for (int i = 0; i < g_icon_count; i++)
         free(g_icons[i].pixels);
     g_icon_count = 0;
+    mutexUnlock(&g_icon_lock);
 }
 
 static u32* scale_icon(const u32* pixels, int width, int height) {
@@ -1377,12 +1388,24 @@ static u32* scale_icon(const u32* pixels, int width, int height) {
     return scaled;
 }
 
-static const CachedIcon* cache_icon(const HbPackage* package, u32* pixels,
-                                    int width, int height) {
-    if (g_icon_count >= (int)(sizeof(g_icons) / sizeof(g_icons[0]))) {
-        free(g_icons[0].pixels);
-        memmove(&g_icons[0], &g_icons[1], sizeof(g_icons[0]) * (g_icon_count - 1));
-        g_icon_count--;
+static void icon_cache_put(const HbPackage* package, u32* pixels,
+                           int width, int height) {
+    if (!package) {
+        free(pixels);
+        return;
+    }
+    mutexLock(&g_icon_lock);
+    for (int i = 0; i < g_icon_count; i++) {
+        if (strcmp(g_icons[i].name, package->name) == 0) {
+            mutexUnlock(&g_icon_lock);
+            free(pixels);
+            return;
+        }
+    }
+    if (g_icon_count >= ICON_MAX_CACHE) {
+        mutexUnlock(&g_icon_lock);
+        free(pixels);
+        return;
     }
     u32* scaled = scale_icon(pixels, width, height);
     if (scaled) {
@@ -1396,7 +1419,39 @@ static const CachedIcon* cache_icon(const HbPackage* package, u32* pixels,
     slot->pixels = pixels;
     slot->width = width;
     slot->height = height;
-    return slot;
+    mutexUnlock(&g_icon_lock);
+}
+
+static bool icon_cached(const char* name) {
+    if (!name)
+        return false;
+    mutexLock(&g_icon_lock);
+    for (int i = 0; i < g_icon_count; i++) {
+        if (strcmp(g_icons[i].name, name) == 0) {
+            mutexUnlock(&g_icon_lock);
+            return true;
+        }
+    }
+    mutexUnlock(&g_icon_lock);
+    return false;
+}
+
+/* The draw thread publishes the visible page plus one page ahead. The worker
+ * reads this snapshot so view/category/scroll changes never need to stop or
+ * wait for an in-flight download. */
+static void icon_publish_targets(int first, int page_size, int visible) {
+    mutexLock(&g_icon_snapshot_lock);
+    g_icon_target_count = 0;
+    for (int slot = 0; slot < page_size * 2 && g_icon_target_count < ICON_SNAPSHOT_MAX; slot++) {
+        const int index = first + slot;
+        if (index >= visible)
+            break;
+        const HbPackage* package = visible_package(index);
+        if (package)
+            snprintf(g_icon_targets[g_icon_target_count++],
+                     sizeof(g_icon_targets[0]), "%s", package->name);
+    }
+    mutexUnlock(&g_icon_snapshot_lock);
 }
 
 typedef struct {
@@ -1417,67 +1472,126 @@ static bool icon_prefetch_cancelled(void* user) {
     return g_icon_prefetch.stop;
 }
 
-static void icon_prefetch_worker(void* user) {
-    (void)user;
-    const int page_size = view_page_size();
-    int start = 0;
-    int end = g_manifest.count - 1;
-    if (!g_icon_prefetch.full) {
-        start = g_scroll_page * page_size;
-        if (start < 0)
-            start = 0;
-        end = start + page_size * 2 - 1;
-        if (end >= g_manifest.count)
-            end = g_manifest.count - 1;
+static HbPackage* package_by_name(const char* name) {
+    if (!name)
+        return NULL;
+    for (int i = 0; i < g_manifest.count; i++) {
+        if (strcmp(g_manifest.items[i].name, name) == 0)
+            return &g_manifest.items[i];
     }
-    g_icon_prefetch.done = 0;
-    g_icon_prefetch.total = 0;
-    g_icon_prefetch.complete = false;
-    for (int i = start; i <= end; i++) {
-        const HbPackage* package = &g_manifest.items[i];
-        if (!package->icon[0])
-            continue;
-        char path[512];
-        snprintf(path, sizeof(path), ICON_DIR "/%s.img", package->name);
-        if (access(path, F_OK) != 0)
-            g_icon_prefetch.total++;
-    }
-    for (int i = start; i <= end && !g_icon_prefetch.stop; i++) {
-        const HbPackage* package = &g_manifest.items[i];
-        if (!package->icon[0])
-            continue;
-        char path[512];
-        snprintf(path, sizeof(path), ICON_DIR "/%s.img", package->name);
-        if (access(path, F_OK) == 0)
-            continue;
+    return NULL;
+}
+
+/* Downloading and decoding both happen here. The draw path only reads ready
+ * pixels, so neither network timeouts nor PNG decoding can freeze a frame. */
+static void icon_prepare_package(const HbPackage* package) {
+    if (!package || !package->icon[0] || icon_cached(package->name))
+        return;
+    char path[512];
+    snprintf(path, sizeof(path), ICON_DIR "/%s.img", package->name);
+    if (access(path, F_OK) != 0) {
         char hash[65];
         char error[128];
         if (http_download_cancel(package->icon, path, hash, error, sizeof(error),
-                                 NULL, NULL, icon_prefetch_cancelled, NULL) == 0)
-            g_icon_prefetch.redraw_requested = true;
-        g_icon_prefetch.done++;
+                                 NULL, NULL, icon_prefetch_cancelled, NULL) != 0) {
+            icon_cache_put(package, NULL, 0, 0);
+            return;
+        }
     }
+    u32* pixels = NULL;
+    int width = 0;
+    int height = 0;
+    if (ui_load_image(path, &pixels, &width, &height) != 0) {
+        icon_cache_put(package, NULL, 0, 0);
+        return;
+    }
+    icon_cache_put(package, pixels, width, height);
+    g_icon_prefetch.redraw_requested = true;
+}
+
+static void icon_prefetch_worker(void* user) {
+    (void)user;
+    while (!g_icon_prefetch.stop) {
+        const bool full = g_icon_prefetch.full;
+        char names[ICON_SNAPSHOT_MAX][64];
+        int name_count = 0;
+        int total = 0;
+        int done = 0;
+
+        if (full) {
+            for (int i = 0; i < g_manifest.count; i++) {
+                const HbPackage* package = &g_manifest.items[i];
+                if (package->icon[0] && !icon_cached(package->name))
+                    total++;
+            }
+        } else {
+            mutexLock(&g_icon_snapshot_lock);
+            name_count = g_icon_target_count;
+            for (int i = 0; i < name_count; i++)
+                snprintf(names[i], sizeof(names[i]), "%s", g_icon_targets[i]);
+            mutexUnlock(&g_icon_snapshot_lock);
+            for (int i = 0; i < name_count; i++) {
+                const HbPackage* package = package_by_name(names[i]);
+                if (package && package->icon[0] && !icon_cached(names[i]))
+                    total++;
+            }
+        }
+
+        g_icon_prefetch.done = 0;
+        g_icon_prefetch.total = total;
+        g_icon_prefetch.complete = total == 0;
+
+        if (full) {
+            for (int i = 0; i < g_manifest.count && !g_icon_prefetch.stop; i++) {
+                HbPackage* package = &g_manifest.items[i];
+                if (!package->icon[0] || icon_cached(package->name))
+                    continue;
+                icon_prepare_package(package);
+                g_icon_prefetch.done = ++done;
+            }
+        } else {
+            for (int i = 0; i < name_count && !g_icon_prefetch.stop; i++) {
+                HbPackage* package = package_by_name(names[i]);
+                if (!package || !package->icon[0] || icon_cached(names[i]))
+                    continue;
+                icon_prepare_package(package);
+                g_icon_prefetch.done = ++done;
+            }
+        }
+
+        g_icon_prefetch.complete = true;
+        /* Re-read the published page snapshot; view/category/scroll changes
+         * never stop or wait for this worker. */
+        svcSleepThread(100 * 1000 * 1000);
+    }
+    g_icon_prefetch.running = false;
+}
+
+static void icon_prefetch_set_lazy(void) {
+    g_icon_prefetch.full = false;
     g_icon_prefetch.complete = true;
 }
 
-static void icon_prefetch_stop(void) {
+/* Only used when the manifest is about to be freed or the app is exiting.
+ * Never called from view/category/scroll handlers. */
+static void icon_prefetch_shutdown(void) {
     if (!g_icon_prefetch.running)
         return;
     g_icon_prefetch.stop = true;
     threadWaitForExit(&g_icon_prefetch.thread);
     threadClose(&g_icon_prefetch.thread);
     g_icon_prefetch.running = false;
+    g_icon_prefetch.stop = false;
 }
 
 static void icon_prefetch_start(bool full) {
-    icon_prefetch_stop();
     if (!g_network_ready || !g_manifest.count)
         return;
-    g_icon_prefetch.stop = false;
-    g_icon_prefetch.complete = false;
-    g_icon_prefetch.done = 0;
-    g_icon_prefetch.total = 0;
     g_icon_prefetch.full = full;
+    g_icon_prefetch.complete = false;
+    if (g_icon_prefetch.running)
+        return;
+    g_icon_prefetch.stop = false;
     if (R_FAILED(threadCreate(&g_icon_prefetch.thread, icon_prefetch_worker, NULL,
                               NULL, 0x40000, 0x2C, -2)))
         return;
@@ -1502,35 +1616,20 @@ static bool icon_prefetch_take_redraw(void) {
 }
 
 static const CachedIcon* icon_for(const HbPackage* package) {
+    if (!package)
+        return NULL;
+    /* Draw-only lookup: the background worker already downloaded and decoded
+     * the image. No file access, no PNG decode, no HTTP can happen here. */
+    mutexLock(&g_icon_lock);
     for (int i = 0; i < g_icon_count; i++) {
-        if (strcmp(g_icons[i].name, package->name) == 0)
-            return g_icons[i].pixels ? &g_icons[i] : NULL;
+        if (strcmp(g_icons[i].name, package->name) == 0) {
+            const CachedIcon* found = g_icons[i].pixels ? &g_icons[i] : NULL;
+            mutexUnlock(&g_icon_lock);
+            return found;
+        }
     }
-
-    if (!package->icon[0]) {
-        cache_icon(package, NULL, 0, 0);
-        return NULL;
-    }
-    if (!g_network_ready)
-        return NULL;
-
-    char path[512];
-    snprintf(path, sizeof(path), ICON_DIR "/%s.img", package->name);
-    if (access(path, F_OK) != 0) {
-        /* Never download from the draw path. A synchronous HTTP fetch here can
-         * block for 15-20 seconds and freeze the whole app during a scroll.
-         * The background prefetch worker fills the cache and requests a redraw. */
-        return NULL;
-    }
-
-    u32* pixels = NULL;
-    int width = 0;
-    int height = 0;
-    if (ui_load_image(path, &pixels, &width, &height) != 0) {
-        cache_icon(package, NULL, 0, 0);
-        return NULL;
-    }
-    return cache_icon(package, pixels, width, height);
+    mutexUnlock(&g_icon_lock);
+    return NULL;
 }
 
 static const char* display_version(const HbPackage* package) {
@@ -1953,6 +2052,7 @@ static void draw_shop_content(Ui* ui) {
         readme_for(selected);
     const int page_size = view_page_size();
     const int first = g_scroll_page * page_size;
+    icon_publish_targets(first, page_size, visible);
     if (visible) {
         for (int slot = 0; slot < page_size; slot++) {
             const int index = first + slot;
@@ -4178,7 +4278,7 @@ static void refresh_catalogs(bool fetch) {
     /* g_manifest.items may be reallocated only during this refresh. No UI/state
      * pointer may survive across it; g_visible and package_state use indices
      * or are rebuilt after loading. */
-    icon_prefetch_stop();
+    icon_prefetch_shutdown();
     char error[256] = {0};
     int failures = 0;
     hb_list_free(&g_manifest);
@@ -4916,9 +5016,13 @@ static bool handle_shop_touch(const TouchRegion* region, int x, int y) {
     switch (region->kind) {
         case TCH_CATEGORY:
             g_category = region->index;
+            /* Tabs must rebuild the visible list; otherwise the old unfiltered
+             * list stays on screen even though the tab looks active. */
+            invalidate_visible();
             g_selected = 0;
             g_scroll_page = 0;
             clamp_selection();
+            set_status("Category: %s", kCategoryNames[g_category]);
             draw_shop(g_ui);
             return true;
         case TCH_ITEM:
@@ -5180,6 +5284,8 @@ int main(void) {
     if (ui_init(&ui, error, sizeof(error)) != 0)
         return 1;
     g_ui = &ui;
+    mutexInit(&g_icon_lock);
+    mutexInit(&g_icon_snapshot_lock);
     draw_loading(&ui, "Starting...");
 
     padConfigureInput(1, HidNpadStyleSet_NpadStandard);
@@ -5228,7 +5334,7 @@ int main(void) {
                !g_icon_prefetch.complete) {
             padUpdate(&pad);
             if (padGetButtonsDown(&pad) & HidNpadButton_B) {
-                icon_prefetch_stop();
+                icon_prefetch_set_lazy();
                 break;
             }
             draw_icon_loading(&ui, g_icon_prefetch.done, g_icon_prefetch.total,
@@ -5303,7 +5409,7 @@ int main(void) {
         if (g_icon_load_all_screen) {
             if ((down & HidNpadButton_B) || key_exit ||
                 (touch_region && touch_region->kind == TCH_FOOTER_EXIT)) {
-                icon_prefetch_stop();
+                icon_prefetch_set_lazy();
                 g_icon_load_all_screen = false;
                 draw_shop(&ui);
             } else if (g_icon_prefetch.complete) {
@@ -5318,15 +5424,8 @@ int main(void) {
             continue;
         }
 
-        {
-            static int icon_page = -1;
-            if (!g_icon_prefetch.full && g_manifest.count > ICON_LAZY_THRESHOLD &&
-                g_scroll_page != icon_page) {
-                icon_page = g_scroll_page;
-                if (g_icon_prefetch.complete)
-                    icon_prefetch_start(false);
-            }
-        }
+        /* Icon targets are published from draw_shop_content(); the worker
+         * follows them continuously, so no page-change restart is needed. */
 
         {
             int sync_result = 0;
@@ -5720,7 +5819,7 @@ int main(void) {
 
     save_nav_state_now();
     catalog_sync_shutdown();
-    icon_prefetch_stop();
+    icon_prefetch_shutdown();
     free_icons();
     http_global_exit();
     ui_exit(&ui);
