@@ -70,6 +70,9 @@ static const char* const kProgressAssets[PROGRESS_ASSET_COUNT] = {
 #define LIST_ROW_HEIGHT 64
 #define CARD_ROW_HEIGHT 264
 #define CARD_HEIGHT 248
+/* Small catalogs load every icon behind a progress screen. Larger ones only
+ * load the visible page plus one page ahead while scrolling. */
+#define ICON_LAZY_THRESHOLD 150
 #define MAX_NRO_PATH 1024
 
 extern const u8 lisa_imai_gif[];
@@ -87,6 +90,8 @@ extern const u32 lisa_imai_gif_size;
 #define COLOR_RED RGBA8(230, 120, 120, 255)
 #define COLOR_UPDATE RGBA8(255, 176, 48, 255)
 #define COLOR_UPDATE_DIM RGBA8(120, 72, 12, 255)
+#define COLOR_REINSTALL RGBA8(96, 160, 255, 255)
+#define COLOR_REINSTALL_DIM RGBA8(28, 52, 112, 255)
 #define CARD_ICON_SIZE 96
 
 static bool is_protected_path(const char* path) {
@@ -154,6 +159,7 @@ static int g_scroll_page;
 static bool g_list_view;
 static bool g_repo_manager;
 static bool g_versions_screen;
+static bool g_icon_load_all_screen;
 static int g_version_selected;
 static int g_version_scroll;
 static int g_version_count;
@@ -248,6 +254,7 @@ typedef enum {
     TCH_FOOTER_FIND,
     TCH_FOOTER_VERSIONS,
     TCH_FOOTER_CATEGORY,
+    TCH_FOOTER_ICONS,
     TCH_FOOTER_EXIT,
 } TouchKind;
 
@@ -1396,6 +1403,11 @@ typedef struct {
     Thread thread;
     bool running;
     volatile bool stop;
+    volatile bool redraw_requested;
+    volatile bool complete;
+    volatile bool full;
+    volatile int total;
+    volatile int done;
 } IconPrefetch;
 
 static IconPrefetch g_icon_prefetch;
@@ -1407,7 +1419,30 @@ static bool icon_prefetch_cancelled(void* user) {
 
 static void icon_prefetch_worker(void* user) {
     (void)user;
-    for (int i = 0; i < g_manifest.count && !g_icon_prefetch.stop; i++) {
+    const int page_size = view_page_size();
+    int start = 0;
+    int end = g_manifest.count - 1;
+    if (!g_icon_prefetch.full) {
+        start = g_scroll_page * page_size;
+        if (start < 0)
+            start = 0;
+        end = start + page_size * 2 - 1;
+        if (end >= g_manifest.count)
+            end = g_manifest.count - 1;
+    }
+    g_icon_prefetch.done = 0;
+    g_icon_prefetch.total = 0;
+    g_icon_prefetch.complete = false;
+    for (int i = start; i <= end; i++) {
+        const HbPackage* package = &g_manifest.items[i];
+        if (!package->icon[0])
+            continue;
+        char path[512];
+        snprintf(path, sizeof(path), ICON_DIR "/%s.img", package->name);
+        if (access(path, F_OK) != 0)
+            g_icon_prefetch.total++;
+    }
+    for (int i = start; i <= end && !g_icon_prefetch.stop; i++) {
         const HbPackage* package = &g_manifest.items[i];
         if (!package->icon[0])
             continue;
@@ -1417,9 +1452,12 @@ static void icon_prefetch_worker(void* user) {
             continue;
         char hash[65];
         char error[128];
-        http_download_cancel(package->icon, path, hash, error, sizeof(error),
-                             NULL, NULL, icon_prefetch_cancelled, NULL);
+        if (http_download_cancel(package->icon, path, hash, error, sizeof(error),
+                                 NULL, NULL, icon_prefetch_cancelled, NULL) == 0)
+            g_icon_prefetch.redraw_requested = true;
+        g_icon_prefetch.done++;
     }
+    g_icon_prefetch.complete = true;
 }
 
 static void icon_prefetch_stop(void) {
@@ -1431,12 +1469,15 @@ static void icon_prefetch_stop(void) {
     g_icon_prefetch.running = false;
 }
 
-static void icon_prefetch_ensure(void) {
-    if (g_icon_prefetch.running)
-        return;
+static void icon_prefetch_start(bool full) {
+    icon_prefetch_stop();
     if (!g_network_ready || !g_manifest.count)
         return;
     g_icon_prefetch.stop = false;
+    g_icon_prefetch.complete = false;
+    g_icon_prefetch.done = 0;
+    g_icon_prefetch.total = 0;
+    g_icon_prefetch.full = full;
     if (R_FAILED(threadCreate(&g_icon_prefetch.thread, icon_prefetch_worker, NULL,
                               NULL, 0x40000, 0x2C, -2)))
         return;
@@ -1445,6 +1486,19 @@ static void icon_prefetch_ensure(void) {
         return;
     }
     g_icon_prefetch.running = true;
+}
+
+static void icon_prefetch_ensure(void) {
+    if (g_icon_prefetch.running)
+        return;
+    icon_prefetch_start(g_manifest.count <= ICON_LAZY_THRESHOLD);
+}
+
+static bool icon_prefetch_take_redraw(void) {
+    if (!g_icon_prefetch.redraw_requested)
+        return false;
+    g_icon_prefetch.redraw_requested = false;
+    return true;
 }
 
 static const CachedIcon* icon_for(const HbPackage* package) {
@@ -1463,12 +1517,10 @@ static const CachedIcon* icon_for(const HbPackage* package) {
     char path[512];
     snprintf(path, sizeof(path), ICON_DIR "/%s.img", package->name);
     if (access(path, F_OK) != 0) {
-        char hash[65];
-        char error[128];
-        if (http_download(package->icon, path, hash, error, sizeof(error)) != 0) {
-            cache_icon(package, NULL, 0, 0);
-            return NULL;
-        }
+        /* Never download from the draw path. A synchronous HTTP fetch here can
+         * block for 15-20 seconds and freeze the whole app during a scroll.
+         * The background prefetch worker fills the cache and requests a redraw. */
+        return NULL;
     }
 
     u32* pixels = NULL;
@@ -1502,6 +1554,24 @@ static void draw_loading(Ui* ui, const char* message) {
     ui_end(ui);
 }
 
+static void draw_icon_loading(Ui* ui, int done, int total, const char* message) {
+    ui_begin(ui);
+    ui_clear(ui, COLOR_BACKGROUND);
+    ui_rect(ui, 0, 0, UI_WIDTH, 56, COLOR_PANEL);
+    ui_text(ui, 24, 14, "SW2 Store", 24, COLOR_TEXT);
+    ui_text(ui, 24, 280, message, 22, COLOR_TEXT);
+    char progress[64];
+    snprintf(progress, sizeof(progress), "%d / %d", done, total);
+    ui_text(ui, 24, 330, progress, 34, COLOR_ACCENT);
+    if (total > 0) {
+        const int bar_width = 872;
+        ui_rect(ui, 24, 390, bar_width, 12, COLOR_CARD);
+        ui_rect(ui, 24, 390, bar_width * done / total, 12, COLOR_ACCENT);
+    }
+    ui_text(ui, 24, 430, "B to skip and continue", 15, COLOR_MUTED);
+    ui_end(ui);
+}
+
 static void draw_category_tabs(Ui* ui) {
     int x = 24;
     for (int i = CAT_ALL; i < CAT_COUNT; i++) {
@@ -1527,6 +1597,11 @@ static bool package_touch_installable(const HbPackage* package) {
 static bool package_has_update(const HbPackage* package) {
     const InstalledState* state = package_state(package);
     return state && state->installed && state->update;
+}
+
+static bool package_is_installed(const HbPackage* package) {
+    const InstalledState* state = package_state(package);
+    return state && state->installed;
 }
 
 static const char* package_action_label(const HbPackage* package) {
@@ -1588,16 +1663,21 @@ static void draw_card(Ui* ui, const HbPackage* package, int x, int y, bool selec
     const int button_height = 28;
     const bool active = package_touch_installable(package);
     const bool update_action = active && package_has_update(package);
+    const bool reinstall_action = active && !update_action && package_is_installed(package);
     const char* label = package_action_label(package);
     ui_rect(ui, button_x, button_y, button_width, button_height,
             update_action ? COLOR_UPDATE_DIM
-                          : (active ? COLOR_ACCENT_DIM : COLOR_PANEL));
+                          : (reinstall_action ? COLOR_REINSTALL_DIM
+                                              : (active ? COLOR_ACCENT_DIM : COLOR_PANEL)));
     if (update_action)
         ui_rect(ui, button_x, button_y, button_width, 3, COLOR_UPDATE);
+    else if (reinstall_action)
+        ui_rect(ui, button_x, button_y, button_width, 3, COLOR_REINSTALL);
     const int label_width = ui_text_width(ui, label, 12);
     ui_text(ui, button_x + (button_width - label_width) / 2, button_y + 7,
             label, 12, update_action ? COLOR_UPDATE
-                                     : (active ? COLOR_TEXT : COLOR_MUTED));
+                                     : (reinstall_action ? COLOR_REINSTALL
+                                                         : (active ? COLOR_TEXT : COLOR_MUTED)));
     touch_add(x, y, width, height, TCH_ITEM, index);
     if (active)
         touch_add(button_x, button_y, button_width, button_height,
@@ -1664,16 +1744,21 @@ static void draw_list_row(Ui* ui, const HbPackage* package, int x, int y, int wi
     const int button_height = 24;
     const bool active = package_touch_installable(package);
     const bool update_action = active && package_has_update(package);
+    const bool reinstall_action = active && !update_action && package_is_installed(package);
     const char* label = package_action_label(package);
     ui_rect(ui, button_x, button_y, button_width, button_height,
             update_action ? COLOR_UPDATE_DIM
-                          : (active ? COLOR_ACCENT_DIM : COLOR_PANEL));
+                          : (reinstall_action ? COLOR_REINSTALL_DIM
+                                              : (active ? COLOR_ACCENT_DIM : COLOR_PANEL)));
     if (update_action)
         ui_rect(ui, button_x, button_y, button_width, 2, COLOR_UPDATE);
+    else if (reinstall_action)
+        ui_rect(ui, button_x, button_y, button_width, 2, COLOR_REINSTALL);
     const int label_width = ui_text_width(ui, label, 11);
     ui_text(ui, button_x + (button_width - label_width) / 2, button_y + 6,
             label, 11, update_action ? COLOR_UPDATE
-                                     : (active ? COLOR_TEXT : COLOR_MUTED));
+                                     : (reinstall_action ? COLOR_REINSTALL
+                                                         : (active ? COLOR_TEXT : COLOR_MUTED)));
     touch_add(x, y, width, height, TCH_ITEM, index);
     if (active)
         touch_add(button_x, button_y, button_width, button_height,
@@ -1757,6 +1842,15 @@ static void draw_update_button(Ui* ui, int x, int y, int width, int height,
             RGBA8(28, 16, 4, 255));
 }
 
+static void draw_reinstall_button(Ui* ui, int x, int y, int width, int height,
+                                  const char* label) {
+    ui_rect(ui, x, y, width, height, COLOR_REINSTALL_DIM);
+    ui_rect(ui, x, y, width, 4, COLOR_REINSTALL);
+    ui_rect(ui, x, y + height - 3, width, 3, COLOR_REINSTALL);
+    const int text_width = ui_text_width(ui, label, 15);
+    ui_text(ui, x + (width - text_width) / 2, y + 13, label, 15, COLOR_TEXT);
+}
+
 static void draw_danger_button(Ui* ui, int x, int y, int width, int height,
                                const char* label) {
     ui_rect(ui, x, y, width, height, COLOR_RED);
@@ -1820,11 +1914,20 @@ static void draw_footer_chips(Ui* ui) {
         {"L3 find", TCH_FOOTER_FIND},
         {"RS ver", TCH_FOOTER_VERSIONS},
         {"Cat", TCH_FOOTER_CATEGORY},
+        {"Icons wait", TCH_FOOTER_ICONS},
         {"B exit", TCH_FOOTER_EXIT},
     };
     ui_rect(ui, 0, 660, UI_WIDTH, 60, COLOR_PANEL);
     if (g_status[0])
         ui_text_truncated(ui, 24, 668, g_status, 13, COLOR_TEXT, UI_WIDTH - 48);
+    if (!g_icon_prefetch.complete && g_icon_prefetch.total > 0) {
+        char icon_progress[48];
+        snprintf(icon_progress, sizeof(icon_progress), "Icons %d/%d",
+                 g_icon_prefetch.done, g_icon_prefetch.total);
+        const int progress_width = ui_text_width(ui, icon_progress, 13);
+        ui_text(ui, UI_WIDTH - 24 - progress_width, 668, icon_progress, 13,
+                COLOR_ACCENT);
+    }
     int x = 24;
     const int y = 688;
     const int height = 24;
@@ -2032,8 +2135,12 @@ static void draw_shop_content(Ui* ui) {
         } else {
             snprintf(primary_label, sizeof(primary_label), "%s", "Local / protected");
         }
+        const bool selected_reinstall = package_touch_installable(selected) &&
+                                        selected_installed && !selected_update;
         if (selected_update)
             draw_update_button(ui, 958, button_y, 268, 42, primary_label);
+        else if (selected_reinstall)
+            draw_reinstall_button(ui, 958, button_y, 268, 42, primary_label);
         else
             draw_primary_button(ui, 958, button_y, 268, 42, primary_label);
         if (selected_installed)
@@ -4927,6 +5034,18 @@ static bool handle_shop_touch(const TouchRegion* region, int x, int y) {
             cycle_category(1);
             draw_shop(g_ui);
             return true;
+        case TCH_FOOTER_ICONS:
+            if (g_manifest.count > ICON_LAZY_THRESHOLD && g_network_ready) {
+                g_icon_load_all_screen = true;
+                icon_prefetch_start(true);
+                draw_icon_loading(g_ui, g_icon_prefetch.done,
+                                  g_icon_prefetch.total,
+                                  "Loading remaining icons...");
+            } else {
+                set_status("Icons are already loading in the background.");
+                draw_shop(g_ui);
+            }
+            return true;
         case TCH_FOOTER_EXIT:
             g_quit = true;
             return true;
@@ -5102,6 +5221,21 @@ int main(void) {
     draw_loading(&ui, "Loading local catalog...");
     refresh_catalogs(false);
     restore_nav_state();
+    if (g_manifest.count > 0 && g_manifest.count <= ICON_LAZY_THRESHOLD &&
+        g_network_ready) {
+        icon_prefetch_start(true);
+        while (appletMainLoop() && g_icon_prefetch.running &&
+               !g_icon_prefetch.complete) {
+            padUpdate(&pad);
+            if (padGetButtonsDown(&pad) & HidNpadButton_B) {
+                icon_prefetch_stop();
+                break;
+            }
+            draw_icon_loading(&ui, g_icon_prefetch.done, g_icon_prefetch.total,
+                              "Loading icons...");
+        }
+        g_status[0] = '\0';
+    }
     draw_shop(&ui);
     if (catalog_sync_start())
         set_status("Syncing catalog in background...");
@@ -5166,6 +5300,34 @@ int main(void) {
         if (touch_tap)
             touch_mark_handled();
 
+        if (g_icon_load_all_screen) {
+            if ((down & HidNpadButton_B) || key_exit ||
+                (touch_region && touch_region->kind == TCH_FOOTER_EXIT)) {
+                icon_prefetch_stop();
+                g_icon_load_all_screen = false;
+                draw_shop(&ui);
+            } else if (g_icon_prefetch.complete) {
+                g_icon_load_all_screen = false;
+                set_status("All icons loaded.");
+                draw_shop(&ui);
+            } else {
+                draw_icon_loading(&ui, g_icon_prefetch.done, g_icon_prefetch.total,
+                                  "Loading remaining icons...");
+            }
+            memcpy(g_previous_keys, keyboard.keys, sizeof(g_previous_keys));
+            continue;
+        }
+
+        {
+            static int icon_page = -1;
+            if (!g_icon_prefetch.full && g_manifest.count > ICON_LAZY_THRESHOLD &&
+                g_scroll_page != icon_page) {
+                icon_page = g_scroll_page;
+                if (g_icon_prefetch.complete)
+                    icon_prefetch_start(false);
+            }
+        }
+
         {
             int sync_result = 0;
             char sync_error[256] = "";
@@ -5193,6 +5355,8 @@ int main(void) {
         }
 
         bool frame_changed = false;
+        if (icon_prefetch_take_redraw() && !g_touch_down)
+            draw_shop(&ui);
         if (tick_scroll_inertia(frame_dt_ms, &frame_changed))
             draw_shop(&ui);
         (void)frame_changed;
