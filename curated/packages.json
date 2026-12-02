@@ -16,10 +16,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/blacklist-tool-switch2.jpg",
       "source": "Curated",
       "category": "system",
-      "stars": 83,
+      "stars": 85,
       "activity_score": 90,
-      "downloads": 685,
-      "metrics_at": "2026-12-02T05:57:02Z"
+      "downloads": 693,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "brewstore",
@@ -38,9 +38,9 @@
       "source": "Curated",
       "category": "system",
       "stars": 30,
-      "activity_score": 74,
-      "downloads": 15,
-      "metrics_at": "2026-12-02T05:00:27Z",
+      "activity_score": 76,
+      "downloads": 25,
+      "metrics_at": "2026-12-02T13:32:38Z",
       "size": 1004582,
       "published": 1796172239
     },
@@ -62,8 +62,8 @@
       "category": "system",
       "stars": 17,
       "activity_score": 87,
-      "downloads": 1202,
-      "metrics_at": "2026-12-02T05:57:02Z"
+      "downloads": 1206,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "game-vault",
@@ -83,8 +83,8 @@
       "category": "system",
       "stars": 65,
       "activity_score": 88,
-      "downloads": 502,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 507,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "InternalSpeaker",
@@ -104,8 +104,8 @@
       "category": "system",
       "stars": 3,
       "activity_score": 77,
-      "downloads": 181,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 183,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "iz2s-cheese",
@@ -126,8 +126,8 @@
       "category": "system",
       "stars": 14,
       "activity_score": 79,
-      "downloads": 119,
-      "metrics_at": "2026-12-02T05:57:02Z"
+      "downloads": 121,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "IZtwiNS2-0.11.0",
@@ -147,8 +147,8 @@
       "category": "system",
       "stars": 3,
       "activity_score": 70,
-      "downloads": 24,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 27,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "kaidump",
@@ -170,8 +170,8 @@
       "category": "system",
       "stars": 37,
       "activity_score": 86,
-      "downloads": 398,
-      "metrics_at": "2026-12-02T05:57:02Z"
+      "downloads": 414,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "Moader",
@@ -192,8 +192,8 @@
       "category": "system",
       "stars": 11,
       "activity_score": 74,
-      "downloads": 36,
-      "metrics_at": "2026-12-01T15:43:55Z"
+      "downloads": 37,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "n-launcher",
@@ -215,9 +215,9 @@
       "size": 20387015,
       "published": 1796146163,
       "stars": 38,
-      "activity_score": 80,
-      "downloads": 71,
-      "metrics_at": "2026-12-02T05:57:02Z"
+      "activity_score": 81,
+      "downloads": 92,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "nhse",
@@ -237,8 +237,8 @@
       "category": "system",
       "stars": 7,
       "activity_score": 73,
-      "downloads": 40,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 41,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "nx2-flow-menu",
@@ -262,10 +262,10 @@
       "install_as": "sdmc:/switch/nx2-flow/nx2-flow.nro",
       "size": 7231867,
       "published": 1796091096,
-      "stars": 129,
+      "stars": 131,
       "activity_score": 69,
       "downloads": 244,
-      "metrics_at": "2026-12-02T05:57:02Z"
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "ounceshell",
@@ -331,8 +331,8 @@
       "category": "system",
       "stars": 6,
       "activity_score": 79,
-      "downloads": 286,
-      "metrics_at": "2026-12-02T05:57:02Z"
+      "downloads": 288,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "Switch2-HBmenu-Home",
@@ -353,8 +353,8 @@
       "category": "system",
       "stars": 10,
       "activity_score": 74,
-      "downloads": 39,
-      "metrics_at": "2026-12-02T05:00:27Z",
+      "downloads": 41,
+      "metrics_at": "2026-12-02T13:32:38Z",
       "install_as": "sdmc:/switch/Switch2-HBmenu-Home.nro"
     },
     {
@@ -396,8 +396,8 @@
       "category": "emulator",
       "stars": 30,
       "activity_score": 86,
-      "downloads": 437,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 439,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "dolphin",
@@ -417,8 +417,8 @@
       "category": "emulator",
       "stars": 22,
       "activity_score": 84,
-      "downloads": 407,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 411,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "eden-switch2",
@@ -436,10 +436,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/eden-switch2.jpg",
       "source": "Curated",
       "category": "emulator",
-      "stars": 34,
+      "stars": 33,
       "activity_score": 86,
-      "downloads": 438,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 456,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "mgba",
@@ -459,8 +459,8 @@
       "category": "emulator",
       "stars": 6,
       "activity_score": 78,
-      "downloads": 219,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 222,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "nces-switch2",
@@ -480,8 +480,8 @@
       "category": "emulator",
       "stars": 4,
       "activity_score": 74,
-      "downloads": 83,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 85,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "PPSSPP-switch2",
@@ -501,8 +501,8 @@
       "category": "emulator",
       "stars": 4,
       "activity_score": 76,
-      "downloads": 157,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 158,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "psp2i",
@@ -523,8 +523,8 @@
       "category": "emulator",
       "stars": 2,
       "activity_score": 64,
-      "downloads": 5,
-      "metrics_at": "2026-12-02T05:00:27Z",
+      "downloads": 6,
+      "metrics_at": "2026-12-02T13:32:38Z",
       "published": 1796072443
     },
     {
@@ -550,8 +550,8 @@
       "published": 1795651645,
       "stars": 40,
       "activity_score": 85,
-      "downloads": 293,
-      "metrics_at": "2026-12-02T05:57:02Z"
+      "downloads": 295,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "sw2store",
@@ -588,9 +588,9 @@
       "source": "Curated",
       "category": "emulator",
       "stars": 23,
-      "activity_score": 72,
-      "downloads": 10,
-      "metrics_at": "2026-12-02T05:00:27Z",
+      "activity_score": 73,
+      "downloads": 14,
+      "metrics_at": "2026-12-02T13:32:38Z",
       "published": 1796167777
     },
     {
@@ -611,9 +611,9 @@
       "source": "Curated",
       "category": "emulator",
       "stars": 15,
-      "activity_score": 73,
-      "downloads": 20,
-      "metrics_at": "2026-12-02T05:00:27Z",
+      "activity_score": 75,
+      "downloads": 33,
+      "metrics_at": "2026-12-02T13:32:38Z",
       "published": 1796167773
     },
     {
@@ -634,9 +634,9 @@
       "source": "Curated",
       "category": "emulator",
       "stars": 4,
-      "activity_score": 67,
-      "downloads": 10,
-      "metrics_at": "2026-12-02T05:00:27Z",
+      "activity_score": 68,
+      "downloads": 15,
+      "metrics_at": "2026-12-02T13:32:38Z",
       "published": 1796167781
     },
     {
@@ -674,8 +674,8 @@
       "category": "emulator",
       "stars": 191,
       "activity_score": 89,
-      "downloads": 241,
-      "metrics_at": "2026-12-02T05:57:02Z"
+      "downloads": 248,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "bad-apple-switch",
@@ -695,8 +695,8 @@
       "category": "media",
       "stars": 5,
       "activity_score": 78,
-      "downloads": 216,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 218,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "KaiPlayer",
@@ -717,8 +717,8 @@
       "category": "media",
       "stars": 11,
       "activity_score": 76,
-      "downloads": 66,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 68,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "KaiRadio",
@@ -738,8 +738,8 @@
       "category": "media",
       "stars": 3,
       "activity_score": 74,
-      "downloads": 74,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 75,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "KaiReader",
@@ -760,8 +760,8 @@
       "category": "media",
       "stars": 5,
       "activity_score": 72,
-      "downloads": 40,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 41,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "KaiTube-beta0.0.2",
@@ -798,8 +798,8 @@
       "category": "media",
       "stars": 10,
       "activity_score": 77,
-      "downloads": 84,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 86,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "nx2-torrent-player",
@@ -819,8 +819,8 @@
       "category": "media",
       "stars": 42,
       "activity_score": 81,
-      "downloads": 81,
-      "metrics_at": "2026-12-01T15:43:55Z"
+      "downloads": 84,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "NXGallery-hen",
@@ -840,8 +840,8 @@
       "category": "media",
       "stars": 8,
       "activity_score": 81,
-      "downloads": 319,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 320,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "SwitchfinNX2",
@@ -861,8 +861,8 @@
       "category": "media",
       "stars": 6,
       "activity_score": 75,
-      "downloads": 97,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 98,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "uninstalled-switch2iptv",
@@ -882,8 +882,8 @@
       "category": "media",
       "stars": 4,
       "activity_score": 74,
-      "downloads": 79,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 81,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "akira",
@@ -904,8 +904,8 @@
       "category": "network",
       "stars": 19,
       "activity_score": 79,
-      "downloads": 89,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 95,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "chromium-nx2",
@@ -925,8 +925,8 @@
       "category": "network",
       "stars": 105,
       "activity_score": 90,
-      "downloads": 497,
-      "metrics_at": "2026-12-02T05:57:02Z"
+      "downloads": 504,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "netsurf-switch2",
@@ -946,8 +946,8 @@
       "category": "network",
       "stars": 1,
       "activity_score": 70,
-      "downloads": 50,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 52,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "ns2-fwftp",
@@ -967,8 +967,8 @@
       "category": "network",
       "stars": 6,
       "activity_score": 76,
-      "downloads": 114,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 115,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "ouncemtp",
@@ -988,8 +988,8 @@
       "category": "network",
       "stars": 17,
       "activity_score": 85,
-      "downloads": 698,
-      "metrics_at": "2026-12-02T05:57:02Z"
+      "downloads": 701,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "punktfunk",
@@ -1009,8 +1009,8 @@
       "category": "network",
       "stars": 2,
       "activity_score": 71,
-      "downloads": 54,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 55,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "stremnx2",
@@ -1030,8 +1030,8 @@
       "category": "network",
       "stars": 5,
       "activity_score": 75,
-      "downloads": 77,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 78,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "super-moonlight",
@@ -1051,8 +1051,8 @@
       "category": "network",
       "stars": 20,
       "activity_score": 80,
-      "downloads": 108,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 112,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "Switch_90DNS_tester",
@@ -1072,8 +1072,8 @@
       "category": "network",
       "stars": 6,
       "activity_score": 83,
-      "downloads": 937,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 943,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "BeatsaberNS2",
@@ -1110,8 +1110,8 @@
       "category": "ports",
       "stars": 2,
       "activity_score": 68,
-      "downloads": 19,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 22,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "dkc2",
@@ -1132,8 +1132,8 @@
       "category": "ports",
       "stars": 6,
       "activity_score": 72,
-      "downloads": 40,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 41,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "dkc3",
@@ -1155,8 +1155,8 @@
       "category": "ports",
       "stars": 8,
       "activity_score": 72,
-      "downloads": 23,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 24,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "doom",
@@ -1176,8 +1176,8 @@
       "category": "ports",
       "stars": 3,
       "activity_score": 72,
-      "downloads": 48,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 49,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "dusklight",
@@ -1197,8 +1197,8 @@
       "category": "ports",
       "stars": 12,
       "activity_score": 83,
-      "downloads": 449,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 450,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "KaiKart-0.4.1",
@@ -1218,8 +1218,8 @@
       "category": "ports",
       "stars": 14,
       "activity_score": 77,
-      "downloads": 57,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 59,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "kaizhar-2126.2-kaizhar3",
@@ -1239,8 +1239,8 @@
       "category": "ports",
       "stars": 21,
       "activity_score": 83,
-      "downloads": 254,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 256,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "lswtcs-sx2",
@@ -1260,8 +1260,8 @@
       "category": "ports",
       "stars": 2,
       "activity_score": 69,
-      "downloads": 27,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 28,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "melee-switch2-port",
@@ -1283,8 +1283,8 @@
       "category": "ports",
       "stars": 6,
       "activity_score": 72,
-      "downloads": 35,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 36,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "NFSHP2-Switch2",
@@ -1304,8 +1304,8 @@
       "category": "ports",
       "stars": 4,
       "activity_score": 72,
-      "downloads": 50,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 51,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "nx2-brerun",
@@ -1325,8 +1325,8 @@
       "category": "ports",
       "stars": 63,
       "activity_score": 84,
-      "downloads": 140,
-      "metrics_at": "2026-12-02T05:57:02Z",
+      "downloads": 173,
+      "metrics_at": "2026-12-02T13:32:38Z",
       "install_as": "sdmc:/iz2s/modules/nx2-brerun/launcher.nro",
       "alias": "sdmc:/iz2s/modules/nx2-brerun/launcher.nro",
       "size": 47415212,
@@ -1354,10 +1354,10 @@
       "install_as": "sdmc:/switch/nx2-flow/nx2-game.nro",
       "size": 7231867,
       "published": 1796091096,
-      "stars": 129,
+      "stars": 131,
       "activity_score": 69,
       "downloads": 244,
-      "metrics_at": "2026-12-02T05:57:02Z"
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "nxengine",
@@ -1377,8 +1377,8 @@
       "category": "ports",
       "stars": 1,
       "activity_score": 71,
-      "downloads": 62,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 63,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "openrct2",
@@ -1398,8 +1398,8 @@
       "category": "ports",
       "stars": 5,
       "activity_score": 75,
-      "downloads": 80,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 83,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "uninstalled-LIGH_IS_GREEN",
@@ -1440,8 +1440,8 @@
       "category": "ports",
       "stars": 3,
       "activity_score": 75,
-      "downloads": 120,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 121,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "abreloaded_nx",
@@ -1461,8 +1461,8 @@
       "category": "other",
       "stars": 4,
       "activity_score": 75,
-      "downloads": 114,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 115,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "dekopon-v0.9.1",
@@ -1482,8 +1482,8 @@
       "category": "other",
       "stars": 9,
       "activity_score": 79,
-      "downloads": 134,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 137,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "Donut",
@@ -1502,9 +1502,9 @@
       "source": "Curated",
       "category": "other",
       "stars": 4,
-      "activity_score": 75,
-      "downloads": 131,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "activity_score": 76,
+      "downloads": 133,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "green-nx-switch2",
@@ -1524,8 +1524,8 @@
       "category": "network",
       "stars": 6,
       "activity_score": 76,
-      "downloads": 108,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "downloads": 110,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "SwitchNOW-switch2",
@@ -1544,9 +1544,9 @@
       "source": "Curated",
       "category": "network",
       "stars": 5,
-      "activity_score": 75,
-      "downloads": 98,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "activity_score": 76,
+      "downloads": 99,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "toronja-switch2",
@@ -1564,10 +1564,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/toronja-switch2.jpg",
       "source": "Curated",
       "category": "emulator",
-      "stars": 11,
+      "stars": 12,
       "activity_score": 78,
-      "downloads": 107,
-      "metrics_at": "2026-12-01T15:43:55Z"
+      "downloads": 109,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "uninstalled-ButtonBreakSwitch2",
@@ -1588,9 +1588,9 @@
       "published": 1795901485,
       "category": "other",
       "stars": 1,
-      "activity_score": 64,
-      "downloads": 8,
-      "metrics_at": "2026-12-02T05:00:27Z"
+      "activity_score": 65,
+      "downloads": 11,
+      "metrics_at": "2026-12-02T13:32:38Z"
     },
     {
       "name": "uninstalled-mzmnx",
@@ -1672,9 +1672,9 @@
       "published": 1796106775,
       "size": 26946426,
       "stars": 1,
-      "activity_score": 64,
-      "downloads": 8,
-      "metrics_at": "2026-12-02T05:00:27Z",
+      "activity_score": 65,
+      "downloads": 11,
+      "metrics_at": "2026-12-02T13:32:38Z",
       "source": "Curated",
       "shortcut": true
     },
@@ -1696,8 +1696,8 @@
       "size": 21380645,
       "stars": 21,
       "activity_score": 81,
-      "downloads": 140,
-      "metrics_at": "2026-12-02T05:57:02Z",
+      "downloads": 150,
+      "metrics_at": "2026-12-02T13:32:38Z",
       "source": "Curated",
       "shortcut": true
     },
@@ -1740,8 +1740,8 @@
       "published": 1795105954,
       "stars": 22,
       "activity_score": 82,
-      "metrics_at": "2026-12-02T05:00:27Z",
-      "downloads": 207
+      "metrics_at": "2026-12-02T13:32:38Z",
+      "downloads": 208
     },
     {
       "name": "civ-autoloader",
