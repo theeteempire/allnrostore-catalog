@@ -1,5 +1,48 @@
 {
-  "generated_at": "2026-11-29T02:47:03Z",
-  "policy": "Trusted-owner discovery; verified entries are promoted to curated.",
-  "packages": []
+  "generated_at": "2026-12-02T05:00:26Z",
+  "policy": "Trusted-owner discovery; every entry has a downloaded and hashed direct .nro asset.",
+  "packages": [
+    {
+      "name": "kaijam",
+      "title": "kaijam",
+      "author": "mizuiroame",
+      "description": "Metronome, reference tones and a plucked-string tuner for Switch 2 homebrew (kaiHEN), with the console's own microphone. Sample-exact clicks, time signatures and accents, strings of guitars, basses, ukulele and more.",
+      "url": "https://github.com/mizuiroame/kaijam",
+      "version": "0.1.1",
+      "release_tag": "v0.1.1",
+      "asset": "KaiJam.nro",
+      "download_url": "https://github.com/mizuiroame/kaijam/releases/download/v0.1.1/KaiJam.nro",
+      "sha256": "485daad611d2ec9819afce5cd4121432532d6a6d94d545e6fff0bcf8db1dcf1d",
+      "icon": "https://github.com/mizuiroame.png?size=200",
+      "target": "sdmc:/switch/kaijam",
+      "category": "emulator",
+      "published": "1796179360",
+      "size": 18286315,
+      "stars": 0,
+      "activity_score": 55,
+      "downloads": 4,
+      "metrics_at": "2026-12-02T05:00:27Z"
+    },
+    {
+      "name": "kaiphotos",
+      "title": "kaiphotos",
+      "author": "mizuiroame",
+      "description": "Photo viewer for Switch 2 homebrew (kaiHEN): your photos on the SD card by date, album and folder. JPEG, PNG, WebP and GIF, zoom to every pixel, favorites and a slideshow. Read-only. 9 languages.",
+      "url": "https://github.com/mizuiroame/kaiphotos",
+      "version": "0.1.0",
+      "release_tag": "v0.1.0",
+      "asset": "KaiPhotos.nro",
+      "download_url": "https://github.com/mizuiroame/kaiphotos/releases/download/v0.1.0/KaiPhotos.nro",
+      "sha256": "8d6791b3b81927412a838aa7c7d756953885e4288fe254d28f58da585f51c43c",
+      "icon": "https://github.com/mizuiroame.png?size=200",
+      "target": "sdmc:/switch/kaiphotos",
+      "category": "network",
+      "published": "1796150666",
+      "size": 19159057,
+      "stars": 0,
+      "activity_score": 55,
+      "downloads": 4,
+      "metrics_at": "2026-12-02T05:00:27Z"
+    }
+  ]
 }
