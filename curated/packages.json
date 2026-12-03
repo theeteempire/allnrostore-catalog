@@ -1763,6 +1763,24 @@
       "source": "Curated",
       "category": "system",
       "local_only": true
+    },
+    {
+      "name": "local-update-tool",
+      "title": "Local Update Tool",
+      "author": "AlexTech01",
+      "description": "Homebrew for Switch 2 with kaiHEN: transfers game update data from another console you own through Match Version With Local Users, including updates normally rejected. For owned consoles and games only; it does not install game dumps.",
+      "url": "https://github.com/AlexTech01/local-update-tool",
+      "version": "1.1.0",
+      "release_tag": "1.1.0",
+      "asset": "local-update-tool.nro",
+      "download_url": "https://github.com/AlexTech01/local-update-tool/releases/download/1.1.0/local-update-tool.nro",
+      "sha256": "f2cb0f41845ad767e271fae0d83a7d03893a01ea32e09693a00255875846dadc",
+      "shortcut": true,
+      "target": "sdmc:/switch/local-update-tool",
+      "source": "Curated",
+      "category": "system",
+      "size": 559301,
+      "published": 1796253465
     }
   ]
 }

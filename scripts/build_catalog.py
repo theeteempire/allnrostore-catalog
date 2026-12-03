@@ -98,6 +98,23 @@ def derived_path(package: dict) -> str:
     return f"{target}/{basename}".lower()
 
 
+BACKUP_RELEASE = "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/"
+
+
+def _slug(value: object, fallback: str, limit: int = 60) -> str:
+    text = re.sub(r"[^A-Za-z0-9._-]+", "_", str(value or "")).strip("._")
+    return (text or fallback)[:limit]
+
+
+def backup_asset_name(package: dict) -> str:
+    """Mirror of scripts/archive_nros.py::asset_name in the backup repository."""
+    return "__".join((
+        _slug(package.get("name"), "unknown", 48),
+        _slug(package.get("version"), "unknown", 24),
+        _slug(package.get("asset"), "app.nro", 64),
+    ))
+
+
 def load_entries(folder: Path, source: str) -> list[dict]:
     entries: list[dict] = []
     if not folder.is_dir():
@@ -250,6 +267,10 @@ def build() -> dict:
         description = str(package.get("description", "")).replace("Brewstore", "SW2 Store")
         package["description"] = description[:511]
         package.setdefault("category", "other")
+        download = str(package.get("download_url") or "")
+        if (download.lower().endswith(".nro") and not package.get("local_only")
+                and not package.get("member")):
+            package["backup_url"] = BACKUP_RELEASE + backup_asset_name(package)
     entries.sort(key=lambda item: (
         CATEGORIES.index(str(item.get("category", "other"))),
         str(item.get("title", item["name"])).lower(),
