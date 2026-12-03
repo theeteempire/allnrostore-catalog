@@ -1,0 +1,19 @@
+﻿{
+  "suggestions": [
+    {
+      "name": "SW2 Store Official Catalog",
+      "url": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/refs/heads/main/catalog.json",
+      "description": "Official curated SW2 Store catalog"
+    },
+    {
+      "name": "SW2 Safe Community Catalog",
+      "url": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/refs/heads/main/switch2-safe-community-catalog.json",
+      "description": "Safe community catalog entries"
+    },
+    {
+      "name": "SW2 kaiHEN Catalog",
+      "url": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/refs/heads/main/switch2-kaihen-catalog.json",
+      "description": "kaiHEN-related catalog"
+    }
+  ]
+}
