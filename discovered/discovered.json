@@ -19,9 +19,9 @@
       "published": 1796352612,
       "size": 18974443,
       "stars": 2,
-      "activity_score": 60,
-      "downloads": 8,
-      "metrics_at": "2026-12-04T15:22:23Z"
+      "activity_score": 61,
+      "downloads": 9,
+      "metrics_at": "2026-12-04T22:44:29Z"
     },
     {
       "name": "kaiphotos",
@@ -60,10 +60,10 @@
       "category": "other",
       "published": "1796338924",
       "size": 556722,
-      "stars": 15,
+      "stars": 16,
       "activity_score": 74,
-      "downloads": 107,
-      "metrics_at": "2026-12-04T18:41:48Z"
+      "downloads": 112,
+      "metrics_at": "2026-12-04T22:44:29Z"
     },
     {
       "name": "firefox-ounce",
@@ -82,9 +82,9 @@
       "published": "1796335710",
       "size": 40351709,
       "stars": 7,
-      "activity_score": 68,
-      "downloads": 35,
-      "metrics_at": "2026-12-04T18:41:48Z"
+      "activity_score": 69,
+      "downloads": 42,
+      "metrics_at": "2026-12-04T22:44:29Z"
     }
   ]
 }
