@@ -19,9 +19,9 @@
       "published": 1796352612,
       "size": 18974443,
       "stars": 2,
-      "activity_score": 61,
-      "downloads": 9,
-      "metrics_at": "2026-12-04T22:44:29Z"
+      "activity_score": 62,
+      "downloads": 13,
+      "metrics_at": "2026-12-05T22:23:06Z"
     },
     {
       "name": "kaiphotos",
@@ -40,9 +40,9 @@
       "published": 1796355507,
       "size": 20019217,
       "stars": 4,
-      "activity_score": 61,
-      "downloads": 8,
-      "metrics_at": "2026-12-04T15:22:23Z"
+      "activity_score": 63,
+      "downloads": 14,
+      "metrics_at": "2026-12-05T22:23:06Z"
     },
     {
       "name": "Kai-MTP",
@@ -60,10 +60,10 @@
       "category": "other",
       "published": "1796338924",
       "size": 556722,
-      "stars": 16,
-      "activity_score": 74,
-      "downloads": 112,
-      "metrics_at": "2026-12-04T22:44:29Z"
+      "stars": 18,
+      "activity_score": 75,
+      "downloads": 141,
+      "metrics_at": "2026-12-05T22:23:06Z"
     },
     {
       "name": "firefox-ounce",
@@ -81,10 +81,10 @@
       "category": "network",
       "published": "1796335710",
       "size": 40351709,
-      "stars": 7,
-      "activity_score": 69,
-      "downloads": 42,
-      "metrics_at": "2026-12-04T22:44:29Z"
+      "stars": 9,
+      "activity_score": 71,
+      "downloads": 71,
+      "metrics_at": "2026-12-05T22:23:06Z"
     }
   ]
 }
