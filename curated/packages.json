@@ -39,8 +39,8 @@
       "category": "system",
       "stars": 32,
       "activity_score": 78,
-      "downloads": 46,
-      "metrics_at": "2026-12-05T22:23:06Z",
+      "downloads": 48,
+      "metrics_at": "2026-12-05T22:26:36Z",
       "size": 1020966,
       "published": 1796475214
     },
@@ -219,8 +219,8 @@
       "published": 1796503220,
       "stars": 50,
       "activity_score": 76,
-      "downloads": 17,
-      "metrics_at": "2026-12-05T22:23:06Z"
+      "downloads": 18,
+      "metrics_at": "2026-12-05T22:26:36Z"
     },
     {
       "name": "nhse",
@@ -441,8 +441,8 @@
       "category": "emulator",
       "stars": 33,
       "activity_score": 87,
-      "downloads": 618,
-      "metrics_at": "2026-12-05T22:23:06Z"
+      "downloads": 619,
+      "metrics_at": "2026-12-05T22:26:36Z"
     },
     {
       "name": "mgba",
@@ -1342,10 +1342,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/nx2-brerun.jpg",
       "source": "Curated",
       "category": "ports",
-      "stars": 85,
+      "stars": 86,
       "activity_score": 86,
       "downloads": 214,
-      "metrics_at": "2026-12-05T22:23:06Z",
+      "metrics_at": "2026-12-05T22:26:36Z",
       "install_as": "sdmc:/switch/nx2-brerun/nx2-brerun.nro",
       "size": 49082284,
       "published": 1796369242
