@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:21:21Z",
+  "generated_at": "2026-12-06T01:27:29Z",
   "policy": "Trusted-owner discovery; every entry has a downloaded and hashed direct .nro asset.",
   "packages": [
     {
@@ -62,8 +62,8 @@
       "size": 556722,
       "stars": 18,
       "activity_score": 75,
-      "downloads": 142,
-      "metrics_at": "2026-12-05T23:22:03Z"
+      "downloads": 143,
+      "metrics_at": "2026-12-06T01:27:30Z"
     },
     {
       "name": "firefox-ounce",
@@ -82,9 +82,30 @@
       "published": "1796335710",
       "size": 40351709,
       "stars": 9,
-      "activity_score": 71,
-      "downloads": 72,
-      "metrics_at": "2026-12-05T23:22:03Z"
+      "activity_score": 72,
+      "downloads": 74,
+      "metrics_at": "2026-12-06T01:27:30Z"
+    },
+    {
+      "name": "sw2-nro-forwarder",
+      "title": "sw2-nro-forwarder",
+      "author": "imdella",
+      "description": "Desktop GUI & CLI to build native Switch 2 (04...) HOME menu .nro homebrew forwarders for kaiHEN & SeedSwap (experimental).",
+      "url": "https://github.com/ImDella/sw2-nro-forwarder",
+      "version": "1.1.1",
+      "release_tag": "v1.1.1",
+      "asset": "sw2-nro-forwarder.nro",
+      "download_url": "https://github.com/ImDella/sw2-nro-forwarder/releases/download/v1.1.1/sw2-nro-forwarder.nro",
+      "sha256": "d6e4e0692fd8fa86517065f5affc52b93e33311e4c01fc9abb1c8883f87354e7",
+      "icon": "https://github.com/imdella.png?size=200",
+      "target": "sdmc:/switch/sw2-nro-forwarder",
+      "category": "system",
+      "published": "1796516578",
+      "size": 597176,
+      "stars": 0,
+      "activity_score": 55,
+      "downloads": 4,
+      "metrics_at": "2026-12-06T01:27:30Z"
     }
   ]
 }
