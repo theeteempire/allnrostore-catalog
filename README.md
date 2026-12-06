@@ -46,7 +46,7 @@
 
 افتح SW2 Store، ثم **R** أو **X → Sync GitHub catalog** لتحديث القائمة فوراً.
 بدون إعادة تثبيت NRO. في `repos.json` استخدم العنوان
-`https://raw.githubusercontent.com/theeteempire/sw2store-catalog/refs/heads/main/catalog.json`
+`https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/refs/heads/main/catalog.json`
 لأن العنوان المختصر `/main/` أعاد نسخة قديمة مؤقتاً من CDN الخاص بـ GitHub.
 
 للتصفح: **Y** يبدّل فلتر الحالة، **ZL + يسار/يمين** أو **C/Z** يبدّلان التصنيف،
