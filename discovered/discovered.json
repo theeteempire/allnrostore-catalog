@@ -60,10 +60,10 @@
       "category": "other",
       "published": "1796338924",
       "size": 556722,
-      "stars": 24,
+      "stars": 25,
       "activity_score": 77,
-      "downloads": 184,
-      "metrics_at": "2026-12-07T14:12:52Z"
+      "downloads": 188,
+      "metrics_at": "2026-12-07T16:59:01Z"
     },
     {
       "name": "sw2-nro-forwarder",
@@ -83,8 +83,8 @@
       "size": 597176,
       "stars": 6,
       "activity_score": 67,
-      "downloads": 36,
-      "metrics_at": "2026-12-07T14:12:52Z"
+      "downloads": 37,
+      "metrics_at": "2026-12-07T16:59:01Z"
     }
   ]
 }
