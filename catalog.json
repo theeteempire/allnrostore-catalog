@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_version": "2.3.0",
-  "updated_at": "2026-12-07T01:50:33Z",
+  "updated_at": "2026-12-07T02:16:22Z",
   "count": 88,
   "categories": [
     {
@@ -202,6 +202,7 @@
       "activity_score": 77,
       "downloads": 199,
       "metrics_at": "2026-12-07T01:49:40Z",
+      "install_as": "sdmc:/switch/internalspeaker/internalspeaker.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/InternalSpeaker__1.0.0-ounce__switch_internal_speakers_nro.nro"
     },
     {
@@ -1065,6 +1066,7 @@
       "size": 45817702,
       "published": 1796526711,
       "downloads": 67,
+      "install_as": "sdmc:/switch/kaitube-beta0.0.2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/KaiTube-beta0.0.2__1.0.0__KaiTube-1.0.0.nro"
     },
     {
@@ -1379,6 +1381,7 @@
       "activity_score": 72,
       "downloads": 73,
       "metrics_at": "2026-12-07T01:49:40Z",
+      "install_as": "sdmc:/switch/punktfunk/punktfunk.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/punktfunk__0.1.0__punktfunk-switch2.nro"
     },
     {
@@ -1401,6 +1404,7 @@
       "activity_score": 76,
       "downloads": 100,
       "metrics_at": "2026-12-07T01:49:40Z",
+      "install_as": "sdmc:/switch/stremnx2/stremnx2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/stremnx2__0.3.2__stremnx-switch2.nro"
     },
     {
@@ -1622,6 +1626,7 @@
       "activity_score": 78,
       "downloads": 84,
       "metrics_at": "2026-12-07T01:49:40Z",
+      "install_as": "sdmc:/switch/kaikart/kaikart.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/KaiKart-0.4.1__0.5.0__KaiKart-0.5.0.nro"
     },
     {
@@ -1787,6 +1792,7 @@
       "activity_score": 75,
       "downloads": 196,
       "metrics_at": "2026-12-07T01:49:40Z",
+      "install_as": "sdmc:/switch/nxengine/nxengine.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nxengine__2.6.5-oz__Ounce-NXEngine-Evo-2.6.5.nro"
     },
     {

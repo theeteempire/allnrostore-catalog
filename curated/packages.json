@@ -107,7 +107,8 @@
       "stars": 3,
       "activity_score": 77,
       "downloads": 199,
-      "metrics_at": "2026-12-07T01:49:40Z"
+      "metrics_at": "2026-12-07T01:49:40Z",
+      "install_as": "sdmc:/switch/internalspeaker/internalspeaker.nro"
     },
     {
       "name": "iz2s-cheese",
@@ -804,7 +805,8 @@
       "metrics_at": "2026-12-07T01:49:40Z",
       "size": 45817702,
       "published": 1796526711,
-      "downloads": 67
+      "downloads": 67,
+      "install_as": "sdmc:/switch/kaitube-beta0.0.2.nro"
     },
     {
       "name": "KaiVideo",
@@ -1037,7 +1039,8 @@
       "stars": 2,
       "activity_score": 72,
       "downloads": 73,
-      "metrics_at": "2026-12-07T01:49:40Z"
+      "metrics_at": "2026-12-07T01:49:40Z",
+      "install_as": "sdmc:/switch/punktfunk/punktfunk.nro"
     },
     {
       "name": "stremnx2",
@@ -1058,7 +1061,8 @@
       "stars": 5,
       "activity_score": 76,
       "downloads": 100,
-      "metrics_at": "2026-12-07T01:49:40Z"
+      "metrics_at": "2026-12-07T01:49:40Z",
+      "install_as": "sdmc:/switch/stremnx2/stremnx2.nro"
     },
     {
       "name": "super-moonlight",
@@ -1247,7 +1251,8 @@
       "stars": 14,
       "activity_score": 78,
       "downloads": 84,
-      "metrics_at": "2026-12-07T01:49:40Z"
+      "metrics_at": "2026-12-07T01:49:40Z",
+      "install_as": "sdmc:/switch/kaikart/kaikart.nro"
     },
     {
       "name": "kaizhar-2126.2-kaizhar3",
@@ -1406,7 +1411,8 @@
       "stars": 1,
       "activity_score": 75,
       "downloads": 196,
-      "metrics_at": "2026-12-07T01:49:40Z"
+      "metrics_at": "2026-12-07T01:49:40Z",
+      "install_as": "sdmc:/switch/nxengine/nxengine.nro"
     },
     {
       "name": "openrct2",
