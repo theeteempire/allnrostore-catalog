@@ -19,9 +19,9 @@
       "published": 1796352612,
       "size": 18974443,
       "stars": 2,
-      "activity_score": 62,
-      "downloads": 15,
-      "metrics_at": "2026-12-06T09:50:55Z"
+      "activity_score": 63,
+      "downloads": 19,
+      "metrics_at": "2026-12-07T01:49:40Z"
     },
     {
       "name": "kaiphotos",
@@ -41,8 +41,8 @@
       "size": 20019217,
       "stars": 4,
       "activity_score": 64,
-      "downloads": 17,
-      "metrics_at": "2026-12-06T12:36:42Z"
+      "downloads": 20,
+      "metrics_at": "2026-12-07T01:49:40Z"
     },
     {
       "name": "Kai-MTP",
@@ -60,10 +60,10 @@
       "category": "other",
       "published": "1796338924",
       "size": 556722,
-      "stars": 18,
-      "activity_score": 75,
-      "downloads": 153,
-      "metrics_at": "2026-12-06T12:36:42Z"
+      "stars": 21,
+      "activity_score": 76,
+      "downloads": 167,
+      "metrics_at": "2026-12-07T01:49:40Z"
     },
     {
       "name": "sw2-nro-forwarder",
@@ -82,9 +82,9 @@
       "published": "1796516578",
       "size": 597176,
       "stars": 2,
-      "activity_score": 64,
-      "downloads": 25,
-      "metrics_at": "2026-12-06T12:36:42Z"
+      "activity_score": 65,
+      "downloads": 33,
+      "metrics_at": "2026-12-07T01:49:40Z"
     }
   ]
 }
