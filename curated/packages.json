@@ -1806,6 +1806,30 @@
       "activity_score": 82,
       "downloads": 182,
       "metrics_at": "2026-12-06T12:36:42Z"
+    },
+    {
+      "name": "firefox-ounce",
+      "title": "Firefox Ounce",
+      "author": "shodowlo",
+      "description": "Experimental Firefox browser for Switch 2 (kaiHEN): Debian arm64 Firefox ESR on Linux-as-a-library (LKL) with JIT, WebGL, sound, video, add-ons, touch, USB keyboard/mouse and controller pages. hbMenu must be started from a game (Mario Kart World lends the most memory). First launch downloads its 535 MB image, or copy firefox-full.ext4 next to the NRO. No Widevine DRM, so Netflix/Spotify do not play. Data stays in /switch/firefox-ounce/.",
+      "url": "https://github.com/shodowlo/firefox-ounce",
+      "version": "0.1.0",
+      "release_tag": "v0.1.0",
+      "asset": "firefox-ounce.nro",
+      "download_url": "https://github.com/shodowlo/firefox-ounce/releases/download/v0.1.0/firefox-ounce.nro",
+      "sha256": "ca8894e57d2aa226343046104f93dc8952e1619bc666771a54146e796e1a3085",
+      "shortcut": true,
+      "target": "sdmc:/switch",
+      "install_as": "sdmc:/switch/firefox-ounce.nro",
+      "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/firefox-ounce.jpg",
+      "source": "Curated",
+      "category": "network",
+      "size": 40351709,
+      "published": 1796335710,
+      "stars": 9,
+      "activity_score": 72,
+      "downloads": 83,
+      "metrics_at": "2026-12-06T12:36:42Z"
     }
   ]
 }

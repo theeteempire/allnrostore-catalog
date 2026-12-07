@@ -66,27 +66,6 @@
       "metrics_at": "2026-12-06T12:36:42Z"
     },
     {
-      "name": "firefox-ounce",
-      "title": "firefox-ounce",
-      "author": "shodowlo",
-      "description": "Firefox web browser as a Nintendo Switch 2 homebrew (Linux as a library inside Horizon OS)",
-      "url": "https://github.com/shodowlo/firefox-ounce",
-      "version": "0.1.0",
-      "release_tag": "v0.1.0",
-      "asset": "firefox-ounce.nro",
-      "download_url": "https://github.com/shodowlo/firefox-ounce/releases/download/v0.1.0/firefox-ounce.nro",
-      "sha256": "ca8894e57d2aa226343046104f93dc8952e1619bc666771a54146e796e1a3085",
-      "icon": "https://github.com/shodowlo.png?size=200",
-      "target": "sdmc:/switch/firefox-ounce",
-      "category": "network",
-      "published": "1796335710",
-      "size": 40351709,
-      "stars": 9,
-      "activity_score": 72,
-      "downloads": 83,
-      "metrics_at": "2026-12-06T12:36:42Z"
-    },
-    {
       "name": "sw2-nro-forwarder",
       "title": "sw2-nro-forwarder",
       "author": "imdella",
