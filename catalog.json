@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_version": "2.3.0",
-  "updated_at": "2026-12-07T17:00:02Z",
+  "updated_at": "2026-12-07T18:09:35Z",
   "count": 88,
   "categories": [
     {
@@ -1726,11 +1726,11 @@
       "author": "byizmysh",
       "description": "Switch 2 rerun launcher. Installs to /switch/nx2-brerun/nx2-brerun.nro so hbMenu can see it; the app mirrors the same launcher into /iz2s/modules/nx2-brerun/ for KaiHEN.",
       "url": "https://github.com/byizmysh/nx2-brerun",
-      "version": "0.9.5",
-      "release_tag": "v0.9.5",
-      "asset": "nx2-brerun-v0.9.5.nro",
-      "download_url": "https://github.com/byizmysh/nx2-brerun/releases/download/v0.9.5/nx2-brerun-v0.9.5.nro",
-      "sha256": "4c06f20b8567f52c029e730267a8e89e5601714c21ea5ac8bb5d27d25c753b08",
+      "version": "0.99",
+      "release_tag": "v0.99",
+      "asset": "nx2-brerun-v0.99.nro",
+      "download_url": "https://github.com/byizmysh/nx2-brerun/releases/download/v0.99/nx2-brerun-v0.99.nro",
+      "sha256": "7663b6da6e53e39cc74d49db1619b6ffd022528683a883ee28fccc1a096898f7",
       "shortcut": true,
       "target": "sdmc:/switch/nx2-brerun",
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/nx2-brerun.jpg",
@@ -1738,12 +1738,12 @@
       "category": "ports",
       "stars": 90,
       "activity_score": 88,
-      "downloads": 336,
-      "metrics_at": "2026-12-07T16:59:01Z",
+      "downloads": 9,
+      "metrics_at": "2026-12-07T18:05:00Z",
       "install_as": "sdmc:/switch/nx2-brerun/nx2-brerun.nro",
-      "size": 49082284,
-      "published": 1796369242,
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-brerun__0.9.5__nx2-brerun-v0.9.5.nro"
+      "size": 49258412,
+      "published": 1796663782,
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-brerun__0.99__nx2-brerun-v0.99.nro"
     },
     {
       "name": "nx2-flow-game",
