@@ -1842,6 +1842,23 @@
       "activity_score": 78,
       "downloads": 130,
       "metrics_at": "2026-12-09T21:25:17Z"
+    },
+    {
+      "name": "nx2-exfat-installer",
+      "title": "NX2 exFAT Installer",
+      "author": "JmpCallPoo",
+      "description": "Switch 2 (kaiHEN) homebrew that installs exFAT support offline from files on the SD card, or can install exFAT/firmware over LAN. Part of the NX2 Local Updater AIO v1.0.1 package. Use only if your Switch 2 needs exFAT support; updating system components carries risk.",
+      "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
+      "version": "1.0.1",
+      "release_tag": "v1.0.1",
+      "asset": "nx2-exfat-installer.nro",
+      "download_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-exfat-installer__1.0.1__nx2-exfat-installer.nro",
+      "sha256": "c20dc0ed6c2764213426d1900f3c3b6707090d06727ea054c07bffc64c8ce5d9",
+      "size": 485573,
+      "shortcut": true,
+      "target": "sdmc:/switch/nx2-exfat-installer",
+      "source": "Curated",
+      "category": "system"
     }
   ]
 }
