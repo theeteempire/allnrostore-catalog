@@ -1859,6 +1859,28 @@
       "target": "sdmc:/switch/nx2-exfat-installer",
       "source": "Curated",
       "category": "system"
+    },
+    {
+      "name": "ns2xusbdirect",
+      "title": "NS2xUSBDirect",
+      "author": "blueshockz47",
+      "description": "Native USB MTP file transfer utility for Switch 2 (kaiHEN). Exposes the microSD Express card as an SD-only MTP portable device over the bottom USB-C port with a data cable, so no Wi-Fi, FTP, or companion PC app is needed. Ordinary uploads do not overwrite existing files; system paths are protected and NAND is not accessed. Requires the bottom USB-C port; exit with + when no transfer is active.",
+      "url": "https://github.com/blueshockz47/NS2xUSBDirect",
+      "shortcut": true,
+      "source": "Curated",
+      "category": "system",
+      "version": "0.6.1-RC1",
+      "release_tag": "v0.6.1-RC1",
+      "asset": "NS2xUSBDirect-v0.6.1-RC1.zip",
+      "member": "switch/NS2xUSBDirect/NS2xUSBDirect.nro",
+      "download_url": "https://github.com/blueshockz47/NS2xUSBDirect/releases/download/v0.6.1-RC1/NS2xUSBDirect-v0.6.1-RC1.zip",
+      "sha256": "dc33878922d37da8b74edd77e7710060f05a8dab299209e8d0c9f05a62330f2d",
+      "archive_sha256": "9d4d4654f7bb7f90952383c7e731974be0ed56d05078a01da2c2a68223d11507",
+      "size": 17214864,
+      "target": "sdmc:/switch/NS2xUSBDirect",
+      "install_as": "sdmc:/switch/NS2xUSBDirect/NS2xUSBDirect.nro",
+      "stars": 9,
+      "metrics_at": "2026-12-10T01:30:00Z"
     }
   ]
 }
