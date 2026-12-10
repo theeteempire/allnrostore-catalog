@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "catalog_version": "2.3.0",
-  "updated_at": "2026-12-10T18:39:25Z",
-  "count": 90,
+  "updated_at": "2026-12-10T18:43:56Z",
+  "count": 91,
   "categories": [
     {
       "id": "system",
@@ -599,6 +599,24 @@
       "install_as": "sdmc:/switch/Switch2-HBmenu-Home.nro",
       "published": 1796847228,
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Switch2-HBmenu-Home__2.2.1__hbmenu.nro"
+    },
+    {
+      "name": "ultrahand-overlay",
+      "title": "Ultrahand Overlay (info only)",
+      "author": "ppkantorski",
+      "description": "Scriptable overlay menu for Nintendo Switch 1 (HOS 16.0.0+) that replaces Tesla Menu. Requires Atmosphere plus the nx-ovlloader sysmodule and installs as ovlmenu.ovl under /switch/.overlays, so it cannot be installed from this store. No verified Switch 2 kaiHEN support; shown for information only.",
+      "url": "https://github.com/ppkantorski/Ultrahand-Overlay",
+      "shortcut": false,
+      "source": "Curated",
+      "category": "system",
+      "version": "2.6.5",
+      "release_tag": "v2.6.5",
+      "sha256": "54ac4154ea5412df8f72d3620eeb74cdf56d1ade5b15a4aa48f952bb4cd62305",
+      "size": 1175612,
+      "local_only": true,
+      "stars": 745,
+      "published": 1796554631,
+      "metrics_at": "2026-12-10T01:45:00Z"
     },
     {
       "name": "uninstalled-ouncedash",
