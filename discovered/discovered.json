@@ -62,8 +62,8 @@
       "size": 556722,
       "stars": 28,
       "activity_score": 79,
-      "downloads": 257,
-      "metrics_at": "2026-12-11T04:07:52Z"
+      "downloads": 261,
+      "metrics_at": "2026-12-11T12:20:10Z"
     },
     {
       "name": "sw2-nro-forwarder",
@@ -81,10 +81,10 @@
       "category": "system",
       "published": "1796516578",
       "size": 597176,
-      "stars": 7,
-      "activity_score": 70,
-      "downloads": 72,
-      "metrics_at": "2026-12-11T04:07:52Z"
+      "stars": 9,
+      "activity_score": 72,
+      "downloads": 76,
+      "metrics_at": "2026-12-11T12:20:10Z"
     },
     {
       "name": "Sons_of_Sparta_NX2",
@@ -103,9 +103,9 @@
       "published": "1796907218",
       "size": 18476599,
       "stars": 4,
-      "activity_score": 61,
-      "downloads": 8,
-      "metrics_at": "2026-12-11T04:07:52Z"
+      "activity_score": 62,
+      "downloads": 10,
+      "metrics_at": "2026-12-11T12:20:10Z"
     }
   ]
 }
