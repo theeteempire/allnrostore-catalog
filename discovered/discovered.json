@@ -20,8 +20,8 @@
       "size": 18974443,
       "stars": 2,
       "activity_score": 63,
-      "downloads": 21,
-      "metrics_at": "2026-12-11T04:07:52Z"
+      "downloads": 22,
+      "metrics_at": "2026-12-12T06:09:30Z"
     },
     {
       "name": "kaiphotos",
@@ -41,8 +41,8 @@
       "size": 20019217,
       "stars": 4,
       "activity_score": 65,
-      "downloads": 25,
-      "metrics_at": "2026-12-11T21:41:38Z"
+      "downloads": 26,
+      "metrics_at": "2026-12-12T06:09:30Z"
     },
     {
       "name": "Kai-MTP",
@@ -62,8 +62,8 @@
       "size": 556722,
       "stars": 28,
       "activity_score": 79,
-      "downloads": 276,
-      "metrics_at": "2026-12-11T21:41:38Z"
+      "downloads": 281,
+      "metrics_at": "2026-12-12T06:09:30Z"
     },
     {
       "name": "sw2-nro-forwarder",
@@ -81,10 +81,10 @@
       "category": "system",
       "published": "1796516578",
       "size": 597176,
-      "stars": 9,
+      "stars": 10,
       "activity_score": 72,
-      "downloads": 77,
-      "metrics_at": "2026-12-11T21:41:38Z"
+      "downloads": 81,
+      "metrics_at": "2026-12-12T06:09:30Z"
     },
     {
       "name": "Sons_of_Sparta_NX2",
@@ -124,9 +124,9 @@
       "published": "1797019608",
       "size": 15226913,
       "stars": 0,
-      "activity_score": 50,
-      "downloads": 0,
-      "metrics_at": "2026-12-11T21:41:38Z"
+      "activity_score": 53,
+      "downloads": 2,
+      "metrics_at": "2026-12-12T06:09:30Z"
     }
   ]
 }
