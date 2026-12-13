@@ -379,8 +379,8 @@
       "category": "emulator",
       "stars": 32,
       "activity_score": 88,
-      "downloads": 929,
-      "metrics_at": "2026-12-13T04:10:58Z"
+      "downloads": 930,
+      "metrics_at": "2026-12-13T04:44:29Z"
     },
     {
       "name": "mgba",
@@ -629,8 +629,8 @@
       "category": "emulator",
       "stars": 191,
       "activity_score": 87,
-      "downloads": 153,
-      "metrics_at": "2026-12-13T03:22:05Z",
+      "downloads": 154,
+      "metrics_at": "2026-12-13T04:44:29Z",
       "size": 89173616,
       "published": 1796778845
     },
@@ -933,8 +933,8 @@
       "category": "network",
       "stars": 38,
       "activity_score": 90,
-      "downloads": 1296,
-      "metrics_at": "2026-12-13T04:19:56Z"
+      "downloads": 1297,
+      "metrics_at": "2026-12-13T04:44:29Z"
     },
     {
       "name": "punktfunk",
@@ -1209,8 +1209,8 @@
       "category": "ports",
       "stars": 99,
       "activity_score": 89,
-      "downloads": 334,
-      "metrics_at": "2026-12-13T03:22:05Z",
+      "downloads": 335,
+      "metrics_at": "2026-12-13T04:44:29Z",
       "install_as": "sdmc:/switch/nx2-brerun/nx2-brerun.nro",
       "size": 49258412,
       "published": 1796663782

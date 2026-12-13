@@ -48,18 +48,14 @@
     "switch2",
     "switch-2",
     "nintendo-switch-2",
-    "switch2-homebrew",
-    "ounce",
-    "nx2"
+    "switch2-homebrew"
   ],
   "signals": [
     "switch 2",
     "switch2",
     "switch-2",
     "nintendo switch 2",
-    "sw2",
-    "ounce",
-    "nx2"
+    "kaihen"
   ],
   "blocked_patterns": [
     "game",
