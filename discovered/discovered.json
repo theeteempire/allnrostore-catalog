@@ -113,20 +113,20 @@
       "author": "rodpad",
       "description": "Native homebrew TIDAL music player for Nintendo Switch 2 (unofficial)",
       "url": "https://github.com/Rodpad/SW2Tide",
-      "version": "0.8",
-      "release_tag": "v0.8",
+      "version": "0.81",
+      "release_tag": "v0.81",
       "asset": "sw2tide.nro",
-      "download_url": "https://github.com/Rodpad/SW2Tide/releases/download/v0.8/sw2tide.nro",
-      "sha256": "f1bf9314e1dd09daec22f0a18c3141af5f6f4f2f18e38c020972a1c022441b9b",
+      "download_url": "https://github.com/Rodpad/SW2Tide/releases/download/v0.81/sw2tide.nro",
+      "sha256": "4801c50a21da6891343f7756f8074bdea56410f7c3bc770777825dc49ec9bab0",
       "icon": "https://github.com/rodpad.png?size=200",
       "target": "sdmc:/switch/SW2Tide",
       "category": "media",
-      "published": 1797160229,
+      "published": 1797187939,
       "size": 15378465,
       "stars": 0,
-      "activity_score": 56,
-      "downloads": 5,
-      "metrics_at": "2026-12-13T18:49:21Z"
+      "activity_score": 54,
+      "downloads": 3,
+      "metrics_at": "2026-12-13T20:05:02Z"
     }
   ]
 }
