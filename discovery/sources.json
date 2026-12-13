@@ -76,7 +76,14 @@
     "firmware",
     "key dump",
     "emulator core",
-    "retroarch core"
+    "retroarch core",
+    "atmosphere only",
+    "requires atmosphere",
+    "sigpatches",
+    "dns.mitm",
+    "bootlogo",
+    "tesla",
+    "sysmodule"
   ],
   "max_new_per_run": 12,
   "max_repos_per_owner": 100

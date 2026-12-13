@@ -18,8 +18,8 @@
       "category": "system",
       "stars": 88,
       "activity_score": 91,
-      "downloads": 960,
-      "metrics_at": "2026-12-13T03:22:05Z"
+      "downloads": 962,
+      "metrics_at": "2026-12-13T04:10:58Z"
     },
     {
       "name": "brewstore",
@@ -89,28 +89,6 @@
       "metrics_at": "2026-12-13T03:22:05Z"
     },
     {
-      "name": "InternalSpeaker",
-      "title": "InternalSpeaker",
-      "author": "souldbminerr",
-      "description": "Local hash from missing_local. SW2 Store catalog package internal-speakers v1.0.0-ounce. missing_local: hash is prior SD/inventory baseline; file absent locally. Published catalog hash equals local hash; no action.",
-      "url": "https://github.com/souldbminerr/switch_internal_speakers_nro",
-      "version": "1.0.0-ounce",
-      "release_tag": "v1.0.0-ounce",
-      "asset": "switch_internal_speakers_nro.nro",
-      "download_url": "https://github.com/souldbminerr/switch_internal_speakers_nro/releases/download/v1.0.0-ounce/switch_internal_speakers_nro.nro",
-      "sha256": "4c2c1eab0f6114122a5216938ff027d70c7e27ded3ab728b35317ba09d1d9bff",
-      "shortcut": true,
-      "target": "sdmc:/switch/internalspeaker",
-      "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/InternalSpeaker.jpg",
-      "source": "Curated",
-      "category": "system",
-      "stars": 3,
-      "activity_score": 77,
-      "downloads": 211,
-      "metrics_at": "2026-12-13T03:22:05Z",
-      "install_as": "sdmc:/switch/internalspeaker/internalspeaker.nro"
-    },
-    {
       "name": "iz2s-cheese",
       "title": "iz2s-cheese",
       "author": "byizmysh",
@@ -174,8 +152,8 @@
       "category": "system",
       "stars": 43,
       "activity_score": 89,
-      "downloads": 855,
-      "metrics_at": "2026-12-13T03:36:01Z"
+      "downloads": 856,
+      "metrics_at": "2026-12-13T04:10:58Z"
     },
     {
       "name": "Moader",
@@ -272,28 +250,6 @@
       "metrics_at": "2026-12-13T03:22:05Z"
     },
     {
-      "name": "ounceshell",
-      "title": "OunceShell",
-      "author": "kurumuz",
-      "description": "Local OunceShell build at /switch/ounceshell/ounceshell.nro. The upstream repository publishes no releases or tags, so the store shows it but cannot verify an automatic update.",
-      "url": "https://github.com/kurumuz/ounceshell",
-      "shortcut": true,
-      "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/ounceshell.jpg",
-      "source": "Curated",
-      "category": "system",
-      "version": "local",
-      "sha256": "c757a44dab13e4a4b9fdfa54b9bdae749bd0e62a962ee675e2c379ecc305f01f",
-      "target": "sdmc:/switch/ounceshell",
-      "install_as": "sdmc:/switch/ounceshell/ounceshell.nro",
-      "local_only": true,
-      "protected": true,
-      "branch": "master",
-      "stars": 10,
-      "activity_score": 62,
-      "published": 1794626658,
-      "metrics_at": "2026-11-29T02:00:13Z"
-    },
-    {
       "name": "PKForge",
       "title": "PKForge",
       "author": "sh00kapic",
@@ -363,27 +319,6 @@
       "published": 1796847228
     },
     {
-      "name": "uninstalled-ouncedash",
-      "title": "uninstalled:ouncedash",
-      "author": "Malev0",
-      "description": "Discovered in SW2 Store catalog / UPDATE_SCAN_20261126.json but not installed on SD; no local hash. Direct NRO published; needs_update left unknown because no local baseline exists.",
-      "url": "https://github.com/Malev0/OunceDash",
-      "version": "1.0.0",
-      "release_tag": "v1.0.0",
-      "asset": "OunceDash.nro",
-      "download_url": "https://github.com/Malev0/OunceDash/releases/download/v1.0.0/OunceDash.nro",
-      "sha256": "0a82553c57c5c396ae8ca0c89ed4ecc212785e6b2a5af99bc2a63dc70c48027c",
-      "shortcut": true,
-      "marker": "sdmc:/uninstalled:ouncedash",
-      "icon": "https://github.com/Malev0.png?size=200",
-      "source": "Curated",
-      "category": "system",
-      "stars": 2,
-      "activity_score": 69,
-      "downloads": 28,
-      "metrics_at": "2026-11-29T11:40:27Z"
-    },
-    {
       "name": "cemu-switch2",
       "title": "cemu-switch2",
       "author": "TheAJLive",
@@ -444,8 +379,8 @@
       "category": "emulator",
       "stars": 32,
       "activity_score": 88,
-      "downloads": 925,
-      "metrics_at": "2026-12-13T03:36:01Z"
+      "downloads": 929,
+      "metrics_at": "2026-12-13T04:10:58Z"
     },
     {
       "name": "mgba",
@@ -556,8 +491,8 @@
       "published": 1796362950,
       "stars": 44,
       "activity_score": 86,
-      "downloads": 336,
-      "metrics_at": "2026-12-13T03:22:05Z"
+      "downloads": 338,
+      "metrics_at": "2026-12-13T04:10:58Z"
     },
     {
       "name": "allnrostore",
@@ -670,9 +605,9 @@
       "source": "Curated",
       "category": "emulator",
       "stars": 5,
-      "activity_score": 70,
-      "downloads": 20,
-      "metrics_at": "2026-12-13T03:36:01Z",
+      "activity_score": 71,
+      "downloads": 23,
+      "metrics_at": "2026-12-13T04:10:58Z",
       "size": 21362214,
       "published": 1797094722
     },
@@ -698,27 +633,6 @@
       "metrics_at": "2026-12-13T03:22:05Z",
       "size": 89173616,
       "published": 1796778845
-    },
-    {
-      "name": "bad-apple-switch",
-      "title": "bad-apple-switch",
-      "author": "souldbminerr",
-      "description": "Local hash from missing_local. SW2 Store catalog package bad-apple bad_apple_ounce. missing_local: hash is prior SD/inventory baseline; file absent locally. Published catalog hash equals local hash; no action.",
-      "url": "https://github.com/souldbminerr/bad-apple-switch",
-      "version": "bad_apple_ounce",
-      "release_tag": "bad_apple_ounce",
-      "asset": "bad-apple-switch.nro",
-      "download_url": "https://github.com/souldbminerr/bad-apple-switch/releases/download/bad_apple_ounce/bad-apple-switch.nro",
-      "sha256": "8f097312ab4ebe073aa70edf6830a085255e8880bfa351befedb01321e6f9c02",
-      "shortcut": true,
-      "target": "sdmc:/switch",
-      "icon": "https://github.com/souldbminerr.png?size=200",
-      "source": "Curated",
-      "category": "media",
-      "stars": 5,
-      "activity_score": 79,
-      "downloads": 255,
-      "metrics_at": "2026-12-13T03:22:05Z"
     },
     {
       "name": "KaiPlayer",
@@ -870,8 +784,8 @@
       "category": "media",
       "stars": 8,
       "activity_score": 81,
-      "downloads": 383,
-      "metrics_at": "2026-12-13T03:22:05Z"
+      "downloads": 384,
+      "metrics_at": "2026-12-13T04:19:56Z"
     },
     {
       "name": "SwitchfinNX2",
@@ -1019,8 +933,8 @@
       "category": "network",
       "stars": 38,
       "activity_score": 90,
-      "downloads": 1295,
-      "metrics_at": "2026-12-13T03:22:05Z"
+      "downloads": 1296,
+      "metrics_at": "2026-12-13T04:19:56Z"
     },
     {
       "name": "punktfunk",
@@ -1089,27 +1003,6 @@
       "metrics_at": "2026-12-12T22:43:23Z"
     },
     {
-      "name": "Switch_90DNS_tester",
-      "title": "Switch_90DNS_tester",
-      "author": "souldbminerr",
-      "description": "Local hash from missing_local. SW2 Store catalog package 90dns-tester 1.0.5-Ounce. missing_local: hash is prior SD/inventory baseline; file absent locally. Published catalog hash equals local hash; no action.",
-      "url": "https://github.com/souldbminerr/90DNS-Tester",
-      "version": "1.0.5-Ounce",
-      "release_tag": "1.0.5-Ounce",
-      "asset": "Switch_90DNS_tester.nro",
-      "download_url": "https://github.com/souldbminerr/90DNS-Tester/releases/download/1.0.5-Ounce/Switch_90DNS_tester.nro",
-      "sha256": "a33cd6925822b5b890a1a7366ad2e433dd49e240508cd82f8f726465fad83316",
-      "shortcut": true,
-      "target": "sdmc:/switch/90dns",
-      "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/Switch_90DNS_tester.jpg",
-      "source": "Curated",
-      "category": "network",
-      "stars": 6,
-      "activity_score": 84,
-      "downloads": 1088,
-      "metrics_at": "2026-12-13T03:22:05Z"
-    },
-    {
       "name": "BeatsaberNS2",
       "title": "BeatsaberNS2",
       "author": "RobinVRL",
@@ -1146,51 +1039,6 @@
       "activity_score": 73,
       "downloads": 58,
       "metrics_at": "2026-12-12T22:43:23Z"
-    },
-    {
-      "name": "dkc2",
-      "title": "dkc2",
-      "author": "souldbminerr",
-      "description": "Local hash from upload_plan/exact. SW2 Store catalog package dkc2 v0.0.5.1. Published catalog hash differs from local hash; direct NRO available.",
-      "url": "https://github.com/souldbminerr/DKC2Recomp-NX",
-      "version": "0.0.5.1",
-      "release_tag": "v0.0.5.1",
-      "asset": "dkc2-ounce.nro",
-      "download_url": "https://github.com/souldbminerr/DKC2Recomp-NX/releases/download/v0.0.5.1/dkc2-ounce.nro",
-      "sha256": "5d223b221e6dabd8b1ca1ff2bd082c06f53bc3b33f084e6eed8d1ef6972bff9a",
-      "shortcut": true,
-      "marker": "sdmc:/brewstore/apps/dkc2/dkc2.nro",
-      "icon": "https://github.com/souldbminerr.png?size=200",
-      "size": 15755714,
-      "source": "Curated",
-      "category": "ports",
-      "stars": 8,
-      "activity_score": 77,
-      "downloads": 106,
-      "metrics_at": "2026-12-13T03:22:05Z"
-    },
-    {
-      "name": "dkc3",
-      "title": "dkc3",
-      "author": "souldbminerr",
-      "description": "Local hash from upload_plan/exact. SW2 Store catalog package dkc3 0.0.5-2. Published catalog hash equals local hash; no action.",
-      "url": "https://github.com/souldbminerr/DKC3Recomp-NX",
-      "version": "0.0.5.1",
-      "release_tag": "0.0.5.1",
-      "asset": "dkc3-ounce.nro",
-      "download_url": "https://github.com/souldbminerr/DKC3Recomp-NX/releases/download/0.0.5.1/dkc3-ounce.nro",
-      "sha256": "29e95ce8a3a8339bf20b77fd87d9900c1049c9b30b1d923a21e565f6f33a84e5",
-      "shortcut": true,
-      "target": "sdmc:/switch",
-      "icon": "https://github.com/souldbminerr.png?size=200",
-      "source": "Curated",
-      "size": 13054303,
-      "published": 1795909084,
-      "category": "ports",
-      "stars": 10,
-      "activity_score": 76,
-      "downloads": 69,
-      "metrics_at": "2026-12-13T03:22:05Z"
     },
     {
       "name": "doom",
@@ -1395,28 +1243,6 @@
       "metrics_at": "2026-12-13T03:22:05Z"
     },
     {
-      "name": "nxengine",
-      "title": "nxengine",
-      "author": "ya-v-ia",
-      "description": "Local hash from upload_plan/exact. SW2 Store catalog package ounce-nxengine-evo v2.6.5-oz. Published catalog hash equals local hash; no action.",
-      "url": "https://github.com/ya-v-ia/ounce-nxengine-evo",
-      "version": "2.6.5-oz",
-      "release_tag": "v2.6.5-oz",
-      "asset": "Ounce-NXEngine-Evo-2.6.5.nro",
-      "download_url": "https://github.com/ya-v-ia/ounce-nxengine-evo/releases/download/v2.6.5-oz/Ounce-NXEngine-Evo-2.6.5.nro",
-      "sha256": "47d456b3b221db54b6a2f8ada0d0c56549f90f9d0a8808df1ce1bb440256e30f",
-      "shortcut": true,
-      "target": "sdmc:/switch/nxengine",
-      "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/nxengine.jpg",
-      "source": "Curated",
-      "category": "ports",
-      "stars": 1,
-      "activity_score": 76,
-      "downloads": 304,
-      "metrics_at": "2026-12-12T22:43:23Z",
-      "install_as": "sdmc:/switch/nxengine/nxengine.nro"
-    },
-    {
       "name": "openrct2",
       "title": "openrct2",
       "author": "souldbminerr",
@@ -1435,27 +1261,6 @@
       "stars": 5,
       "activity_score": 76,
       "downloads": 125,
-      "metrics_at": "2026-12-13T03:22:05Z"
-    },
-    {
-      "name": "uninstalled-LIGH_IS_GREEN",
-      "title": "uninstalled:LIGH_IS_GREEN",
-      "author": "elzerdodata",
-      "description": "User link section 10.1. Direct NRO exists but app was removed 2026-11-22 at user request and is documented Switch 1 / Atmosphere only. Do not reinstall.",
-      "url": "https://github.com/elzerdodata/LIGH_IS_GREEN",
-      "version": "1.0.6",
-      "release_tag": "v1.0.6",
-      "asset": "Light_is_Green-v1.0.6.nro",
-      "download_url": "https://github.com/elzerdodata/LIGH_IS_GREEN/releases/download/v1.0.6/Light_is_Green-v1.0.6.nro",
-      "sha256": "6291b618440e96edf0535a3b3d03bf4b5ad9a5f83a4c6dd76d270232610a73d2",
-      "shortcut": true,
-      "marker": "sdmc:/uninstalled:LIGH_IS_GREEN",
-      "icon": "https://github.com/elzerdodata.png?size=200",
-      "source": "Curated",
-      "category": "ports",
-      "stars": 23,
-      "activity_score": 76,
-      "downloads": 598,
       "metrics_at": "2026-12-13T03:22:05Z"
     },
     {
@@ -1524,27 +1329,6 @@
       "metrics_at": "2026-12-11T21:41:38Z"
     },
     {
-      "name": "Donut",
-      "title": "Donut",
-      "author": "Rix565",
-      "description": "Local hash from missing_local. SW2 Store catalog package donut v1.0. missing_local: hash is prior SD/inventory baseline; file absent locally. Published catalog hash equals local hash; no action.",
-      "url": "https://github.com/Rix565/ouncedonut",
-      "version": "1.0",
-      "release_tag": "v1.0",
-      "asset": "Donut.nro",
-      "download_url": "https://github.com/Rix565/ouncedonut/releases/download/v1.0/Donut.nro",
-      "sha256": "8f8c1cd79a2b21f0d57ae349b971bd35ebee8cf15400da62fe22208e8f07882f",
-      "shortcut": true,
-      "target": "sdmc:/switch",
-      "icon": "https://github.com/Rix565.png?size=200",
-      "source": "Curated",
-      "category": "other",
-      "stars": 4,
-      "activity_score": 76,
-      "downloads": 155,
-      "metrics_at": "2026-12-13T03:22:05Z"
-    },
-    {
       "name": "green-nx-switch2",
       "title": "green-nx-switch2",
       "author": "davidkalil10",
@@ -1605,8 +1389,8 @@
       "category": "emulator",
       "stars": 13,
       "activity_score": 80,
-      "downloads": 152,
-      "metrics_at": "2026-12-12T11:42:17Z"
+      "downloads": 153,
+      "metrics_at": "2026-12-13T04:10:58Z"
     },
     {
       "name": "uninstalled-ButtonBreakSwitch2",
@@ -1630,29 +1414,6 @@
       "activity_score": 71,
       "downloads": 56,
       "metrics_at": "2026-12-12T22:43:23Z"
-    },
-    {
-      "name": "uninstalled-mzmnx",
-      "title": "uninstalled:mzmnx",
-      "author": "JJTapiaXX",
-      "description": "Discovered in SW2 Store catalog / UPDATE_SCAN_20261126.json but not installed on SD; no local hash. Direct NRO published; needs_update left unknown because no local baseline exists.",
-      "url": "https://github.com/JJTapiaXX/Metroid-Zero-Mission-NX",
-      "version": "nx-v1.4",
-      "release_tag": "nx-v1.4",
-      "asset": "mzmnx.nro",
-      "download_url": "https://github.com/JJTapiaXX/Metroid-Zero-Mission-NX/releases/download/nx-v1.4/mzmnx.nro",
-      "sha256": "933e07956130d491f45be0b07b1ae90ca92325aa0b36730f34b5b3c9525712a1",
-      "shortcut": true,
-      "marker": "sdmc:/uninstalled:mzmnx",
-      "icon": "https://github.com/JJTapiaXX.png?size=200",
-      "source": "Curated",
-      "size": 2502180,
-      "published": 1795065581,
-      "category": "other",
-      "stars": 9,
-      "activity_score": 76,
-      "downloads": 65,
-      "metrics_at": "2026-12-12T06:09:30Z"
     },
     {
       "name": "uninstalled-touncehle",
@@ -1741,24 +1502,6 @@
       "shortcut": true
     },
     {
-      "name": "hbmenu-root",
-      "title": "hbmenu (root, protected)",
-      "author": "ouncebrew",
-      "description": "Protected root hbmenu.nro from the official kaiHEN 20261128.1 package. HEN starts when a native game is opened with R held; the second launch onwards opens hbmenu. SW2 Store reports this only for completeness; do not overwrite or auto-update /hbmenu.nro. Update it with the official kaiHEN release.",
-      "url": "https://github.com/ouncebrew/kaihen",
-      "version": "20261128.1",
-      "sha256": "4217fb0ba9d9f6e742c398f48ab870d8c315ed11f61526b419c2c0fb94234370",
-      "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/hbmenu-root.jpg",
-      "target": "sdmc:/",
-      "install_as": "sdmc:/hbmenu.nro",
-      "shortcut": false,
-      "source": "Curated",
-      "category": "system",
-      "size": 11852414,
-      "local_only": true,
-      "protected": true
-    },
-    {
       "name": "ppsspp-nx2-xitrix",
       "title": "PPSSPP-NX2 (XITRIX)",
       "author": "XITRIX",
@@ -1779,24 +1522,8 @@
       "published": 1795105954,
       "stars": 23,
       "activity_score": 83,
-      "metrics_at": "2026-12-13T03:22:05Z",
-      "downloads": 292
-    },
-    {
-      "name": "civ-autoloader",
-      "title": "Civ-Autoloader (info only)",
-      "author": "SeanHeuc",
-      "description": "Civilization VII autoloader research entry, informational only (not installable from SW2 Store). Stage 1 needs a physical Civilization VII 1.0.0 cartridge and Switch 2 firmware 23.0.1; an ESP32-S3, Switch 1 NRO host or Linux PC prepares one save over the game's LDN lobby. Stage 2 boots kaiHEN on Load Game but still requires holding R on a game for hbmenu. v1.3-beta; no keys, games or firmware are bundled.",
-      "url": "https://github.com/SeanHeuc/Civ-Autoloader",
-      "version": "1.3-beta",
-      "release_tag": "v1.3-beta",
-      "asset": "civ-autoloader-nx.nro",
-      "sha256": "97af52e00aba33df3c272c8f2bc6b5015275642bdab90b2353ced35a442b8248",
-      "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/civ-autoloader.jpg",
-      "shortcut": false,
-      "source": "Curated",
-      "category": "system",
-      "local_only": true
+      "metrics_at": "2026-12-13T04:10:58Z",
+      "downloads": 293
     },
     {
       "name": "local-update-tool",
@@ -1881,27 +1608,9 @@
       "target": "sdmc:/switch/NS2xUSBDirect",
       "install_as": "sdmc:/switch/NS2xUSBDirect/NS2xUSBDirect.nro",
       "stars": 9,
-      "metrics_at": "2026-12-13T03:22:05Z",
+      "metrics_at": "2026-12-13T04:19:56Z",
       "activity_score": 80,
-      "downloads": 200
-    },
-    {
-      "name": "ultrahand-overlay",
-      "title": "Ultrahand Overlay (info only)",
-      "author": "ppkantorski",
-      "description": "Scriptable overlay menu for Nintendo Switch 1 (HOS 16.0.0+) that replaces Tesla Menu. Requires Atmosphere plus the nx-ovlloader sysmodule and installs as ovlmenu.ovl under /switch/.overlays, so it cannot be installed from this store. No verified Switch 2 kaiHEN support; shown for information only.",
-      "url": "https://github.com/ppkantorski/Ultrahand-Overlay",
-      "shortcut": false,
-      "source": "Curated",
-      "category": "system",
-      "version": "2.6.5",
-      "release_tag": "v2.6.5",
-      "sha256": "54ac4154ea5412df8f72d3620eeb74cdf56d1ade5b15a4aa48f952bb4cd62305",
-      "size": 1175612,
-      "local_only": true,
-      "stars": 745,
-      "published": 1796554631,
-      "metrics_at": "2026-12-10T01:45:00Z"
+      "downloads": 204
     }
   ]
 }
