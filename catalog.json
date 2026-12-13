@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "catalog_version": "2.3.0",
-  "updated_at": "2026-12-13T04:25:50Z",
-  "count": 143,
+  "updated_at": "2026-12-13T04:43:09Z",
+  "count": 144,
   "categories": [
     {
       "id": "system",
@@ -3151,6 +3151,25 @@
       "metrics_at": "2026-12-13T03:36:01Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/OunceCord__0.2-beta__OunceCord.nro"
+    },
+    {
+      "name": "ouncedonut",
+      "title": "ouncedonut",
+      "author": "rix565",
+      "description": "An (ascii) donut for your Ounce",
+      "url": "https://github.com/Rix565/ouncedonut",
+      "version": "1.0",
+      "release_tag": "v1.0",
+      "asset": "Donut.nro",
+      "download_url": "https://github.com/Rix565/ouncedonut/releases/download/v1.0/Donut.nro",
+      "sha256": "8f8c1cd79a2b21f0d57ae349b971bd35ebee8cf15400da62fe22208e8f07882f",
+      "icon": "https://github.com/rix565.png?size=200",
+      "target": "sdmc:/switch/ouncedonut",
+      "category": "other",
+      "published": "1794604322",
+      "size": 24994521,
+      "source": "Discovered",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/ouncedonut__1.0__Donut.nro"
     },
     {
       "name": "OunceDVR",

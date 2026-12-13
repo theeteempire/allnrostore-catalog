@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:41:38Z",
+  "generated_at": "2026-12-13T04:43:09Z",
   "policy": "Trusted-owner discovery; every entry has a downloaded and hashed direct .nro asset.",
   "packages": [
     {
@@ -127,6 +127,23 @@
       "activity_score": 54,
       "downloads": 3,
       "metrics_at": "2026-12-13T03:22:05Z"
+    },
+    {
+      "name": "ouncedonut",
+      "title": "ouncedonut",
+      "author": "rix565",
+      "description": "An (ascii) donut for your Ounce",
+      "url": "https://github.com/Rix565/ouncedonut",
+      "version": "1.0",
+      "release_tag": "v1.0",
+      "asset": "Donut.nro",
+      "download_url": "https://github.com/Rix565/ouncedonut/releases/download/v1.0/Donut.nro",
+      "sha256": "8f8c1cd79a2b21f0d57ae349b971bd35ebee8cf15400da62fe22208e8f07882f",
+      "icon": "https://github.com/rix565.png?size=200",
+      "target": "sdmc:/switch/ouncedonut",
+      "category": "other",
+      "published": "1794604322",
+      "size": 24994521
     }
   ]
 }
