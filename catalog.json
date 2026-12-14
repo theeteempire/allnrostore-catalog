@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "catalog_version": "2.3.0",
-  "updated_at": "2026-12-14T18:01:52Z",
-  "count": 146,
+  "updated_at": "2026-12-14T19:14:15Z",
+  "count": 147,
   "categories": [
     {
       "id": "system",
@@ -787,6 +787,24 @@
       "metrics_at": "2026-12-13T10:15:22Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SaveTinker__0.2.1__SaveTinker-switch2.nro"
+    },
+    {
+      "name": "seedswap",
+      "title": "SeedSwap",
+      "author": "Hinoaaaaaf212",
+      "description": "Play Switch 1 games on a Switch 2 by running them in place of Seedsow Lullaby or another installed Switch 1 game, or put them on the HOME menu with their own icon. Needs firmware 23.0.1 and kaiHEN 20261201.1. Requires your own legally dumped games/keys; can modify saves/files and carries ban/brick risk per upstream.",
+      "url": "https://github.com/Hinoaaaaaf212/SeedSwap",
+      "version": "1.10.1",
+      "release_tag": "v1.10.1",
+      "asset": "seedswap.nro",
+      "download_url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.10.1/seedswap.nro",
+      "sha256": "cc253cf5bd20d37ee75157e75819b25cd416be7a2284e3ee04f13c1200eba201",
+      "shortcut": true,
+      "target": "sdmc:/switch/seedswap",
+      "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/seedswap.jpg",
+      "source": "Curated",
+      "category": "system",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/seedswap__1.10.1__seedswap.nro"
     },
     {
       "name": "SnaccMart",
