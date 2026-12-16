@@ -26,6 +26,24 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Rebuild catalog
         run: python scripts/build_catalog.py
+      - name: Avoid timestamp-only commits
+        run: |
+          python - <<'PY'
+          import json
+          import subprocess
+          from pathlib import Path
+          path = Path('catalog.json')
+          current = json.loads(path.read_text(encoding='utf-8'))
+          committed = json.loads(subprocess.check_output(
+              ['git', 'show', 'HEAD:catalog.json'], text=True))
+          current.pop('updated_at', None)
+          committed.pop('updated_at', None)
+          if current == committed:
+              path.write_text(subprocess.check_output(
+                  ['git', 'show', 'HEAD:catalog.json'], text=True),
+                  encoding='utf-8', newline='\n')
+              print('Only the timestamp changed; keeping the committed catalog.')
+          PY
       - name: Commit verified changes
         run: |
           git config user.name "sw2store-bot"
