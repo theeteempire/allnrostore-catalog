@@ -1,0 +1,39 @@
+name: Sync Switch2Homebrew catalog
+
+on:
+  schedule:
+    - cron: "30 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sw2store-catalog-sync-switch2homebrew
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Import missing Switch2Homebrew installable entries
+        run: python scripts/import_switch2homebrew.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Rebuild catalog
+        run: python scripts/build_catalog.py
+      - name: Commit verified changes
+        run: |
+          git config user.name "sw2store-bot"
+          git config user.email "sw2store-bot@users.noreply.github.com"
+          git add catalog.json community/switch2homebrew-import.json
+          if git diff --cached --quiet; then
+            echo "No catalog changes."
+          else
+            git commit -m "chore: sync Switch2Homebrew catalog entries"
+            git push
+          fi
