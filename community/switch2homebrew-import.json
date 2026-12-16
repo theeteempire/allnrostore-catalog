@@ -117,11 +117,11 @@
       "archive_sha256": "b242b88a5810f275526c5add0610a246e2d46384881963988886f0db0d260b32",
       "size": 182424670,
       "member": "switch/LostOdysseyRecomp/LostOdysseyRecomp.nro",
-      "stars": 2,
-      "activity_score": 63,
-      "metrics_at": "2026-12-16T18:22:57Z",
+      "stars": 3,
+      "activity_score": 64,
+      "metrics_at": "2026-12-16T22:05:31Z",
       "published": 1796703697,
-      "downloads": 18
+      "downloads": 19
     },
     {
       "name": "donkey-kong-country-2-and-3",
@@ -141,9 +141,9 @@
       "size": 15755714,
       "stars": 8,
       "activity_score": 72,
-      "metrics_at": "2026-12-16T18:22:57Z",
+      "metrics_at": "2026-12-16T22:05:31Z",
       "published": 1795825464,
-      "downloads": 127
+      "downloads": 128
     },
     {
       "name": "donkey-kong-country-3",
@@ -183,9 +183,9 @@
       "download_url": "https://github.com/JJTapiaXX/Metroid-Zero-Mission-NX/releases/download/nx-v1.4/mzmnx.nro",
       "sha256": "933e07956130d491f45be0b07b1ae90ca92325aa0b36730f34b5b3c9525712a1",
       "size": 2502180,
-      "stars": 10,
+      "stars": 11,
       "activity_score": 71,
-      "metrics_at": "2026-12-16T13:56:57Z",
+      "metrics_at": "2026-12-16T22:05:31Z",
       "published": 1795065581,
       "downloads": 72
     },
@@ -207,10 +207,10 @@
       "archive_sha256": "0c1b2a5952b74024cd86d5f774a86c01dcee582f655ceac343f4519fc17406bc",
       "size": 762891506,
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
-      "stars": 2,
-      "activity_score": 65,
+      "stars": 3,
+      "activity_score": 66,
       "downloads": 145,
-      "metrics_at": "2026-12-16T18:22:57Z"
+      "metrics_at": "2026-12-16T22:05:31Z"
     },
     {
       "name": "xstarbound",
@@ -230,9 +230,9 @@
       "archive_sha256": "5f3f4a374c3e94cbd44e11238a8e250bcba4675e32206eb1b600f82d1f54e6b5",
       "size": 29591019,
       "member": "switch/xstarbound/xStarbound.nro",
-      "stars": 4,
-      "activity_score": 67,
-      "metrics_at": "2026-12-16T18:22:57Z",
+      "stars": 5,
+      "activity_score": 68,
+      "metrics_at": "2026-12-16T22:05:31Z",
       "published": 1796250808,
       "downloads": 50
     },
@@ -275,8 +275,8 @@
       "size": 24994521,
       "stars": 4,
       "activity_score": 66,
-      "downloads": 166,
-      "metrics_at": "2026-12-16T07:10:11Z"
+      "downloads": 167,
+      "metrics_at": "2026-12-16T22:05:31Z"
     },
     {
       "name": "gamepad-media-center-aggregator",
@@ -386,8 +386,8 @@
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
       "stars": 58,
       "activity_score": 77,
-      "downloads": 91,
-      "metrics_at": "2026-12-16T18:22:57Z",
+      "downloads": 92,
+      "metrics_at": "2026-12-16T22:05:31Z",
       "published": 1796077896
     }
   ]
