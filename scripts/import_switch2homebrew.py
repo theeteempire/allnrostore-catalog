@@ -6,7 +6,7 @@ installable package entries (direct NRO/ZIP release assets). Informational
 entries without a package are skipped.
 """
 from __future__ import annotations
-import json, os, re, hashlib, tempfile, zipfile, tarfile, urllib.request
+import json, os, re, hashlib, tempfile, zipfile, tarfile, urllib.request, urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -14,6 +14,7 @@ COMMUNITY = ROOT / 'community'
 OUT = COMMUNITY / 'switch2homebrew-import.json'
 SOURCES_URL = 'https://raw.githubusercontent.com/coldbreathAI/Switch2Homebrew-Store/main/source/catalog-sources.json'
 REVIEWED_URL = 'https://raw.githubusercontent.com/coldbreathAI/Switch2Homebrew-Store/main/source/catalog-reviewed.json'
+EN_URL = 'https://raw.githubusercontent.com/coldbreathAI/Switch2Homebrew-Store/main/source/catalog-en.json'
 TOKEN = os.environ.get('GITHUB_TOKEN', '')
 UA = {'User-Agent': 'allnrostore-catalog-import/1.0'}
 if TOKEN:
@@ -158,6 +159,7 @@ def map_category(cat):
 def main():
     src = fetch_json(SOURCES_URL)
     reviewed = fetch_json(REVIEWED_URL)
+    en = fetch_json(EN_URL)
     entries = {e.get('id'): e for e in reviewed.get('entries', [])}
     existing_repos, existing_names, existing_urls, existing_shas = load_existing()
 
@@ -271,6 +273,56 @@ def main():
         existing_import_urls.add(norm_repo(dl))
         added += 1
         print('ADD', app_id, '->', pkg_name, kind)
+
+    # The reviewed catalog also lists Switch 2 projects with no direct package
+    # (guides, PC tools, runtimes, demos). Keep them visible as local-only
+    # reference entries so the catalog covers every Switch 2-specific project.
+    for app_id, repo_url in src.items():
+        e = entries.get(app_id)
+        if not e or isinstance(e.get('package'), dict) and e.get('package', {}).get('url'):
+            continue
+        pkg_name = safe_name(app_id)
+        repo = norm_repo(repo_url)
+        name = str(e.get('name') or app_id).strip()
+        if (pkg_name.lower() in existing_names or pkg_name.lower() in existing_import_names
+            or name.lower() in existing_names
+            or (repo and repo in existing_repos)):
+            skipped.append((app_id, 'no-package-exists'))
+            continue
+        url = str(repo_url or e.get('source') or '').strip()
+        if not url.startswith('https://'):
+            skipped.append((app_id, 'no-package-non-https'))
+            continue
+        text = en.get(app_id) if isinstance(en, dict) else None
+        parts = [str(x).strip() for x in text if str(x).strip()] if isinstance(text, list) else []
+        desc = ' '.join(parts) if parts else f'Switch 2 project: {name}.'
+        desc = (desc + ' Entrada informativa: no es un NRO instalable desde esta tienda.')[:511]
+        host = urllib.parse.urlparse(url).netloc.lower()
+        author = (repo_url.rstrip('/').split('/')[-2]
+                  if host in ('github.com', 'gitlab.com') else host)[:63]
+        item = {
+            'name': pkg_name,
+            'title': name[:95],
+            'author': author,
+            'description': desc,
+            'url': url,
+            'category': map_category(e.get('category')),
+            'source': 'Community',
+            'local_only': True,
+            'variant': pkg_name,
+            # Stable identity token; local-only entries have no download checksum.
+            'sha256': hashlib.sha256(
+                f"sw2-local-only|{pkg_name}|{url.rstrip('/').lower()}".encode('utf-8')
+            ).hexdigest(),
+        }
+        out_items.append(item)
+        existing_names.add(pkg_name.lower())
+        existing_names.add(name.lower())
+        existing_import_names.add(pkg_name.lower())
+        if repo:
+            existing_repos.add(repo)
+        added += 1
+        print('ADD-INFO', app_id, '->', pkg_name)
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({'packages': out_items}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

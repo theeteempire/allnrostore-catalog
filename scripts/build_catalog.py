@@ -247,7 +247,10 @@ def validate(entries: list[dict]) -> list[str]:
             claim("archive:" + archive_sha + "|" + variant_key, name, label,
                   "duplicate archive hash for this variant")
         path = derived_path(package)
-        claim("path:" + path, name, label, "duplicate SD install path")
+        # Local-only/reference entries have no derived install path. An empty
+        # path must not make every such entry look like the same duplicate.
+        if path:
+            claim("path:" + path, name, label, "duplicate SD install path")
         if alias:
             claim("alias:" + alias.rstrip("/").lower(), name, label, "duplicate alias")
         if install_as.startswith("sdmc:/"):

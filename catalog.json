@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "catalog_version": "2.3.0",
-  "updated_at": "2026-12-16T13:58:40Z",
-  "count": 165,
+  "updated_at": "2026-12-16T17:17:50Z",
+  "count": 184,
   "categories": [
     {
       "id": "system",
@@ -127,6 +127,17 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Checkpoint-hen__5.3.0-switch2-3__Checkpoint-hen.nro"
     },
     {
+      "name": "civswitch-serialbridge",
+      "title": "CivSwitch-SerialBridge",
+      "author": "github",
+      "description": "Puente serie para CivSwitch con ESP32 u hardware con Linux. Requiere hardware externo y su propia configuraci?n; entrada informativa no instalable desde la tienda.",
+      "url": "https://github.com/jackspence7/CivSwitch-SerialBridge",
+      "category": "system",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "276dc28ebedc8934c30b90cd438f04cf82dd204ee3099c84ada5f931fac1f194"
+    },
+    {
       "name": "force-internal-speakers",
       "title": "Force Internal Speakers",
       "author": "souldbminerr",
@@ -169,6 +180,17 @@
       "downloads": 684,
       "metrics_at": "2026-12-16T13:56:57Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/game-vault__0.4.5__game-vault-v045.nro"
+    },
+    {
+      "name": "godot-switch2",
+      "title": "Godot Editor & Export Templates",
+      "author": "github",
+      "description": "Editor Godot y plantillas de exportaci?n para Switch 2. El editor se ejecuta en un PC; entrada informativa no instalable desde la tienda.",
+      "url": "https://github.com/LananaHWP/godot-switch2",
+      "category": "system",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "32d6982714a0727a0b4e09a997364654d2750f6844f308c4ce0defd97db2d564"
     },
     {
       "name": "hbmenu-grid",
@@ -319,6 +341,17 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/KaiCheat__0.6.1__kaicheat-manager.nro"
     },
     {
+      "name": "kaidrop",
+      "title": "KaiDrop",
+      "author": "github",
+      "description": "Cliente de transferencia de archivos para Windows con limpieza de nombres de archivo y listas de reproducci?n. Se ejecuta en PC; no es un NRO de Switch 2.",
+      "url": "https://github.com/mizuiroame/kaidrop",
+      "category": "system",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "74557484ac51687bdd296593513b55d20fd0f3bdc10210faf07fa7e86b29926f"
+    },
+    {
       "name": "kaidump",
       "title": "kaidump",
       "author": "BlafKing",
@@ -341,6 +374,17 @@
       "downloads": 963,
       "metrics_at": "2026-12-16T13:56:57Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kaidump__1.1.1__KaiDump.nro"
+    },
+    {
+      "name": "kaihen-runtime",
+      "title": "kaiHEN (runtime)",
+      "author": "github",
+      "description": "Runtime experimental usado por el homebrew de Switch 2. La compatibilidad depende de la versi?n de runtime de cada proyecto; la configuraci?n se gestiona fuera de la tienda. Los NRO del paquete (hbmenu, ounceshell) ya est?n disponibles por separado.",
+      "url": "https://github.com/ouncebrew/kaihen",
+      "category": "system",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "e7aa6dbb7fc58b7675ab1c0780b0750b40093ab82195df1dd8418dfabb88fffc"
     },
     {
       "name": "kaihen-updater",
@@ -449,6 +493,17 @@
       "source": "Community"
     },
     {
+      "name": "legacy-packages",
+      "title": "Legacy packages (referencia)",
+      "author": "github",
+      "description": "Referencia de paquetes heredados .civapp de CivHomebrew y .iza de IZ2S. Consulta el runtime requerido por cada versi?n; entrada informativa.",
+      "url": "https://github.com/byizmysh/IZ2S-Platform/blob/main/FAQ.md",
+      "category": "system",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "b000690a0c06622abe94284b10010f814910c5486415e160e8f952252d64ec02"
+    },
+    {
       "name": "local-update-tool",
       "title": "Local Update Tool",
       "author": "AlexTech01",
@@ -518,6 +573,18 @@
       "downloads": 501,
       "metrics_at": "2026-12-16T13:56:57Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/n-launcher__0.0.45__n-launcher.nro"
+    },
+    {
+      "name": "native-builds",
+      "title": "Native builds (gu?a)",
+      "author": "github",
+      "description": "Gu?a para identificar compilaciones nativas de Switch 2 y cu?ndo un puerto necesita recompilaci?n. Entrada informativa; consulta los requisitos de cada aplicaci?n.",
+      "url": "https://github.com/ouncebrew/ounce-devkit",
+      "category": "system",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "e091794ad465288b06b7ebd20b85f4d2f8c54a11da4cc89f6cc327207664d474",
+      "variant": "guide"
     },
     {
       "name": "nhse",
@@ -609,6 +676,18 @@
       "activity_score": 70,
       "downloads": 244,
       "metrics_at": "2026-12-16T13:56:57Z"
+    },
+    {
+      "name": "ounce-devkit",
+      "title": "Ounce Devkit",
+      "author": "github",
+      "description": "Herramientas de desarrollo y portabilidad para Switch 2 (libounce, OunceVK). Se ejecutan en un PC; no son NRO instalables desde la tienda.",
+      "url": "https://github.com/ouncebrew/ounce-devkit",
+      "category": "system",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "8b36b897cf2420e298196af32fafd641e05eccc5487167b34065e1c21320c290",
+      "variant": "devkit"
     },
     {
       "name": "ounce-hbmenu",
@@ -1012,6 +1091,17 @@
       "source": "Community"
     },
     {
+      "name": "useful-gameplay-reports",
+      "title": "Useful gameplay reports",
+      "author": "reddit",
+      "description": "Gu?a para compartir informes de rendimiento con versiones, resoluci?n y condiciones de prueba. Entrada informativa; no es una aplicaci?n instalable.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1l31n/switch2homebrew_project/",
+      "category": "system",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "12baa467aef845a4c24406fe00edd303d959659a4264d2f6f50404a295ae08bc"
+    },
+    {
       "name": "VersionForge",
       "title": "VersionForge",
       "author": "MaxLiebe",
@@ -1036,6 +1126,17 @@
       "metrics_at": "2026-12-16T13:56:57Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/VersionForge__2.3.0__VersionForge.nro"
+    },
+    {
+      "name": "web-file-manager",
+      "title": "Web File Manager",
+      "author": "github",
+      "description": "Plugin de kaiHEN para gestionar archivos de la microSD desde un navegador en la red local. Es un plugin .nso sin protecci?n por contrase?a; no es un NRO instalable desde la tienda.",
+      "url": "https://github.com/OverkillLabs3/webmanager-nx2",
+      "category": "system",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "56908252eeb1e070864b3f81d6f84df0223379cf2ec6b2d9b3dafd2d4c64866c"
     },
     {
       "name": "cemu-switch2",
@@ -1144,6 +1245,17 @@
       "activity_score": 72,
       "downloads": 129,
       "metrics_at": "2026-12-16T02:47:18Z"
+    },
+    {
+      "name": "izpsx",
+      "title": "IZPSX",
+      "author": "github",
+      "description": "Emulador experimental de PlayStation basado en PCSX-ReARMed con tarjeta de memoria y multijugador. Es un m?dulo IZ2S (.iza), no un NRO instalable desde esta tienda; requiere IZ2S y juegos volcados de tus discos originales.",
+      "url": "https://github.com/byizmysh/IZPSX-emulator",
+      "category": "emulator",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "005043f031e360203d5ba15c921385ae02f642b4062cae65d2948f60b1b04f91"
     },
     {
       "name": "kaijam",
@@ -1516,6 +1628,17 @@
       "metrics_at": "2026-12-16T13:56:57Z"
     },
     {
+      "name": "jellyfin-civswitch",
+      "title": "Jellyfin (CivSwitch)",
+      "author": "github",
+      "description": "Dos clientes heredados de Jellyfin para un servidor multimedia personal. Requieren CivHomebrew (.civapp); no son NRO instalables desde esta tienda. Consulta la versi?n de runtime indicada por cada autor.",
+      "url": "https://github.com/THZoria/jellyfin",
+      "category": "media",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "7511ead4e9da42895a6e33daf3527f4a973be0c86e739489018c272042dc5eca"
+    },
+    {
       "name": "kaicanvas",
       "title": "kaicanvas",
       "author": "mizuiroame",
@@ -1657,6 +1780,25 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/KaiVideo__1.18.0__KaiVideo.nro"
     },
     {
+      "name": "moonlight-nx2-azkali",
+      "title": "Moonlight-nx2 by Azkali",
+      "author": "Azkali",
+      "description": "Cliente de remote play con audio y decodificaci?n de v?deo por hardware. Requiere un ordenador con Sunshine configurado.",
+      "url": "https://gitlab.com/Azkali/moonlight-nx2",
+      "version": "1.2.3",
+      "release_tag": "v1.2.3",
+      "target": "sdmc:/switch/moonlight-nx2.nro",
+      "category": "media",
+      "source": "Community",
+      "shortcut": true,
+      "asset": "moonlight-nx2-1.2.3.zip",
+      "download_url": "https://gitlab.com/Azkali/moonlight-nx2/-/releases/v1.2.3/downloads/moonlight-nx2-1.2.3.zip",
+      "sha256": "0f667d92db9c7826e693edfa13df65830c075c2cea1eaa7270dd7c7129250ec3",
+      "archive_sha256": "3b083ded76a642a3db0af05f7db3265fb0ca6679ee388a233d1d01d4f656ebc3",
+      "size": 4766570,
+      "member": "moonlight-nx2.nro"
+    },
+    {
       "name": "nx2-torrent-player",
       "title": "nx2-torrent-player",
       "author": "shodowlo",
@@ -1700,6 +1842,17 @@
       "downloads": 409,
       "metrics_at": "2026-12-16T13:56:57Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/NXGallery-hen__2.0.0-switch2-1__NXGallery-hen.nro"
+    },
+    {
+      "name": "simplestreamer",
+      "title": "SimpleStreamer (ver OunceDVR)",
+      "author": "calbeeb",
+      "description": "SimpleStreamer es el mismo proyecto que OunceDVR: el repositorio calbeeb/SimpleStreamer redirige a calbeeb/OunceDVR. La entrada instalable es OunceDVR; esta entrada es informativa.",
+      "url": "https://github.com/calbeeb/SimpleStreamer",
+      "category": "media",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "10c1a4a24540ee3ffecc7a403bce9eff7ee88f446916d6235d3a397ff6ae0ccb"
     },
     {
       "name": "SW2Tide",
@@ -2343,6 +2496,17 @@
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/cave-story-nxengine-evo__v2.6.5-oz__Ounce-NXEngine-Evo-2.6.5.nro"
     },
     {
+      "name": "celeste-classic",
+      "title": "Celeste Classic",
+      "author": "github",
+      "description": "Adaptaci?n por shaders del PICO-8 original; la compilaci?n actual es silenciosa. El repositorio no publica releases; entrada informativa no instalable desde la tienda.",
+      "url": "https://github.com/justinthebergejr/Celeste-Classic-NS2",
+      "category": "ports",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "9d477274ea9bbcfc186382870b11222f696df33fd487b2bafad640658a2f0c63"
+    },
+    {
       "name": "devilutionx",
       "title": "devilutionx",
       "author": "Cerebral-Context",
@@ -2363,6 +2527,17 @@
       "downloads": 65,
       "metrics_at": "2026-12-16T07:10:11Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/devilutionx__Switch-2-port__devilutionx.nro"
+    },
+    {
+      "name": "dirt-2",
+      "title": "DiRT 2",
+      "author": "x",
+      "description": "Demostraci?n de DiRT 2 en Switch 2 por XITRIX. No hay una compilaci?n p?blica verificada para instalar; entrada informativa.",
+      "url": "https://x.com/X1TRIX/status/2121325836305580137",
+      "category": "ports",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "73df47cdb050f2c61a365fd5ceeb705d6c8973de3bec66c5f51f9aec718eedd1"
     },
     {
       "name": "donkey-kong-country-2-and-3",
@@ -2476,6 +2651,17 @@
       "downloads": 556,
       "metrics_at": "2026-12-16T13:56:57Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/dusklight__2.0.3-switch2-1__dusklight.nro"
+    },
+    {
+      "name": "fastcars-recomp-nx2",
+      "title": "FastCars Recomp NX2",
+      "author": "github",
+      "description": "Recompilaci?n experimental de GTA V de Xbox 360 para Switch 2. La configuraci?n requiere un PC, ambos discos originales y Title Update 27. El repositorio no publica un NRO descargable; entrada informativa.",
+      "url": "https://github.com/itsPLK/fastcars-recomp-nx2",
+      "category": "ports",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "dd44258dba129d0c7f335ea4adbe3510c64d40c27812783dcff524bfdd6a7d10"
     },
     {
       "name": "IZDOOM",
@@ -2643,6 +2829,17 @@
       "published": 1795065581,
       "downloads": 72,
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/metroid-zero-mission-nx__nx-v1.4__mzmnx.nro"
+    },
+    {
+      "name": "minecraft-rust-horizon",
+      "title": "Minecraft Rust (Horizon NX2)",
+      "author": "github",
+      "description": "Minecraft: Java Edition adaptado a Switch 2 con juego en l?nea, VRR y rat?n con Joy-Con. La configuraci?n usa un programa de Windows y requiere una copia leg?tima; entrada informativa.",
+      "url": "https://github.com/OverkillLabs3/horizon-nx2",
+      "category": "ports",
+      "source": "Community",
+      "local_only": true,
+      "sha256": "856012050eb8687d6e7d98fd348c884b32c58d9fb3fc1a5ed11ee231a81140ae"
     },
     {
       "name": "NFSHP2-Switch2",
@@ -2889,6 +3086,25 @@
       "source": "Community"
     },
     {
+      "name": "pokemon-platinum",
+      "title": "Pok?mon Platinum",
+      "author": "cybervisi0n",
+      "description": "Port nativo de Pok?mon Platinum para Switch 2 con controles t?ctiles. Requiere una ROM volcada de tu cartucho original; el puerto prepara sus datos desde esa ROM. No incluye datos del juego.",
+      "url": "https://github.com/cybervisi0n/pokeplatinum",
+      "version": "0.2.8",
+      "release_tag": "v0.2.8",
+      "target": "sdmc:/switch/pokeplatinum",
+      "category": "ports",
+      "source": "Community",
+      "shortcut": true,
+      "asset": "release_ounce.zip",
+      "download_url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.8/release_ounce.zip",
+      "sha256": "af92d7c9468aa97067793b8cc36bce298218276f16dddb622887c95d02b06558",
+      "archive_sha256": "a6c779d6e45f166667ad68b8a59f19bd4509b76428d652810d5ef9e22c4452d3",
+      "size": 9878471,
+      "member": "pokeplatinum/pokeplatinum.nro"
+    },
+    {
       "name": "scummvm-s2",
       "title": "ScummVM-S2",
       "author": "Netfreak25",
@@ -2959,6 +3175,25 @@
       "metrics_at": "2026-12-13T10:15:22Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SMO-Downgrader-NS2__V2.0.1__smo-downgrader-ns2.nro"
+    },
+    {
+      "name": "sonic-robo-blast-2",
+      "title": "Sonic Robo Blast 2",
+      "author": "misshexa66",
+      "description": "Puerto de Sonic Robo Blast 2 para Switch 2 mediante Ounce. Juego 3D creado por la comunidad; consulta el repositorio para los requisitos de datos y controles.",
+      "url": "https://github.com/misshexa66/SRB2-Ounce",
+      "version": "2.2.15",
+      "release_tag": "v2.2.15",
+      "target": "sdmc:/switch/srb2-ounce",
+      "category": "ports",
+      "source": "Community",
+      "shortcut": true,
+      "asset": "SRB2-v2215-Ounce.zip",
+      "download_url": "https://github.com/misshexa66/SRB2-Ounce/releases/download/v2.2.15/SRB2-v2215-Ounce.zip",
+      "sha256": "bbcd44c86fa91d7844bb415d2b2353e724f0e9736964fbc6fecf0fae8ff028ec",
+      "archive_sha256": "019885900eb5429f29c6607df1b52dc5885e6fe064a4563079bef0c763977982",
+      "size": 181136482,
+      "member": "switch/srb2-ounce/srb2-ounce.nro"
     },
     {
       "name": "torchlight-rekindled",
