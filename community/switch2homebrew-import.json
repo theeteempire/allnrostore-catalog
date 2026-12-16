@@ -163,9 +163,9 @@
       "size": 13054303,
       "stars": 10,
       "activity_score": 72,
-      "metrics_at": "2026-12-16T07:10:11Z",
+      "metrics_at": "2026-12-16T13:56:57Z",
       "published": 1795909084,
-      "downloads": 86
+      "downloads": 87
     },
     {
       "name": "metroid-zero-mission-nx",
@@ -185,9 +185,9 @@
       "size": 2502180,
       "stars": 10,
       "activity_score": 71,
-      "metrics_at": "2026-12-16T07:10:11Z",
+      "metrics_at": "2026-12-16T13:56:57Z",
       "published": 1795065581,
-      "downloads": 71
+      "downloads": 72
     },
     {
       "name": "dr-robotniks-ring-racers",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 2,
       "activity_score": 65,
-      "downloads": 143,
-      "metrics_at": "2026-12-16T07:10:11Z"
+      "downloads": 144,
+      "metrics_at": "2026-12-16T13:56:57Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 4,
       "activity_score": 67,
-      "metrics_at": "2026-12-16T07:10:11Z",
+      "metrics_at": "2026-12-16T13:56:57Z",
       "published": 1796250808,
-      "downloads": 48
+      "downloads": 49
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -296,10 +296,10 @@
       "archive_sha256": "a97bd6f5a4ae9fa96be36bc7fc6bdfa79d5de4fe38c6ad7e56908687003165f8",
       "size": 21482244,
       "member": "GMCA-switch2.nro",
-      "stars": 171,
+      "stars": 172,
       "activity_score": 83,
       "downloads": 179,
-      "metrics_at": "2026-12-16T02:47:18Z"
+      "metrics_at": "2026-12-16T13:56:57Z"
     },
     {
       "name": "force-internal-speakers",
@@ -319,8 +319,8 @@
       "size": 364711,
       "stars": 3,
       "activity_score": 67,
-      "downloads": 224,
-      "metrics_at": "2026-12-16T07:10:11Z"
+      "downloads": 225,
+      "metrics_at": "2026-12-16T13:56:57Z"
     },
     {
       "name": "openrac",
@@ -384,10 +384,10 @@
       "archive_sha256": "93736798fe23606f8a04412dc154b4d24e9054f5410ae05b54302159b2493d9b",
       "size": 28124513,
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
-      "stars": 59,
+      "stars": 58,
       "activity_score": 77,
-      "downloads": 87,
-      "metrics_at": "2026-12-16T07:10:11Z",
+      "downloads": 89,
+      "metrics_at": "2026-12-16T13:56:57Z",
       "published": 1796077896
     }
   ]
