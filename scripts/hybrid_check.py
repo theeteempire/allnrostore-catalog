@@ -47,8 +47,12 @@ def check_catalog(expected_version: str | None) -> list[str]:
             "title:" + str(package.get("title", "")).strip().lower(),
             "repo:" + normalize_url(package.get("url")) + "|" + variant,
             "sha:" + str(package.get("sha256") or "").lower() + "|" + variant,
-            "path:" + derived_path(package),
         ]
+        # Local-only/reference entries have no derived install path; an empty
+        # path must not make every such entry look like the same duplicate.
+        path = derived_path(package)
+        if path:
+            keys.append("path:" + path)
         if package.get("download_url"):
             keys.append("asset:" + normalize_url(package["download_url"]) + "|" + variant)
         if package.get("archive_sha256"):
