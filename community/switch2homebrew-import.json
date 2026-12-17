@@ -73,8 +73,8 @@
       "size": 43124194,
       "stars": 5,
       "activity_score": 71,
-      "downloads": 106,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 107,
+      "metrics_at": "2026-12-17T17:15:40Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -95,9 +95,9 @@
       "size": 18087287,
       "member": "GravityRush-NX2-v1.0.0/switch/gravityrush/GravityRush.nro",
       "stars": 8,
-      "activity_score": 72,
-      "downloads": 132,
-      "metrics_at": "2026-12-17T06:37:46Z"
+      "activity_score": 73,
+      "downloads": 133,
+      "metrics_at": "2026-12-17T17:15:40Z"
     },
     {
       "name": "lost-odyssey-recomp",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 66,
-      "downloads": 156,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 159,
+      "metrics_at": "2026-12-17T17:15:40Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 69,
-      "metrics_at": "2026-12-17T13:47:47Z",
+      "metrics_at": "2026-12-17T17:15:40Z",
       "published": 1796250808,
-      "downloads": 56
+      "downloads": 57
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -254,8 +254,8 @@
       "size": 58013138,
       "stars": 1,
       "activity_score": 72,
-      "downloads": 321,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 322,
+      "metrics_at": "2026-12-17T17:15:40Z"
     },
     {
       "name": "ouncedonut-and-bad-apple",
@@ -298,8 +298,8 @@
       "member": "GMCA-switch2.nro",
       "stars": 173,
       "activity_score": 83,
-      "downloads": 181,
-      "metrics_at": "2026-12-17T11:05:25Z"
+      "downloads": 182,
+      "metrics_at": "2026-12-17T17:15:40Z"
     },
     {
       "name": "force-internal-speakers",
@@ -386,8 +386,8 @@
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
       "stars": 58,
       "activity_score": 77,
-      "downloads": 94,
-      "metrics_at": "2026-12-17T16:15:41Z",
+      "downloads": 95,
+      "metrics_at": "2026-12-17T17:15:40Z",
       "published": 1796077896
     }
   ]

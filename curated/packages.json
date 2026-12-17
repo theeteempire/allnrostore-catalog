@@ -18,8 +18,8 @@
       "category": "system",
       "stars": 92,
       "activity_score": 92,
-      "downloads": 1061,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 1062,
+      "metrics_at": "2026-12-17T17:15:40Z"
     },
     {
       "name": "brewstore",
@@ -152,8 +152,8 @@
       "category": "system",
       "stars": 45,
       "activity_score": 89,
-      "downloads": 996,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 997,
+      "metrics_at": "2026-12-17T17:15:40Z"
     },
     {
       "name": "Moader",
@@ -421,8 +421,8 @@
       "category": "emulator",
       "stars": 4,
       "activity_score": 74,
-      "downloads": 337,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 338,
+      "metrics_at": "2026-12-17T17:15:40Z"
     },
     {
       "name": "PPSSPP-switch2",
@@ -491,8 +491,8 @@
       "published": 1796362950,
       "stars": 44,
       "activity_score": 87,
-      "downloads": 501,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 503,
+      "metrics_at": "2026-12-17T17:15:40Z"
     },
     {
       "name": "allnrostore",
@@ -629,8 +629,8 @@
       "category": "emulator",
       "stars": 192,
       "activity_score": 89,
-      "downloads": 251,
-      "metrics_at": "2026-12-17T16:15:41Z",
+      "downloads": 255,
+      "metrics_at": "2026-12-17T17:15:40Z",
       "size": 89173616,
       "published": 1796778845
     },
@@ -848,8 +848,8 @@
       "category": "network",
       "stars": 22,
       "activity_score": 79,
-      "downloads": 87,
-      "metrics_at": "2026-12-17T16:15:41Z",
+      "downloads": 89,
+      "metrics_at": "2026-12-17T17:15:40Z",
       "published": 1797246961
     },
     {
@@ -933,8 +933,8 @@
       "category": "network",
       "stars": 40,
       "activity_score": 76,
-      "downloads": 17,
-      "metrics_at": "2026-12-17T16:15:41Z",
+      "downloads": 20,
+      "metrics_at": "2026-12-17T17:15:40Z",
       "size": 489416,
       "published": 1797507985
     },
@@ -1102,8 +1102,8 @@
       "category": "ports",
       "stars": 15,
       "activity_score": 74,
-      "downloads": 24,
-      "metrics_at": "2026-12-17T11:05:25Z",
+      "downloads": 25,
+      "metrics_at": "2026-12-17T17:15:40Z",
       "install_as": "sdmc:/switch/kaikart/kaikart.nro",
       "size": 2349978,
       "published": 1797399510
@@ -1213,8 +1213,8 @@
       "category": "ports",
       "stars": 102,
       "activity_score": 88,
-      "downloads": 308,
-      "metrics_at": "2026-12-17T16:15:41Z",
+      "downloads": 309,
+      "metrics_at": "2026-12-17T17:15:40Z",
       "install_as": "sdmc:/switch/nx2-brerun/nx2-brerun.nro",
       "size": 49405868,
       "published": 1797161273
@@ -1500,8 +1500,8 @@
       "size": 22361205,
       "stars": 28,
       "activity_score": 80,
-      "downloads": 79,
-      "metrics_at": "2026-12-17T16:15:41Z",
+      "downloads": 82,
+      "metrics_at": "2026-12-17T17:15:40Z",
       "source": "Curated",
       "shortcut": true
     },
@@ -1612,9 +1612,9 @@
       "target": "sdmc:/switch/NS2xUSBDirect",
       "install_as": "sdmc:/switch/NS2xUSBDirect/NS2xUSBDirect.nro",
       "stars": 15,
-      "metrics_at": "2026-12-17T16:15:41Z",
+      "metrics_at": "2026-12-17T17:15:40Z",
       "activity_score": 83,
-      "downloads": 410
+      "downloads": 413
     },
     {
       "name": "seedswap",
@@ -1634,8 +1634,8 @@
       "category": "system",
       "stars": 137,
       "activity_score": 89,
-      "downloads": 373,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 374,
+      "metrics_at": "2026-12-17T17:15:40Z"
     }
   ]
 }
