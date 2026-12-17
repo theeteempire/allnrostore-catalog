@@ -141,9 +141,9 @@
       "size": 15755714,
       "stars": 8,
       "activity_score": 73,
-      "metrics_at": "2026-12-17T06:37:46Z",
+      "metrics_at": "2026-12-17T19:19:06Z",
       "published": 1795825464,
-      "downloads": 133
+      "downloads": 134
     },
     {
       "name": "donkey-kong-country-3",
@@ -163,9 +163,9 @@
       "size": 13054303,
       "stars": 10,
       "activity_score": 72,
-      "metrics_at": "2026-12-17T06:37:46Z",
+      "metrics_at": "2026-12-17T19:19:06Z",
       "published": 1795909084,
-      "downloads": 92
+      "downloads": 93
     },
     {
       "name": "metroid-zero-mission-nx",
@@ -184,10 +184,10 @@
       "sha256": "933e07956130d491f45be0b07b1ae90ca92325aa0b36730f34b5b3c9525712a1",
       "size": 2502180,
       "stars": 11,
-      "activity_score": 71,
-      "metrics_at": "2026-12-17T02:59:16Z",
+      "activity_score": 72,
+      "metrics_at": "2026-12-17T19:19:06Z",
       "published": 1795065581,
-      "downloads": 73
+      "downloads": 74
     },
     {
       "name": "dr-robotniks-ring-racers",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 66,
-      "downloads": 159,
-      "metrics_at": "2026-12-17T17:15:40Z"
+      "downloads": 161,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 69,
-      "metrics_at": "2026-12-17T17:15:40Z",
+      "metrics_at": "2026-12-17T19:19:06Z",
       "published": 1796250808,
-      "downloads": 57
+      "downloads": 58
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -254,8 +254,8 @@
       "size": 58013138,
       "stars": 1,
       "activity_score": 72,
-      "downloads": 322,
-      "metrics_at": "2026-12-17T17:15:40Z"
+      "downloads": 324,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "ouncedonut-and-bad-apple",
@@ -319,8 +319,8 @@
       "size": 364711,
       "stars": 3,
       "activity_score": 67,
-      "downloads": 229,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 230,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "openrac",

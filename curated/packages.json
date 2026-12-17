@@ -18,8 +18,8 @@
       "category": "system",
       "stars": 92,
       "activity_score": 92,
-      "downloads": 1062,
-      "metrics_at": "2026-12-17T17:15:40Z"
+      "downloads": 1066,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "brewstore",
@@ -39,8 +39,8 @@
       "category": "system",
       "stars": 35,
       "activity_score": 81,
-      "downloads": 113,
-      "metrics_at": "2026-12-17T16:15:41Z",
+      "downloads": 116,
+      "metrics_at": "2026-12-17T19:19:06Z",
       "size": 1056064,
       "published": 1797362876
     },
@@ -62,8 +62,8 @@
       "category": "system",
       "stars": 20,
       "activity_score": 85,
-      "downloads": 458,
-      "metrics_at": "2026-12-17T16:15:41Z",
+      "downloads": 462,
+      "metrics_at": "2026-12-17T19:19:06Z",
       "size": 21403221,
       "published": 1796391229
     },
@@ -85,8 +85,8 @@
       "category": "system",
       "stars": 67,
       "activity_score": 89,
-      "downloads": 693,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 694,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "iz2s-cheese",
@@ -151,9 +151,9 @@
       "published": 1795909332,
       "category": "system",
       "stars": 45,
-      "activity_score": 89,
-      "downloads": 997,
-      "metrics_at": "2026-12-17T17:15:40Z"
+      "activity_score": 90,
+      "downloads": 999,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "Moader",
@@ -196,10 +196,10 @@
       "install_as": "sdmc:/switch/n-launcher/n-launcher.nro",
       "size": 20575431,
       "published": 1796855976,
-      "stars": 88,
+      "stars": 89,
       "activity_score": 89,
-      "downloads": 544,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 547,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "nhse",
@@ -219,8 +219,8 @@
       "category": "system",
       "stars": 9,
       "activity_score": 76,
-      "downloads": 67,
-      "metrics_at": "2026-12-17T02:59:16Z"
+      "downloads": 68,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "nx2-flow-menu",
@@ -244,10 +244,10 @@
       "install_as": "sdmc:/switch/nx2-flow/nx2-flow.nro",
       "size": 7231867,
       "published": 1796091096,
-      "stars": 198,
+      "stars": 199,
       "activity_score": 71,
       "downloads": 244,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "PKForge",
@@ -336,8 +336,8 @@
       "category": "emulator",
       "stars": 30,
       "activity_score": 87,
-      "downloads": 624,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 625,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "dolphin",
@@ -357,8 +357,8 @@
       "category": "emulator",
       "stars": 22,
       "activity_score": 80,
-      "downloads": 543,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 545,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "eden-switch2",
@@ -379,8 +379,8 @@
       "category": "emulator",
       "stars": 32,
       "activity_score": 89,
-      "downloads": 1078,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 1083,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "mgba",
@@ -421,8 +421,8 @@
       "category": "emulator",
       "stars": 4,
       "activity_score": 74,
-      "downloads": 338,
-      "metrics_at": "2026-12-17T17:15:40Z"
+      "downloads": 340,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "PPSSPP-switch2",
@@ -442,8 +442,8 @@
       "category": "emulator",
       "stars": 4,
       "activity_score": 78,
-      "downloads": 292,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 293,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "psp2i",
@@ -491,8 +491,8 @@
       "published": 1796362950,
       "stars": 44,
       "activity_score": 87,
-      "downloads": 503,
-      "metrics_at": "2026-12-17T17:15:40Z"
+      "downloads": 508,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "allnrostore",
@@ -515,9 +515,9 @@
       "category": "system",
       "protected": true,
       "stars": 1,
-      "activity_score": 66,
-      "downloads": 16,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "activity_score": 67,
+      "downloads": 17,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "sw2nes",
@@ -561,8 +561,8 @@
       "category": "emulator",
       "stars": 18,
       "activity_score": 82,
-      "downloads": 269,
-      "metrics_at": "2026-12-17T16:15:41Z",
+      "downloads": 274,
+      "metrics_at": "2026-12-17T19:19:06Z",
       "published": 1796768990
     },
     {
@@ -606,8 +606,8 @@
       "category": "emulator",
       "stars": 6,
       "activity_score": 76,
-      "downloads": 106,
-      "metrics_at": "2026-12-17T13:47:47Z",
+      "downloads": 108,
+      "metrics_at": "2026-12-17T19:19:06Z",
       "size": 21530150,
       "published": 1797186256
     },
@@ -629,8 +629,8 @@
       "category": "emulator",
       "stars": 192,
       "activity_score": 89,
-      "downloads": 255,
-      "metrics_at": "2026-12-17T17:15:40Z",
+      "downloads": 257,
+      "metrics_at": "2026-12-17T19:19:06Z",
       "size": 89173616,
       "published": 1796778845
     },
@@ -674,8 +674,8 @@
       "category": "media",
       "stars": 4,
       "activity_score": 76,
-      "downloads": 152,
-      "metrics_at": "2026-12-17T06:37:46Z"
+      "downloads": 153,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "KaiReader",
@@ -717,10 +717,10 @@
       "category": "media",
       "stars": 17,
       "activity_score": 81,
-      "metrics_at": "2026-12-17T16:15:41Z",
+      "metrics_at": "2026-12-17T19:19:06Z",
       "size": 46332206,
       "published": 1796671247,
-      "downloads": 231,
+      "downloads": 233,
       "install_as": "sdmc:/switch/kaitube-beta0.0.2.nro"
     },
     {
@@ -763,8 +763,8 @@
       "category": "media",
       "stars": 45,
       "activity_score": 83,
-      "downloads": 167,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 168,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "NXGallery-hen",
@@ -784,8 +784,8 @@
       "category": "media",
       "stars": 8,
       "activity_score": 76,
-      "downloads": 417,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 418,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "SwitchfinNX2",
@@ -848,8 +848,8 @@
       "category": "network",
       "stars": 22,
       "activity_score": 79,
-      "downloads": 89,
-      "metrics_at": "2026-12-17T17:15:40Z",
+      "downloads": 90,
+      "metrics_at": "2026-12-17T19:19:06Z",
       "published": 1797246961
     },
     {
@@ -931,10 +931,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/ouncemtp.jpg",
       "source": "Curated",
       "category": "network",
-      "stars": 40,
-      "activity_score": 76,
-      "downloads": 20,
-      "metrics_at": "2026-12-17T17:15:40Z",
+      "stars": 42,
+      "activity_score": 78,
+      "downloads": 36,
+      "metrics_at": "2026-12-17T19:19:06Z",
       "size": 489416,
       "published": 1797507985
     },
@@ -1039,8 +1039,8 @@
       "category": "ports",
       "stars": 4,
       "activity_score": 73,
-      "downloads": 69,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 70,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "doom",
@@ -1102,8 +1102,8 @@
       "category": "ports",
       "stars": 15,
       "activity_score": 74,
-      "downloads": 25,
-      "metrics_at": "2026-12-17T17:15:40Z",
+      "downloads": 28,
+      "metrics_at": "2026-12-17T19:19:06Z",
       "install_as": "sdmc:/switch/kaikart/kaikart.nro",
       "size": 2349978,
       "published": 1797399510
@@ -1213,8 +1213,8 @@
       "category": "ports",
       "stars": 102,
       "activity_score": 88,
-      "downloads": 309,
-      "metrics_at": "2026-12-17T17:15:40Z",
+      "downloads": 311,
+      "metrics_at": "2026-12-17T19:19:06Z",
       "install_as": "sdmc:/switch/nx2-brerun/nx2-brerun.nro",
       "size": 49405868,
       "published": 1797161273
@@ -1241,10 +1241,10 @@
       "install_as": "sdmc:/switch/nx2-flow/nx2-game.nro",
       "size": 7231867,
       "published": 1796091096,
-      "stars": 198,
+      "stars": 199,
       "activity_score": 71,
       "downloads": 244,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "openrct2",
@@ -1264,8 +1264,8 @@
       "category": "ports",
       "stars": 5,
       "activity_score": 72,
-      "downloads": 149,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 150,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "UnleashedRecomp",
@@ -1476,9 +1476,9 @@
       "published": 1796106775,
       "size": 26946426,
       "stars": 1,
-      "activity_score": 68,
-      "downloads": 30,
-      "metrics_at": "2026-12-17T06:37:46Z",
+      "activity_score": 69,
+      "downloads": 31,
+      "metrics_at": "2026-12-17T19:19:06Z",
       "source": "Curated",
       "shortcut": true
     },
@@ -1500,8 +1500,8 @@
       "size": 22361205,
       "stars": 28,
       "activity_score": 80,
-      "downloads": 82,
-      "metrics_at": "2026-12-17T17:15:40Z",
+      "downloads": 85,
+      "metrics_at": "2026-12-17T19:19:06Z",
       "source": "Curated",
       "shortcut": true
     },
@@ -1548,8 +1548,8 @@
       "published": 1796253465,
       "stars": 34,
       "activity_score": 85,
-      "downloads": 372,
-      "metrics_at": "2026-12-17T16:15:41Z"
+      "downloads": 374,
+      "metrics_at": "2026-12-17T19:19:06Z"
     },
     {
       "name": "firefox-ounce",
@@ -1612,9 +1612,9 @@
       "target": "sdmc:/switch/NS2xUSBDirect",
       "install_as": "sdmc:/switch/NS2xUSBDirect/NS2xUSBDirect.nro",
       "stars": 15,
-      "metrics_at": "2026-12-17T17:15:40Z",
+      "metrics_at": "2026-12-17T19:19:06Z",
       "activity_score": 83,
-      "downloads": 413
+      "downloads": 418
     },
     {
       "name": "seedswap",
@@ -1634,8 +1634,8 @@
       "category": "system",
       "stars": 137,
       "activity_score": 89,
-      "downloads": 374,
-      "metrics_at": "2026-12-17T17:15:40Z"
+      "downloads": 377,
+      "metrics_at": "2026-12-17T19:19:06Z"
     }
   ]
 }
