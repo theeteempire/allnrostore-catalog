@@ -73,8 +73,8 @@
       "size": 43124194,
       "stars": 5,
       "activity_score": 71,
-      "downloads": 105,
-      "metrics_at": "2026-12-17T09:33:18Z"
+      "downloads": 106,
+      "metrics_at": "2026-12-17T16:15:41Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 66,
-      "downloads": 150,
-      "metrics_at": "2026-12-17T13:47:47Z"
+      "downloads": 156,
+      "metrics_at": "2026-12-17T16:15:41Z"
     },
     {
       "name": "xstarbound",
@@ -253,9 +253,9 @@
       "sha256": "47d456b3b221db54b6a2f8ada0d0c56549f90f9d0a8808df1ce1bb440256e30f",
       "size": 58013138,
       "stars": 1,
-      "activity_score": 71,
-      "downloads": 314,
-      "metrics_at": "2026-12-17T09:33:18Z"
+      "activity_score": 72,
+      "downloads": 321,
+      "metrics_at": "2026-12-17T16:15:41Z"
     },
     {
       "name": "ouncedonut-and-bad-apple",
@@ -319,8 +319,8 @@
       "size": 364711,
       "stars": 3,
       "activity_score": 67,
-      "downloads": 228,
-      "metrics_at": "2026-12-17T06:37:46Z"
+      "downloads": 229,
+      "metrics_at": "2026-12-17T16:15:41Z"
     },
     {
       "name": "openrac",
@@ -386,8 +386,8 @@
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
       "stars": 58,
       "activity_score": 77,
-      "downloads": 92,
-      "metrics_at": "2026-12-16T22:05:31Z",
+      "downloads": 94,
+      "metrics_at": "2026-12-17T16:15:41Z",
       "published": 1796077896
     }
   ]
