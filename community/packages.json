@@ -355,10 +355,10 @@
       "size": 17677907,
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/Moonlight-Switch.jpg",
       "category": "network",
-      "stars": 1750,
+      "stars": 1751,
       "activity_score": 80,
-      "downloads": 48015,
-      "metrics_at": "2026-12-17T09:33:18Z"
+      "downloads": 48027,
+      "metrics_at": "2026-12-17T11:05:25Z"
     },
     {
       "name": "plume-usb",
@@ -381,8 +381,8 @@
       "protected": false,
       "stars": 34,
       "activity_score": 76,
-      "downloads": 501,
-      "metrics_at": "2026-12-17T02:59:16Z"
+      "downloads": 502,
+      "metrics_at": "2026-12-17T11:05:25Z"
     },
     {
       "name": "nxhid",
@@ -605,8 +605,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 72,
-      "downloads": 90,
-      "metrics_at": "2026-12-17T06:37:46Z"
+      "downloads": 91,
+      "metrics_at": "2026-12-17T11:05:25Z"
     },
     {
       "name": "OunceCord",
@@ -681,8 +681,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 70,
-      "downloads": 46,
-      "metrics_at": "2026-12-17T06:37:46Z"
+      "downloads": 47,
+      "metrics_at": "2026-12-17T11:05:25Z"
     },
     {
       "name": "OunceDVR",
@@ -707,8 +707,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 71,
-      "downloads": 67,
-      "metrics_at": "2026-12-17T06:37:46Z"
+      "downloads": 69,
+      "metrics_at": "2026-12-17T11:05:25Z"
     },
     {
       "name": "kaiupdater",
@@ -1003,8 +1003,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 64,
-      "downloads": 25,
-      "metrics_at": "2026-12-17T09:33:18Z"
+      "downloads": 26,
+      "metrics_at": "2026-12-17T11:05:25Z"
     },
     {
       "name": "UZDoom-NX2",
@@ -1029,8 +1029,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 67,
-      "downloads": 58,
-      "metrics_at": "2026-12-17T06:37:46Z"
+      "downloads": 59,
+      "metrics_at": "2026-12-17T11:05:25Z"
     },
     {
       "name": "perfectdark-switch2",
@@ -1131,8 +1131,8 @@
       "protected": false,
       "stars": 5,
       "activity_score": 68,
-      "downloads": 45,
-      "metrics_at": "2026-12-17T09:33:18Z"
+      "downloads": 46,
+      "metrics_at": "2026-12-17T11:05:25Z"
     },
     {
       "name": "SMO-Downgrader-NS2",
@@ -1477,10 +1477,10 @@
       "published": 1797312062,
       "size": 41505636,
       "protected": false,
-      "stars": 736,
+      "stars": 741,
       "activity_score": 94,
-      "downloads": 1018,
-      "metrics_at": "2026-12-17T09:33:18Z"
+      "downloads": 1036,
+      "metrics_at": "2026-12-17T11:05:25Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1609,8 +1609,8 @@
       "protected": false,
       "stars": 1069,
       "activity_score": 95,
-      "downloads": 6013,
-      "metrics_at": "2026-12-17T09:33:18Z"
+      "downloads": 6276,
+      "metrics_at": "2026-12-17T11:05:25Z"
     },
     {
       "name": "ounce-hbmenu",
