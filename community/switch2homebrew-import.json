@@ -73,8 +73,8 @@
       "size": 43124194,
       "stars": 5,
       "activity_score": 71,
-      "downloads": 107,
-      "metrics_at": "2026-12-17T17:15:40Z"
+      "downloads": 108,
+      "metrics_at": "2026-12-17T20:55:41Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -96,8 +96,8 @@
       "member": "GravityRush-NX2-v1.0.0/switch/gravityrush/GravityRush.nro",
       "stars": 8,
       "activity_score": 73,
-      "downloads": 133,
-      "metrics_at": "2026-12-17T17:15:40Z"
+      "downloads": 134,
+      "metrics_at": "2026-12-17T20:55:41Z"
     },
     {
       "name": "lost-odyssey-recomp",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 66,
-      "downloads": 161,
-      "metrics_at": "2026-12-17T19:19:06Z"
+      "downloads": 162,
+      "metrics_at": "2026-12-17T20:55:41Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 69,
-      "metrics_at": "2026-12-17T19:19:06Z",
+      "metrics_at": "2026-12-17T20:55:41Z",
       "published": 1796250808,
-      "downloads": 58
+      "downloads": 59
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -254,8 +254,8 @@
       "size": 58013138,
       "stars": 1,
       "activity_score": 72,
-      "downloads": 324,
-      "metrics_at": "2026-12-17T19:19:06Z"
+      "downloads": 325,
+      "metrics_at": "2026-12-17T20:55:41Z"
     },
     {
       "name": "ouncedonut-and-bad-apple",
@@ -386,8 +386,8 @@
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
       "stars": 58,
       "activity_score": 77,
-      "downloads": 95,
-      "metrics_at": "2026-12-17T17:15:40Z",
+      "downloads": 98,
+      "metrics_at": "2026-12-17T20:55:41Z",
       "published": 1796077896
     }
   ]
