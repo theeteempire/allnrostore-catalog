@@ -96,8 +96,8 @@
       "member": "GravityRush-NX2-v1.0.0/switch/gravityrush/GravityRush.nro",
       "stars": 8,
       "activity_score": 72,
-      "downloads": 131,
-      "metrics_at": "2026-12-17T00:36:49Z"
+      "downloads": 132,
+      "metrics_at": "2026-12-17T06:37:46Z"
     },
     {
       "name": "lost-odyssey-recomp",
@@ -119,9 +119,9 @@
       "member": "switch/LostOdysseyRecomp/LostOdysseyRecomp.nro",
       "stars": 3,
       "activity_score": 64,
-      "metrics_at": "2026-12-16T22:05:31Z",
+      "metrics_at": "2026-12-17T06:37:46Z",
       "published": 1796703697,
-      "downloads": 19
+      "downloads": 20
     },
     {
       "name": "donkey-kong-country-2-and-3",
@@ -140,10 +140,10 @@
       "sha256": "5d223b221e6dabd8b1ca1ff2bd082c06f53bc3b33f084e6eed8d1ef6972bff9a",
       "size": 15755714,
       "stars": 8,
-      "activity_score": 72,
-      "metrics_at": "2026-12-17T02:59:16Z",
+      "activity_score": 73,
+      "metrics_at": "2026-12-17T06:37:46Z",
       "published": 1795825464,
-      "downloads": 132
+      "downloads": 133
     },
     {
       "name": "donkey-kong-country-3",
@@ -163,9 +163,9 @@
       "size": 13054303,
       "stars": 10,
       "activity_score": 72,
-      "metrics_at": "2026-12-17T02:59:16Z",
+      "metrics_at": "2026-12-17T06:37:46Z",
       "published": 1795909084,
-      "downloads": 91
+      "downloads": 92
     },
     {
       "name": "metroid-zero-mission-nx",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 66,
-      "downloads": 148,
-      "metrics_at": "2026-12-17T00:36:49Z"
+      "downloads": 149,
+      "metrics_at": "2026-12-17T06:37:46Z"
     },
     {
       "name": "xstarbound",
@@ -298,8 +298,8 @@
       "member": "GMCA-switch2.nro",
       "stars": 173,
       "activity_score": 83,
-      "downloads": 179,
-      "metrics_at": "2026-12-16T18:22:57Z"
+      "downloads": 180,
+      "metrics_at": "2026-12-17T06:37:46Z"
     },
     {
       "name": "force-internal-speakers",
@@ -319,8 +319,8 @@
       "size": 364711,
       "stars": 3,
       "activity_score": 67,
-      "downloads": 227,
-      "metrics_at": "2026-12-17T00:36:49Z"
+      "downloads": 228,
+      "metrics_at": "2026-12-17T06:37:46Z"
     },
     {
       "name": "openrac",
