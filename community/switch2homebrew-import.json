@@ -141,9 +141,9 @@
       "size": 15755714,
       "stars": 8,
       "activity_score": 73,
-      "metrics_at": "2026-12-18T06:11:43Z",
+      "metrics_at": "2026-12-18T15:51:45Z",
       "published": 1795825464,
-      "downloads": 137
+      "downloads": 138
     },
     {
       "name": "donkey-kong-country-3",
@@ -163,9 +163,9 @@
       "size": 13054303,
       "stars": 10,
       "activity_score": 72,
-      "metrics_at": "2026-12-18T06:11:43Z",
+      "metrics_at": "2026-12-18T15:51:45Z",
       "published": 1795909084,
-      "downloads": 95
+      "downloads": 96
     },
     {
       "name": "metroid-zero-mission-nx",
@@ -183,9 +183,9 @@
       "download_url": "https://github.com/JJTapiaXX/Metroid-Zero-Mission-NX/releases/download/nx-v1.4/mzmnx.nro",
       "sha256": "933e07956130d491f45be0b07b1ae90ca92325aa0b36730f34b5b3c9525712a1",
       "size": 2502180,
-      "stars": 11,
+      "stars": 12,
       "activity_score": 72,
-      "metrics_at": "2026-12-17T23:04:00Z",
+      "metrics_at": "2026-12-18T15:51:45Z",
       "published": 1795065581,
       "downloads": 75
     },
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 66,
-      "downloads": 166,
-      "metrics_at": "2026-12-18T08:30:47Z"
+      "downloads": 167,
+      "metrics_at": "2026-12-18T15:51:45Z"
     },
     {
       "name": "xstarbound",
@@ -319,8 +319,8 @@
       "size": 364711,
       "stars": 3,
       "activity_score": 67,
-      "downloads": 232,
-      "metrics_at": "2026-12-18T06:11:43Z"
+      "downloads": 234,
+      "metrics_at": "2026-12-18T15:51:45Z"
     },
     {
       "name": "openrac",
@@ -362,9 +362,9 @@
       "archive_sha256": "1ba89eda9a06d80f28024a560ae8ded87de75074ff309300585877dd998cfc85",
       "size": 11466688,
       "member": "switch/torchlight/torchlight.nro",
-      "stars": 102,
+      "stars": 103,
       "activity_score": 64,
-      "metrics_at": "2026-12-16T02:47:18Z"
+      "metrics_at": "2026-12-18T15:51:45Z"
     },
     {
       "name": "openblops-nx",
@@ -384,10 +384,10 @@
       "archive_sha256": "93736798fe23606f8a04412dc154b4d24e9054f5410ae05b54302159b2493d9b",
       "size": 28124513,
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
-      "stars": 58,
+      "stars": 59,
       "activity_score": 78,
       "downloads": 101,
-      "metrics_at": "2026-12-18T13:37:14Z",
+      "metrics_at": "2026-12-18T15:51:45Z",
       "published": 1796077896
     }
   ]
