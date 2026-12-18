@@ -18,8 +18,8 @@
       "category": "system",
       "stars": 92,
       "activity_score": 92,
-      "downloads": 1070,
-      "metrics_at": "2026-12-18T01:34:38Z"
+      "downloads": 1071,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "brewstore",
@@ -39,8 +39,8 @@
       "category": "system",
       "stars": 35,
       "activity_score": 82,
-      "downloads": 134,
-      "metrics_at": "2026-12-18T01:34:38Z",
+      "downloads": 136,
+      "metrics_at": "2026-12-18T02:43:50Z",
       "size": 1056064,
       "published": 1797362876
     },
@@ -152,8 +152,8 @@
       "category": "system",
       "stars": 45,
       "activity_score": 90,
-      "downloads": 1012,
-      "metrics_at": "2026-12-18T01:34:38Z"
+      "downloads": 1014,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "Moader",
@@ -198,8 +198,8 @@
       "published": 1796855976,
       "stars": 89,
       "activity_score": 89,
-      "downloads": 552,
-      "metrics_at": "2026-12-18T01:34:38Z"
+      "downloads": 554,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "nhse",
@@ -244,10 +244,10 @@
       "install_as": "sdmc:/switch/nx2-flow/nx2-flow.nro",
       "size": 7231867,
       "published": 1796091096,
-      "stars": 200,
+      "stars": 201,
       "activity_score": 71,
       "downloads": 244,
-      "metrics_at": "2026-12-17T20:55:41Z"
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "PKForge",
@@ -336,8 +336,8 @@
       "category": "emulator",
       "stars": 30,
       "activity_score": 87,
-      "downloads": 628,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "downloads": 629,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "dolphin",
@@ -379,8 +379,8 @@
       "category": "emulator",
       "stars": 32,
       "activity_score": 89,
-      "downloads": 1091,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "downloads": 1092,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "mgba",
@@ -606,8 +606,8 @@
       "category": "emulator",
       "stars": 6,
       "activity_score": 76,
-      "downloads": 111,
-      "metrics_at": "2026-12-18T01:34:38Z",
+      "downloads": 112,
+      "metrics_at": "2026-12-18T02:43:50Z",
       "size": 21530150,
       "published": 1797186256
     },
@@ -628,9 +628,9 @@
       "source": "Curated",
       "category": "emulator",
       "stars": 192,
-      "activity_score": 76,
-      "downloads": 5,
-      "metrics_at": "2026-12-18T01:34:38Z",
+      "activity_score": 78,
+      "downloads": 10,
+      "metrics_at": "2026-12-18T02:43:50Z",
       "size": 90418688,
       "published": 1797552789
     },
@@ -763,8 +763,8 @@
       "category": "media",
       "stars": 45,
       "activity_score": 83,
-      "downloads": 170,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "downloads": 171,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "NXGallery-hen",
@@ -848,8 +848,8 @@
       "category": "network",
       "stars": 22,
       "activity_score": 79,
-      "downloads": 96,
-      "metrics_at": "2026-12-18T00:11:03Z",
+      "downloads": 97,
+      "metrics_at": "2026-12-18T02:43:50Z",
       "published": 1797246961
     },
     {
@@ -933,8 +933,8 @@
       "category": "network",
       "stars": 42,
       "activity_score": 79,
-      "downloads": 53,
-      "metrics_at": "2026-12-18T01:34:38Z",
+      "downloads": 55,
+      "metrics_at": "2026-12-18T02:43:50Z",
       "size": 489416,
       "published": 1797507985
     },
@@ -1101,9 +1101,9 @@
       "source": "Curated",
       "category": "ports",
       "stars": 15,
-      "activity_score": 74,
-      "downloads": 30,
-      "metrics_at": "2026-12-17T20:55:41Z",
+      "activity_score": 75,
+      "downloads": 31,
+      "metrics_at": "2026-12-18T02:43:50Z",
       "install_as": "sdmc:/switch/kaikart/kaikart.nro",
       "size": 2349978,
       "published": 1797399510
@@ -1171,8 +1171,8 @@
       "category": "ports",
       "stars": 6,
       "activity_score": 76,
-      "downloads": 99,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "downloads": 100,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "NFSHP2-Switch2",
@@ -1241,10 +1241,10 @@
       "install_as": "sdmc:/switch/nx2-flow/nx2-game.nro",
       "size": 7231867,
       "published": 1796091096,
-      "stars": 200,
+      "stars": 201,
       "activity_score": 71,
       "downloads": 244,
-      "metrics_at": "2026-12-17T20:55:41Z"
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "openrct2",
@@ -1306,8 +1306,8 @@
       "category": "other",
       "stars": 5,
       "activity_score": 74,
-      "downloads": 72,
-      "metrics_at": "2026-12-18T00:11:03Z",
+      "downloads": 73,
+      "metrics_at": "2026-12-18T02:43:50Z",
       "size": 18085317,
       "published": 1796272485
     },
@@ -1500,8 +1500,8 @@
       "size": 22361205,
       "stars": 28,
       "activity_score": 81,
-      "downloads": 99,
-      "metrics_at": "2026-12-18T00:11:03Z",
+      "downloads": 100,
+      "metrics_at": "2026-12-18T02:43:50Z",
       "source": "Curated",
       "shortcut": true
     },
@@ -1612,9 +1612,9 @@
       "target": "sdmc:/switch/NS2xUSBDirect",
       "install_as": "sdmc:/switch/NS2xUSBDirect/NS2xUSBDirect.nro",
       "stars": 15,
-      "metrics_at": "2026-12-18T01:34:38Z",
+      "metrics_at": "2026-12-18T02:43:50Z",
       "activity_score": 84,
-      "downloads": 424
+      "downloads": 425
     },
     {
       "name": "seedswap",
@@ -1622,20 +1622,22 @@
       "author": "Hinoaaaaaf212",
       "description": "Play Switch 1 games on a Switch 2 by running them in place of Seedsow Lullaby or another installed Switch 1 game, or put them on the HOME menu with their own icon. Needs firmware 23.0.1 and kaiHEN 20261201.1. Requires your own legally dumped games/keys; can modify saves/files and carries ban/brick risk per upstream.",
       "url": "https://github.com/Hinoaaaaaf212/SeedSwap",
-      "version": "1.10.1",
-      "release_tag": "v1.10.1",
+      "version": "1.11.0",
+      "release_tag": "v1.11.0",
       "asset": "seedswap.nro",
-      "download_url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.10.1/seedswap.nro",
-      "sha256": "cc253cf5bd20d37ee75157e75819b25cd416be7a2284e3ee04f13c1200eba201",
+      "download_url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.11.0/seedswap.nro",
+      "sha256": "d1cd411b98cfc1a1b38c7980687e3b38478a66a3d579b3830f7981dfb59c087e",
       "shortcut": true,
       "target": "sdmc:/switch/seedswap",
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/seedswap.jpg",
       "source": "Curated",
       "category": "system",
       "stars": 138,
-      "activity_score": 90,
-      "downloads": 392,
-      "metrics_at": "2026-12-18T01:34:38Z"
+      "activity_score": 75,
+      "downloads": 4,
+      "metrics_at": "2026-12-18T02:43:50Z",
+      "size": 2562142,
+      "published": 1797559121
     }
   ]
 }

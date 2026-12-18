@@ -189,8 +189,8 @@
       "category": "system",
       "stars": 0,
       "activity_score": 61,
-      "downloads": 27,
-      "metrics_at": "2026-12-16T22:05:31Z"
+      "downloads": 28,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "Greeny",
@@ -284,9 +284,9 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/UprisingRecompiled.jpg",
       "category": "ports",
       "stars": 171,
-      "activity_score": 72,
-      "downloads": 7,
-      "metrics_at": "2026-12-18T01:34:38Z"
+      "activity_score": 73,
+      "downloads": 10,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "aw-nx",
@@ -357,8 +357,8 @@
       "category": "network",
       "stars": 1753,
       "activity_score": 80,
-      "downloads": 48218,
-      "metrics_at": "2026-12-18T01:34:38Z"
+      "downloads": 48229,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "plume-usb",
@@ -433,8 +433,8 @@
       "protected": false,
       "stars": 26,
       "activity_score": 80,
-      "downloads": 347,
-      "metrics_at": "2026-12-18T01:34:38Z"
+      "downloads": 348,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "reset-launch-version",
@@ -459,8 +459,8 @@
       "protected": false,
       "stars": 26,
       "activity_score": 80,
-      "downloads": 350,
-      "metrics_at": "2026-12-17T17:15:40Z"
+      "downloads": 351,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "JKSV-NS2",
@@ -531,8 +531,8 @@
       "protected": false,
       "stars": 13,
       "activity_score": 75,
-      "downloads": 167,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "downloads": 168,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "kaihen-updater",
@@ -779,8 +779,8 @@
       "protected": false,
       "stars": 6,
       "activity_score": 77,
-      "downloads": 581,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "downloads": 582,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "kaicanvas",
@@ -1381,8 +1381,8 @@
       "protected": false,
       "stars": 1,
       "activity_score": 67,
-      "downloads": 84,
-      "metrics_at": "2026-12-17T23:04:00Z"
+      "downloads": 85,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "s2xfer",
@@ -1414,23 +1414,23 @@
       "author": "mrissaoussama",
       "description": "Save editor homebrew for Switch, Switch 2, 3DS and PC with Lua editors from user-added repositories.",
       "url": "https://github.com/mrissaoussama/SaveTinker",
-      "version": "0.5.0",
-      "release_tag": "v0.5.0",
+      "version": "0.5.1",
+      "release_tag": "v0.5.1",
       "asset": "SaveTinker-switch2.nro",
-      "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.5.0/SaveTinker-switch2.nro",
-      "sha256": "7c4104c3017ff17c7a747ca93fd5772d05063cef25f7ccf2ccbe0f68eac54f9c",
+      "download_url": "https://github.com/mrissaoussama/SaveTinker/releases/download/v0.5.1/SaveTinker-switch2.nro",
+      "sha256": "60eda7c382b824c30a47aba6d98b24b77ee17c32d538b9fd0847aee60ee8f1f3",
       "shortcut": false,
       "target": "sdmc:/switch/SaveTinker",
       "install_as": "sdmc:/switch/SaveTinker/SaveTinker-switch2.nro",
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/SaveTinker.jpg",
       "category": "system",
-      "published": 1797461539,
-      "size": 21498053,
+      "published": 1797561331,
+      "size": 21584069,
       "protected": false,
       "stars": 2,
-      "activity_score": 57,
-      "downloads": 3,
-      "metrics_at": "2026-12-17T19:19:06Z"
+      "activity_score": 53,
+      "downloads": 0,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "ounce-dash",
@@ -1479,8 +1479,8 @@
       "protected": false,
       "stars": 764,
       "activity_score": 94,
-      "downloads": 1228,
-      "metrics_at": "2026-12-18T01:34:38Z"
+      "downloads": 1241,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1505,8 +1505,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 65,
-      "downloads": 126,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "downloads": 127,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "sm64ex-alo-s2",
@@ -1531,8 +1531,8 @@
       "protected": false,
       "stars": 4,
       "activity_score": 69,
-      "downloads": 326,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "downloads": 327,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "ouncetato",
@@ -1609,8 +1609,8 @@
       "protected": false,
       "stars": 1072,
       "activity_score": 95,
-      "downloads": 9964,
-      "metrics_at": "2026-12-18T01:34:38Z"
+      "downloads": 10224,
+      "metrics_at": "2026-12-18T02:43:50Z"
     },
     {
       "name": "ounce-hbmenu",
