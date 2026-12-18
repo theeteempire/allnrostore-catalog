@@ -198,23 +198,23 @@
       "author": "JhondyDario",
       "description": "The first unofficial achievement system for the Nintendo Switch. Earn achievements while you play, level up and compete with friends.",
       "url": "https://github.com/JhondyDario/Greeny",
-      "version": "1.0.5",
-      "release_tag": "v1.0.5",
+      "version": "1.0.6",
+      "release_tag": "v1.0.6",
       "asset": "greeny.nro",
-      "download_url": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.5/greeny.nro",
-      "sha256": "11182cca717ccb11e2029015842d1b43d886b69360d3007eeabce6472eaa4849",
+      "download_url": "https://github.com/JhondyDario/Greeny/releases/download/v1.0.6/greeny.nro",
+      "sha256": "9437f1a0501b6a11f18d2acd15f40a4b7a62dc1b28dc7d1c0fa3ee9c803e6534",
       "shortcut": false,
       "target": "sdmc:/switch/Greeny",
       "install_as": "sdmc:/switch/Greeny/greeny.nro",
       "protected": false,
-      "published": 1796860800,
-      "size": 11634125,
+      "published": 1797556377,
+      "size": 11920845,
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/Greeny.jpg",
       "category": "other",
       "stars": 20,
-      "activity_score": 75,
-      "downloads": 101,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "activity_score": 62,
+      "downloads": 2,
+      "metrics_at": "2026-12-18T01:34:38Z"
     },
     {
       "name": "NxNow",
@@ -270,23 +270,23 @@
       "author": "Angle-Brackets",
       "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
       "url": "https://github.com/Angle-Brackets/UprisingRecompiled",
-      "version": "0.4.1",
-      "release_tag": "v0.4.1",
+      "version": "0.4.2",
+      "release_tag": "v0.4.2",
       "asset": "uprising_nx.nro",
-      "download_url": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/download/v0.4.1/uprising_nx.nro",
-      "sha256": "cff2ad5ef64405898b81f2fa1931883b2dbcfed6563966976d9d0664f3de1993",
+      "download_url": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/download/v0.4.2/uprising_nx.nro",
+      "sha256": "1b52b20d83758ef7fc893814d68fcbc44ba232770bcbe012a2a03b9e4d9584c7",
       "shortcut": false,
       "target": "sdmc:/switch/UprisingRecompiled",
       "install_as": "sdmc:/switch/UprisingRecompiled/uprising_nx.nro",
       "protected": false,
-      "published": 1797033600,
-      "size": 23679101,
+      "published": 1797554919,
+      "size": 23855229,
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/UprisingRecompiled.jpg",
       "category": "ports",
       "stars": 171,
-      "activity_score": 81,
-      "downloads": 127,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "activity_score": 72,
+      "downloads": 7,
+      "metrics_at": "2026-12-18T01:34:38Z"
     },
     {
       "name": "aw-nx",
@@ -309,8 +309,8 @@
       "category": "ports",
       "stars": 17,
       "activity_score": 73,
-      "downloads": 80,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "downloads": 81,
+      "metrics_at": "2026-12-18T01:34:38Z"
     },
     {
       "name": "Chiral-FTP",
@@ -333,8 +333,8 @@
       "category": "network",
       "stars": 21,
       "activity_score": 74,
-      "downloads": 92,
-      "metrics_at": "2026-12-17T09:33:18Z"
+      "downloads": 94,
+      "metrics_at": "2026-12-18T01:34:38Z"
     },
     {
       "name": "Moonlight-Switch",
@@ -357,8 +357,8 @@
       "category": "network",
       "stars": 1753,
       "activity_score": 80,
-      "downloads": 48207,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "downloads": 48218,
+      "metrics_at": "2026-12-18T01:34:38Z"
     },
     {
       "name": "plume-usb",
@@ -433,8 +433,8 @@
       "protected": false,
       "stars": 26,
       "activity_score": 80,
-      "downloads": 346,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "downloads": 347,
+      "metrics_at": "2026-12-18T01:34:38Z"
     },
     {
       "name": "reset-launch-version",
@@ -483,8 +483,8 @@
       "protected": false,
       "stars": 22,
       "activity_score": 80,
-      "downloads": 425,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "downloads": 428,
+      "metrics_at": "2026-12-18T01:34:38Z"
     },
     {
       "name": "VersionForge",
@@ -507,8 +507,8 @@
       "protected": false,
       "stars": 18,
       "activity_score": 77,
-      "downloads": 238,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "downloads": 239,
+      "metrics_at": "2026-12-18T01:34:38Z"
     },
     {
       "name": "ounce-mtp",
@@ -829,8 +829,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 71,
-      "downloads": 159,
-      "metrics_at": "2026-12-15T06:05:09Z"
+      "downloads": 160,
+      "metrics_at": "2026-12-18T01:34:38Z"
     },
     {
       "name": "balatro-switch2",
@@ -1207,8 +1207,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 63,
-      "downloads": 17,
-      "metrics_at": "2026-12-17T23:04:00Z"
+      "downloads": 18,
+      "metrics_at": "2026-12-18T01:34:38Z"
     },
     {
       "name": "oUnZeDoom",
@@ -1477,10 +1477,10 @@
       "published": 1797312062,
       "size": 41505636,
       "protected": false,
-      "stars": 761,
+      "stars": 764,
       "activity_score": 94,
-      "downloads": 1218,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "downloads": 1228,
+      "metrics_at": "2026-12-18T01:34:38Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1609,8 +1609,8 @@
       "protected": false,
       "stars": 1072,
       "activity_score": 95,
-      "downloads": 9658,
-      "metrics_at": "2026-12-18T00:11:03Z"
+      "downloads": 9964,
+      "metrics_at": "2026-12-18T01:34:38Z"
     },
     {
       "name": "ounce-hbmenu",
