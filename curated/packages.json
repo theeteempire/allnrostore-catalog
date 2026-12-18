@@ -18,8 +18,8 @@
       "category": "system",
       "stars": 92,
       "activity_score": 92,
-      "downloads": 1074,
-      "metrics_at": "2026-12-18T06:11:43Z"
+      "downloads": 1079,
+      "metrics_at": "2026-12-18T08:30:47Z"
     },
     {
       "name": "brewstore",
@@ -37,10 +37,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/brewstore.jpg",
       "source": "Curated",
       "category": "system",
-      "stars": 35,
+      "stars": 36,
       "activity_score": 82,
-      "downloads": 141,
-      "metrics_at": "2026-12-18T06:11:43Z",
+      "downloads": 144,
+      "metrics_at": "2026-12-18T08:30:47Z",
       "size": 1056064,
       "published": 1797362876
     },
@@ -62,8 +62,8 @@
       "category": "system",
       "stars": 20,
       "activity_score": 85,
-      "downloads": 475,
-      "metrics_at": "2026-12-18T06:11:43Z",
+      "downloads": 478,
+      "metrics_at": "2026-12-18T08:30:47Z",
       "size": 21403221,
       "published": 1796391229
     },
@@ -152,8 +152,8 @@
       "category": "system",
       "stars": 45,
       "activity_score": 90,
-      "downloads": 1016,
-      "metrics_at": "2026-12-18T06:11:43Z"
+      "downloads": 1018,
+      "metrics_at": "2026-12-18T08:30:47Z"
     },
     {
       "name": "Moader",
@@ -198,8 +198,8 @@
       "published": 1796855976,
       "stars": 89,
       "activity_score": 89,
-      "downloads": 556,
-      "metrics_at": "2026-12-18T06:11:43Z"
+      "downloads": 557,
+      "metrics_at": "2026-12-18T08:30:47Z"
     },
     {
       "name": "nhse",
@@ -336,8 +336,8 @@
       "category": "emulator",
       "stars": 30,
       "activity_score": 87,
-      "downloads": 631,
-      "metrics_at": "2026-12-18T06:11:43Z"
+      "downloads": 632,
+      "metrics_at": "2026-12-18T08:30:47Z"
     },
     {
       "name": "dolphin",
@@ -379,8 +379,8 @@
       "category": "emulator",
       "stars": 32,
       "activity_score": 89,
-      "downloads": 1095,
-      "metrics_at": "2026-12-18T06:11:43Z"
+      "downloads": 1096,
+      "metrics_at": "2026-12-18T08:30:47Z"
     },
     {
       "name": "mgba",
@@ -629,8 +629,8 @@
       "category": "emulator",
       "stars": 192,
       "activity_score": 82,
-      "downloads": 32,
-      "metrics_at": "2026-12-18T06:11:43Z",
+      "downloads": 37,
+      "metrics_at": "2026-12-18T08:30:47Z",
       "size": 90418688,
       "published": 1797552789
     },
@@ -717,10 +717,10 @@
       "category": "media",
       "stars": 17,
       "activity_score": 82,
-      "metrics_at": "2026-12-18T06:11:43Z",
+      "metrics_at": "2026-12-18T08:30:47Z",
       "size": 46332206,
       "published": 1796671247,
-      "downloads": 240,
+      "downloads": 242,
       "install_as": "sdmc:/switch/kaitube-beta0.0.2.nro"
     },
     {
@@ -761,10 +761,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/nx2-torrent-player.jpg",
       "source": "Curated",
       "category": "media",
-      "stars": 45,
+      "stars": 46,
       "activity_score": 83,
       "downloads": 172,
-      "metrics_at": "2026-12-18T06:11:43Z"
+      "metrics_at": "2026-12-18T08:30:47Z"
     },
     {
       "name": "NXGallery-hen",
@@ -784,8 +784,8 @@
       "category": "media",
       "stars": 8,
       "activity_score": 77,
-      "downloads": 425,
-      "metrics_at": "2026-12-18T06:11:43Z"
+      "downloads": 426,
+      "metrics_at": "2026-12-18T08:30:47Z"
     },
     {
       "name": "SwitchfinNX2",
@@ -846,10 +846,10 @@
       "size": 23479012,
       "source": "Curated",
       "category": "network",
-      "stars": 22,
-      "activity_score": 79,
-      "downloads": 98,
-      "metrics_at": "2026-12-18T06:11:43Z",
+      "stars": 23,
+      "activity_score": 80,
+      "downloads": 99,
+      "metrics_at": "2026-12-18T08:30:47Z",
       "published": 1797246961
     },
     {
@@ -933,8 +933,8 @@
       "category": "network",
       "stars": 42,
       "activity_score": 80,
-      "downloads": 64,
-      "metrics_at": "2026-12-18T06:11:43Z",
+      "downloads": 65,
+      "metrics_at": "2026-12-18T08:30:47Z",
       "size": 489416,
       "published": 1797507985
     },
@@ -1102,8 +1102,8 @@
       "category": "ports",
       "stars": 15,
       "activity_score": 75,
-      "downloads": 31,
-      "metrics_at": "2026-12-18T02:43:50Z",
+      "downloads": 32,
+      "metrics_at": "2026-12-18T08:30:47Z",
       "install_as": "sdmc:/switch/kaikart/kaikart.nro",
       "size": 2349978,
       "published": 1797399510
@@ -1500,8 +1500,8 @@
       "size": 22361205,
       "stars": 28,
       "activity_score": 81,
-      "downloads": 105,
-      "metrics_at": "2026-12-18T06:11:43Z",
+      "downloads": 113,
+      "metrics_at": "2026-12-18T08:30:47Z",
       "source": "Curated",
       "shortcut": true
     },
@@ -1633,9 +1633,9 @@
       "source": "Curated",
       "category": "system",
       "stars": 138,
-      "activity_score": 82,
-      "downloads": 31,
-      "metrics_at": "2026-12-18T06:11:43Z",
+      "activity_score": 83,
+      "downloads": 46,
+      "metrics_at": "2026-12-18T08:30:47Z",
       "size": 2562142,
       "published": 1797559121
     }
