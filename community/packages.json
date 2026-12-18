@@ -21,8 +21,8 @@
       "category": "system",
       "stars": 3,
       "activity_score": 68,
-      "downloads": 59,
-      "metrics_at": "2026-12-18T18:37:50Z"
+      "downloads": 60,
+      "metrics_at": "2026-12-18T22:37:25Z"
     },
     {
       "name": "hozon-switch2",
@@ -237,8 +237,8 @@
       "category": "network",
       "stars": 14,
       "activity_score": 67,
-      "downloads": 14,
-      "metrics_at": "2026-12-18T18:37:50Z"
+      "downloads": 15,
+      "metrics_at": "2026-12-18T22:37:25Z"
     },
     {
       "name": "SnaccMart",
@@ -357,8 +357,8 @@
       "category": "network",
       "stars": 1753,
       "activity_score": 80,
-      "downloads": 48442,
-      "metrics_at": "2026-12-18T20:39:19Z"
+      "downloads": 48469,
+      "metrics_at": "2026-12-18T22:37:25Z"
     },
     {
       "name": "plume-usb",
@@ -433,8 +433,8 @@
       "protected": false,
       "stars": 27,
       "activity_score": 80,
-      "downloads": 354,
-      "metrics_at": "2026-12-18T20:39:19Z"
+      "downloads": 355,
+      "metrics_at": "2026-12-18T22:37:25Z"
     },
     {
       "name": "reset-launch-version",
@@ -483,8 +483,8 @@
       "protected": false,
       "stars": 22,
       "activity_score": 80,
-      "downloads": 447,
-      "metrics_at": "2026-12-18T20:39:19Z"
+      "downloads": 449,
+      "metrics_at": "2026-12-18T22:37:25Z"
     },
     {
       "name": "VersionForge",
@@ -531,8 +531,8 @@
       "protected": false,
       "stars": 13,
       "activity_score": 76,
-      "downloads": 180,
-      "metrics_at": "2026-12-18T15:51:45Z"
+      "downloads": 183,
+      "metrics_at": "2026-12-18T22:37:25Z"
     },
     {
       "name": "kaihen-updater",
@@ -555,8 +555,8 @@
       "protected": false,
       "stars": 14,
       "activity_score": 75,
-      "downloads": 143,
-      "metrics_at": "2026-12-18T20:39:19Z"
+      "downloads": 145,
+      "metrics_at": "2026-12-18T22:37:25Z"
     },
     {
       "name": "IZDOOM",
@@ -579,8 +579,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 71,
-      "downloads": 64,
-      "metrics_at": "2026-12-18T18:37:50Z"
+      "downloads": 65,
+      "metrics_at": "2026-12-18T22:37:25Z"
     },
     {
       "name": "kodi-ns2",
@@ -779,8 +779,8 @@
       "protected": false,
       "stars": 6,
       "activity_score": 77,
-      "downloads": 595,
-      "metrics_at": "2026-12-18T18:37:50Z"
+      "downloads": 597,
+      "metrics_at": "2026-12-18T22:37:25Z"
     },
     {
       "name": "kaicanvas",
@@ -829,8 +829,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 71,
-      "downloads": 160,
-      "metrics_at": "2026-12-18T01:34:38Z"
+      "downloads": 162,
+      "metrics_at": "2026-12-18T22:37:25Z"
     },
     {
       "name": "balatro-switch2",
@@ -905,8 +905,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 71,
-      "downloads": 146,
-      "metrics_at": "2026-12-18T20:39:19Z"
+      "downloads": 147,
+      "metrics_at": "2026-12-18T22:37:25Z"
     },
     {
       "name": "kaijisho",
@@ -1428,9 +1428,9 @@
       "size": 21584069,
       "protected": false,
       "stars": 4,
-      "activity_score": 60,
-      "downloads": 6,
-      "metrics_at": "2026-12-18T20:39:19Z"
+      "activity_score": 62,
+      "downloads": 9,
+      "metrics_at": "2026-12-18T22:37:25Z"
     },
     {
       "name": "ounce-dash",
@@ -1462,25 +1462,25 @@
       "author": "traumzip",
       "description": "Play your own Switch 2 game dumps natively on a Switch 1, with a desktop app that builds everything for you.",
       "url": "https://github.com/traumzip/Ounce2NX",
-      "version": "0.1.6",
-      "release_tag": "v0.1.6",
+      "version": "0.1.6.1",
+      "release_tag": "v0.1.6.1",
       "asset": "ounce2nx-toolkit-linux-x86_64.zip",
-      "download_url": "https://github.com/traumzip/Ounce2NX/releases/download/v0.1.6/ounce2nx-toolkit-linux-x86_64.zip",
-      "sha256": "6c5965995210618079a2b032b86417bf0c0811048cf7d894bbe1709fee56d89e",
+      "download_url": "https://github.com/traumzip/Ounce2NX/releases/download/v0.1.6.1/ounce2nx-toolkit-linux-x86_64.zip",
+      "sha256": "48e8830efa7a45ae86f399998aeba165ef69ea667d24db1a2a387edb560265e4",
       "shortcut": true,
       "target": "sdmc:/switch/Ounce2NX",
       "install_as": "sdmc:/build/Ounce2NX.nro",
       "member": "build/Ounce2NX.nro",
-      "archive_sha256": "542c7bf832d40acec6230392d82471011c7f6fbe2c9cb0ccede7c38924f5670b",
+      "archive_sha256": "55990157eb0e5b10b0ca130a3ea47c216d2cd80b6adc0837389e81e827f5fe02",
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/Ounce2NX.jpg",
       "category": "system",
-      "published": 1797569162,
-      "size": 41580348,
+      "published": 1797631651,
+      "size": 41582966,
       "protected": false,
-      "stars": 781,
-      "activity_score": 90,
-      "downloads": 362,
-      "metrics_at": "2026-12-18T20:39:19Z"
+      "stars": 783,
+      "activity_score": 77,
+      "downloads": 8,
+      "metrics_at": "2026-12-18T22:37:25Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1609,8 +1609,8 @@
       "protected": false,
       "stars": 1073,
       "activity_score": 95,
-      "downloads": 13759,
-      "metrics_at": "2026-12-18T20:39:19Z"
+      "downloads": 14214,
+      "metrics_at": "2026-12-18T22:37:25Z"
     },
     {
       "name": "ounce-hbmenu",
