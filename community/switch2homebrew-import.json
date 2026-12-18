@@ -141,9 +141,9 @@
       "size": 15755714,
       "stars": 9,
       "activity_score": 74,
-      "metrics_at": "2026-12-18T18:37:50Z",
+      "metrics_at": "2026-12-18T20:39:19Z",
       "published": 1795825464,
-      "downloads": 138
+      "downloads": 139
     },
     {
       "name": "donkey-kong-country-3",
@@ -163,9 +163,9 @@
       "size": 13054303,
       "stars": 11,
       "activity_score": 72,
-      "metrics_at": "2026-12-18T18:37:50Z",
+      "metrics_at": "2026-12-18T20:39:19Z",
       "published": 1795909084,
-      "downloads": 96
+      "downloads": 97
     },
     {
       "name": "metroid-zero-mission-nx",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 66,
-      "downloads": 168,
-      "metrics_at": "2026-12-18T18:37:50Z"
+      "downloads": 169,
+      "metrics_at": "2026-12-18T20:39:19Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 69,
-      "metrics_at": "2026-12-18T18:37:50Z",
+      "metrics_at": "2026-12-18T20:39:19Z",
       "published": 1796250808,
-      "downloads": 66
+      "downloads": 67
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -275,8 +275,8 @@
       "size": 24994521,
       "stars": 4,
       "activity_score": 66,
-      "downloads": 172,
-      "metrics_at": "2026-12-18T13:37:14Z"
+      "downloads": 173,
+      "metrics_at": "2026-12-18T20:39:19Z"
     },
     {
       "name": "gamepad-media-center-aggregator",
@@ -319,8 +319,8 @@
       "size": 364711,
       "stars": 3,
       "activity_score": 67,
-      "downloads": 234,
-      "metrics_at": "2026-12-18T15:51:45Z"
+      "downloads": 236,
+      "metrics_at": "2026-12-18T20:39:19Z"
     },
     {
       "name": "openrac",
@@ -386,8 +386,8 @@
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
       "stars": 59,
       "activity_score": 78,
-      "downloads": 102,
-      "metrics_at": "2026-12-18T18:37:50Z",
+      "downloads": 103,
+      "metrics_at": "2026-12-18T20:39:19Z",
       "published": 1796077896
     }
   ]
