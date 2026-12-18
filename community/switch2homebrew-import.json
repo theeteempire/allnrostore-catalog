@@ -73,8 +73,8 @@
       "size": 43124194,
       "stars": 5,
       "activity_score": 71,
-      "downloads": 111,
-      "metrics_at": "2026-12-18T13:37:14Z"
+      "downloads": 113,
+      "metrics_at": "2026-12-18T18:37:50Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -96,8 +96,8 @@
       "member": "GravityRush-NX2-v1.0.0/switch/gravityrush/GravityRush.nro",
       "stars": 8,
       "activity_score": 73,
-      "downloads": 135,
-      "metrics_at": "2026-12-17T23:04:00Z"
+      "downloads": 136,
+      "metrics_at": "2026-12-18T18:37:50Z"
     },
     {
       "name": "lost-odyssey-recomp",
@@ -119,9 +119,9 @@
       "member": "switch/LostOdysseyRecomp/LostOdysseyRecomp.nro",
       "stars": 3,
       "activity_score": 65,
-      "metrics_at": "2026-12-18T02:43:50Z",
+      "metrics_at": "2026-12-18T18:37:50Z",
       "published": 1796703697,
-      "downloads": 24
+      "downloads": 25
     },
     {
       "name": "donkey-kong-country-2-and-3",
@@ -139,9 +139,9 @@
       "download_url": "https://github.com/souldbminerr/DKC2Recomp-NX/releases/download/v0.0.5.1/dkc2-ounce.nro",
       "sha256": "5d223b221e6dabd8b1ca1ff2bd082c06f53bc3b33f084e6eed8d1ef6972bff9a",
       "size": 15755714,
-      "stars": 8,
-      "activity_score": 73,
-      "metrics_at": "2026-12-18T15:51:45Z",
+      "stars": 9,
+      "activity_score": 74,
+      "metrics_at": "2026-12-18T18:37:50Z",
       "published": 1795825464,
       "downloads": 138
     },
@@ -161,9 +161,9 @@
       "download_url": "https://github.com/souldbminerr/DKC3Recomp-NX/releases/download/0.0.5.1/dkc3-ounce.nro",
       "sha256": "29e95ce8a3a8339bf20b77fd87d9900c1049c9b30b1d923a21e565f6f33a84e5",
       "size": 13054303,
-      "stars": 10,
+      "stars": 11,
       "activity_score": 72,
-      "metrics_at": "2026-12-18T15:51:45Z",
+      "metrics_at": "2026-12-18T18:37:50Z",
       "published": 1795909084,
       "downloads": 96
     },
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 66,
-      "downloads": 167,
-      "metrics_at": "2026-12-18T15:51:45Z"
+      "downloads": 168,
+      "metrics_at": "2026-12-18T18:37:50Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 69,
-      "metrics_at": "2026-12-18T10:02:14Z",
+      "metrics_at": "2026-12-18T18:37:50Z",
       "published": 1796250808,
-      "downloads": 64
+      "downloads": 66
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -254,8 +254,8 @@
       "size": 58013138,
       "stars": 1,
       "activity_score": 72,
-      "downloads": 329,
-      "metrics_at": "2026-12-18T13:37:14Z"
+      "downloads": 330,
+      "metrics_at": "2026-12-18T18:37:50Z"
     },
     {
       "name": "ouncedonut-and-bad-apple",
@@ -296,10 +296,10 @@
       "archive_sha256": "a97bd6f5a4ae9fa96be36bc7fc6bdfa79d5de4fe38c6ad7e56908687003165f8",
       "size": 21482244,
       "member": "GMCA-switch2.nro",
-      "stars": 173,
+      "stars": 174,
       "activity_score": 83,
-      "downloads": 182,
-      "metrics_at": "2026-12-17T17:15:40Z"
+      "downloads": 183,
+      "metrics_at": "2026-12-18T18:37:50Z"
     },
     {
       "name": "force-internal-speakers",
@@ -386,8 +386,8 @@
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
       "stars": 59,
       "activity_score": 78,
-      "downloads": 101,
-      "metrics_at": "2026-12-18T15:51:45Z",
+      "downloads": 102,
+      "metrics_at": "2026-12-18T18:37:50Z",
       "published": 1796077896
     }
   ]
