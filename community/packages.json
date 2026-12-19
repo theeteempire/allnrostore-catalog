@@ -117,8 +117,8 @@
       "category": "network",
       "stars": 17,
       "activity_score": 64,
-      "downloads": 5,
-      "metrics_at": "2026-12-18T06:11:43Z"
+      "downloads": 6,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "localsend-nx",
@@ -165,8 +165,8 @@
       "category": "other",
       "stars": 30,
       "activity_score": 69,
-      "downloads": 13,
-      "metrics_at": "2026-12-18T20:39:19Z"
+      "downloads": 14,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "pokopia-save-editor",
@@ -213,8 +213,8 @@
       "category": "other",
       "stars": 20,
       "activity_score": 68,
-      "downloads": 14,
-      "metrics_at": "2026-12-18T18:37:50Z"
+      "downloads": 15,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "NxNow",
@@ -357,8 +357,8 @@
       "category": "network",
       "stars": 1753,
       "activity_score": 80,
-      "downloads": 48469,
-      "metrics_at": "2026-12-18T22:37:25Z"
+      "downloads": 48489,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "plume-usb",
@@ -381,8 +381,8 @@
       "protected": false,
       "stars": 34,
       "activity_score": 76,
-      "downloads": 507,
-      "metrics_at": "2026-12-18T18:37:50Z"
+      "downloads": 508,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "nxhid",
@@ -433,8 +433,8 @@
       "protected": false,
       "stars": 27,
       "activity_score": 80,
-      "downloads": 355,
-      "metrics_at": "2026-12-18T22:37:25Z"
+      "downloads": 356,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "reset-launch-version",
@@ -459,8 +459,8 @@
       "protected": false,
       "stars": 26,
       "activity_score": 80,
-      "downloads": 367,
-      "metrics_at": "2026-12-18T20:39:19Z"
+      "downloads": 368,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "JKSV-NS2",
@@ -483,8 +483,8 @@
       "protected": false,
       "stars": 22,
       "activity_score": 80,
-      "downloads": 449,
-      "metrics_at": "2026-12-18T22:37:25Z"
+      "downloads": 451,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "VersionForge",
@@ -531,8 +531,8 @@
       "protected": false,
       "stars": 13,
       "activity_score": 76,
-      "downloads": 183,
-      "metrics_at": "2026-12-18T22:37:25Z"
+      "downloads": 184,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "kaihen-updater",
@@ -905,8 +905,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 71,
-      "downloads": 147,
-      "metrics_at": "2026-12-18T22:37:25Z"
+      "downloads": 148,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "kaijisho",
@@ -953,8 +953,8 @@
       "protected": false,
       "stars": 5,
       "activity_score": 64,
-      "downloads": 15,
-      "metrics_at": "2026-12-18T18:37:50Z"
+      "downloads": 16,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "hbmenu-grid",
@@ -1003,8 +1003,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 65,
-      "downloads": 36,
-      "metrics_at": "2026-12-18T18:37:50Z"
+      "downloads": 37,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "UZDoom-NX2",
@@ -1105,8 +1105,8 @@
       "protected": false,
       "stars": 7,
       "activity_score": 68,
-      "downloads": 31,
-      "metrics_at": "2026-12-18T20:39:19Z"
+      "downloads": 32,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "bully-nx2",
@@ -1181,8 +1181,8 @@
       "protected": false,
       "stars": 1,
       "activity_score": 69,
-      "downloads": 151,
-      "metrics_at": "2026-12-18T20:39:19Z"
+      "downloads": 152,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "trishula",
@@ -1477,10 +1477,10 @@
       "published": 1797631651,
       "size": 41582966,
       "protected": false,
-      "stars": 783,
-      "activity_score": 77,
-      "downloads": 8,
-      "metrics_at": "2026-12-18T22:37:25Z"
+      "stars": 785,
+      "activity_score": 83,
+      "downloads": 49,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1609,8 +1609,8 @@
       "protected": false,
       "stars": 1073,
       "activity_score": 95,
-      "downloads": 14214,
-      "metrics_at": "2026-12-18T22:37:25Z"
+      "downloads": 14666,
+      "metrics_at": "2026-12-19T00:42:52Z"
     },
     {
       "name": "ounce-hbmenu",
