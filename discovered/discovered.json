@@ -20,8 +20,8 @@
       "size": 18974443,
       "stars": 2,
       "activity_score": 64,
-      "downloads": 24,
-      "metrics_at": "2026-12-15T14:26:13Z"
+      "downloads": 25,
+      "metrics_at": "2026-12-19T13:24:46Z"
     },
     {
       "name": "kaiphotos",
@@ -41,8 +41,8 @@
       "size": 20019217,
       "stars": 4,
       "activity_score": 67,
-      "downloads": 51,
-      "metrics_at": "2026-12-17T23:04:00Z"
+      "downloads": 52,
+      "metrics_at": "2026-12-19T13:24:46Z"
     },
     {
       "name": "Kai-MTP",
@@ -62,8 +62,8 @@
       "size": 556722,
       "stars": 31,
       "activity_score": 80,
-      "downloads": 406,
-      "metrics_at": "2026-12-19T06:30:46Z"
+      "downloads": 414,
+      "metrics_at": "2026-12-19T13:24:46Z"
     },
     {
       "name": "sw2-nro-forwarder",
@@ -83,8 +83,8 @@
       "size": 597176,
       "stars": 13,
       "activity_score": 74,
-      "downloads": 126,
-      "metrics_at": "2026-12-19T06:30:46Z"
+      "downloads": 127,
+      "metrics_at": "2026-12-19T13:24:46Z"
     },
     {
       "name": "Sons_of_Sparta_NX2",
@@ -113,20 +113,20 @@
       "author": "rodpad",
       "description": "Native homebrew TIDAL music player for Nintendo Switch 2 (unofficial)",
       "url": "https://github.com/Rodpad/SW2Tide",
-      "version": "0.81",
-      "release_tag": "v0.81",
+      "version": "0.91",
+      "release_tag": "v0.91",
       "asset": "sw2tide.nro",
-      "download_url": "https://github.com/Rodpad/SW2Tide/releases/download/v0.81/sw2tide.nro",
-      "sha256": "4801c50a21da6891343f7756f8074bdea56410f7c3bc770777825dc49ec9bab0",
+      "download_url": "https://github.com/Rodpad/SW2Tide/releases/download/v0.91/sw2tide.nro",
+      "sha256": "73249aa1c8c59d3fc38c67a8316d071293edca0bf78036877a943e922107d97b",
       "icon": "https://github.com/rodpad.png?size=200",
       "target": "sdmc:/switch/SW2Tide",
       "category": "media",
-      "published": 1797187939,
-      "size": 15378465,
+      "published": 1797685797,
+      "size": 30429361,
       "stars": 0,
-      "activity_score": 59,
-      "downloads": 15,
-      "metrics_at": "2026-12-18T08:30:47Z"
+      "activity_score": 52,
+      "downloads": 1,
+      "metrics_at": "2026-12-19T13:24:46Z"
     }
   ]
 }

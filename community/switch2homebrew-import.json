@@ -73,8 +73,8 @@
       "size": 43124194,
       "stars": 5,
       "activity_score": 71,
-      "downloads": 116,
-      "metrics_at": "2026-12-19T06:30:46Z"
+      "downloads": 119,
+      "metrics_at": "2026-12-19T13:24:46Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -95,9 +95,9 @@
       "size": 18087287,
       "member": "GravityRush-NX2-v1.0.0/switch/gravityrush/GravityRush.nro",
       "stars": 8,
-      "activity_score": 73,
+      "activity_score": 68,
       "downloads": 136,
-      "metrics_at": "2026-12-18T18:37:50Z"
+      "metrics_at": "2026-12-19T13:24:46Z"
     },
     {
       "name": "lost-odyssey-recomp",
@@ -119,9 +119,9 @@
       "member": "switch/LostOdysseyRecomp/LostOdysseyRecomp.nro",
       "stars": 3,
       "activity_score": 65,
-      "metrics_at": "2026-12-19T06:30:46Z",
+      "metrics_at": "2026-12-19T13:24:46Z",
       "published": 1796703697,
-      "downloads": 26
+      "downloads": 28
     },
     {
       "name": "donkey-kong-country-2-and-3",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 66,
-      "downloads": 170,
-      "metrics_at": "2026-12-19T06:30:46Z"
+      "downloads": 171,
+      "metrics_at": "2026-12-19T13:24:46Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 69,
-      "metrics_at": "2026-12-19T00:42:52Z",
+      "metrics_at": "2026-12-19T13:24:46Z",
       "published": 1796250808,
-      "downloads": 68
+      "downloads": 70
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -254,8 +254,8 @@
       "size": 58013138,
       "stars": 1,
       "activity_score": 67,
-      "downloads": 332,
-      "metrics_at": "2026-12-19T01:53:04Z"
+      "downloads": 333,
+      "metrics_at": "2026-12-19T13:24:46Z"
     },
     {
       "name": "ouncedonut-and-bad-apple",
@@ -319,8 +319,8 @@
       "size": 364711,
       "stars": 3,
       "activity_score": 68,
-      "downloads": 237,
-      "metrics_at": "2026-12-19T06:30:46Z"
+      "downloads": 238,
+      "metrics_at": "2026-12-19T13:24:46Z"
     },
     {
       "name": "openrac",
@@ -386,8 +386,8 @@
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
       "stars": 59,
       "activity_score": 78,
-      "downloads": 104,
-      "metrics_at": "2026-12-19T00:42:52Z",
+      "downloads": 105,
+      "metrics_at": "2026-12-19T13:24:46Z",
       "published": 1796077896
     }
   ]
