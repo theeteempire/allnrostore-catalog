@@ -21,8 +21,8 @@
       "category": "system",
       "stars": 3,
       "activity_score": 68,
-      "downloads": 68,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "downloads": 70,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "hozon-switch2",
@@ -102,23 +102,23 @@
       "author": "kazar-root",
       "description": "Unofficial Amazon Luna cloud gaming client for Nintendo Switch and Switch 2 (homebrew .nro). Play your Luna games on your Switch with no PC: 720p/1080P at max 60 FPS, QR-code Amazon sign-in, Top 10, Continue playing, full-catalog search and 11 languages. Created by KazaR-RooT. Not affiliated with Amazon or Nintendo.",
       "url": "https://github.com/kazar-root/LunaNX",
-      "version": "5.0.0",
-      "release_tag": "v5.0.0",
+      "version": "5.0.1",
+      "release_tag": "v5.0.1",
       "asset": "LunaNX-Switch2.nro",
-      "download_url": "https://github.com/kazar-root/LunaNX/releases/download/v5.0.0/LunaNX-Switch2.nro",
-      "sha256": "7a89dc4274b45ca8cc0973420f7b6028c3adffabe0ba69d8be2446fafc23402e",
+      "download_url": "https://github.com/kazar-root/LunaNX/releases/download/v5.0.1/LunaNX-Switch2.nro",
+      "sha256": "25f527209c56c37014be7a3dff6b0a8767fdfff360d4347c87aafbac46489a20",
       "shortcut": false,
       "target": "sdmc:/switch/LunaNX",
       "install_as": "sdmc:/switch/LunaNX/LunaNX-Switch2.nro",
       "protected": false,
-      "published": 1797345935,
-      "size": 27275863,
+      "published": 1797720922,
+      "size": 27292923,
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/LunaNX.jpg",
       "category": "network",
       "stars": 18,
-      "activity_score": 65,
-      "downloads": 7,
-      "metrics_at": "2026-12-19T17:54:56Z"
+      "activity_score": 60,
+      "downloads": 1,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "localsend-nx",
@@ -165,8 +165,8 @@
       "category": "other",
       "stars": 31,
       "activity_score": 66,
-      "downloads": 5,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "downloads": 6,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "pokopia-save-editor",
@@ -212,9 +212,9 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/Greeny.jpg",
       "category": "other",
       "stars": 20,
-      "activity_score": 70,
-      "downloads": 30,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "activity_score": 71,
+      "downloads": 31,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "NxNow",
@@ -237,8 +237,8 @@
       "category": "network",
       "stars": 15,
       "activity_score": 68,
-      "downloads": 20,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "downloads": 21,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "SnaccMart",
@@ -333,8 +333,8 @@
       "category": "network",
       "stars": 22,
       "activity_score": 75,
-      "downloads": 99,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "downloads": 100,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "Moonlight-Switch",
@@ -357,8 +357,8 @@
       "category": "network",
       "stars": 1754,
       "activity_score": 80,
-      "downloads": 48801,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "downloads": 48825,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "plume-usb",
@@ -407,8 +407,8 @@
       "protected": false,
       "stars": 25,
       "activity_score": 72,
-      "downloads": 186,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "downloads": 188,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "usbtool-ns2",
@@ -433,8 +433,8 @@
       "protected": false,
       "stars": 27,
       "activity_score": 80,
-      "downloads": 367,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "downloads": 368,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "reset-launch-version",
@@ -459,8 +459,8 @@
       "protected": false,
       "stars": 26,
       "activity_score": 80,
-      "downloads": 379,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "downloads": 381,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "JKSV-NS2",
@@ -483,8 +483,8 @@
       "protected": false,
       "stars": 22,
       "activity_score": 80,
-      "downloads": 473,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "downloads": 475,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "VersionForge",
@@ -531,8 +531,8 @@
       "protected": false,
       "stars": 13,
       "activity_score": 76,
-      "downloads": 210,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "downloads": 213,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "kaihen-updater",
@@ -579,8 +579,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 71,
-      "downloads": 69,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "downloads": 70,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "kodi-ns2",
@@ -605,8 +605,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 73,
-      "downloads": 103,
-      "metrics_at": "2026-12-19T17:54:56Z"
+      "downloads": 105,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "OunceCord",
@@ -614,23 +614,23 @@
       "author": "nyathea",
       "description": "WIP Discord Client for Switch 2 (KaiHEN).",
       "url": "https://github.com/nyathea/OunceCord",
-      "version": "0.2-beta",
-      "release_tag": "v0.2-beta",
+      "version": "0.2.1-beta",
+      "release_tag": "v0.2.1-beta",
       "asset": "OunceCord.nro",
-      "download_url": "https://github.com/nyathea/OunceCord/releases/download/v0.2-beta/OunceCord.nro",
-      "sha256": "e1250043b893e22549cd069ab9e4c082f62baab9a9d3e93005e30864c0c94043",
+      "download_url": "https://github.com/nyathea/OunceCord/releases/download/v0.2.1-beta/OunceCord.nro",
+      "sha256": "6c95b3f3bb23348e5927738ca5026f5c40b85ee3032b575ea83bc2103e0f5836",
       "shortcut": false,
       "target": "sdmc:/switch/OunceCord",
       "install_as": "sdmc:/switch/OunceCord/OunceCord.nro",
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/OunceCord.jpg",
       "category": "other",
-      "published": 1795737600,
-      "size": 29577330,
+      "published": 1797720807,
+      "size": 29593714,
       "protected": false,
       "stars": 8,
-      "activity_score": 70,
-      "downloads": 58,
-      "metrics_at": "2026-12-19T13:24:46Z"
+      "activity_score": 58,
+      "downloads": 1,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "skate3-nx2",
@@ -707,8 +707,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 72,
-      "downloads": 77,
-      "metrics_at": "2026-12-19T17:54:56Z"
+      "downloads": 79,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "kaiupdater",
@@ -779,8 +779,8 @@
       "protected": false,
       "stars": 6,
       "activity_score": 77,
-      "downloads": 614,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "downloads": 617,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "kaicanvas",
@@ -905,8 +905,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 71,
-      "downloads": 156,
-      "metrics_at": "2026-12-19T17:54:56Z"
+      "downloads": 157,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "kaijisho",
@@ -1029,8 +1029,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 67,
-      "downloads": 68,
-      "metrics_at": "2026-12-19T17:54:56Z"
+      "downloads": 69,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "perfectdark-switch2",
@@ -1055,8 +1055,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 66,
-      "downloads": 50,
-      "metrics_at": "2026-12-18T18:37:50Z"
+      "downloads": 51,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "CivSwitchChat",
@@ -1462,25 +1462,25 @@
       "author": "traumzip",
       "description": "Play your own Switch 2 game dumps natively on a Switch 1, with a desktop app that builds everything for you.",
       "url": "https://github.com/traumzip/Ounce2NX",
-      "version": "0.1.6.2",
-      "release_tag": "v0.1.6.2",
+      "version": "0.1.6.3",
+      "release_tag": "v0.1.6.3",
       "asset": "ounce2nx-toolkit-linux-x86_64.zip",
-      "download_url": "https://github.com/traumzip/Ounce2NX/releases/download/v0.1.6.2/ounce2nx-toolkit-linux-x86_64.zip",
-      "sha256": "35e2ee4a3625a23b124ae225bd755f2a3b4a36784af39b7f6e46f1d31745ccb8",
+      "download_url": "https://github.com/traumzip/Ounce2NX/releases/download/v0.1.6.3/ounce2nx-toolkit-linux-x86_64.zip",
+      "sha256": "adcb8b0800394cde48696bdd1b650a61b0da9a76630d016eeb05e70dfb7478c3",
       "shortcut": true,
       "target": "sdmc:/switch/Ounce2NX",
       "install_as": "sdmc:/build/Ounce2NX.nro",
       "member": "build/Ounce2NX.nro",
-      "archive_sha256": "0c2b72e512b8ea1e26fc837dad2c89423484ef4dac98b51d6f30841d2939dfc7",
+      "archive_sha256": "3b8b3910949ad56d03009c4d92601255259a52b47dde4cdfb523970268b60d25",
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/Ounce2NX.jpg",
       "category": "system",
-      "published": 1797684723,
+      "published": 1797720398,
       "size": 41583008,
       "protected": false,
-      "stars": 798,
-      "activity_score": 88,
-      "downloads": 220,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "stars": 801,
+      "activity_score": 82,
+      "downloads": 40,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1609,8 +1609,8 @@
       "protected": false,
       "stars": 1074,
       "activity_score": 95,
-      "downloads": 19184,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "downloads": 19770,
+      "metrics_at": "2026-12-20T00:26:18Z"
     },
     {
       "name": "ounce-hbmenu",
