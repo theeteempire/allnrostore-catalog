@@ -18,8 +18,8 @@
       "category": "system",
       "stars": 92,
       "activity_score": 87,
-      "downloads": 1152,
-      "metrics_at": "2026-12-20T16:46:34Z"
+      "downloads": 1162,
+      "metrics_at": "2026-12-20T18:49:28Z"
     },
     {
       "name": "brewstore",
@@ -39,8 +39,8 @@
       "category": "system",
       "stars": 36,
       "activity_score": 84,
-      "downloads": 240,
-      "metrics_at": "2026-12-20T15:20:30Z",
+      "downloads": 241,
+      "metrics_at": "2026-12-20T18:49:28Z",
       "size": 1056064,
       "published": 1797362876
     },
@@ -85,8 +85,8 @@
       "category": "system",
       "stars": 68,
       "activity_score": 84,
-      "downloads": 714,
-      "metrics_at": "2026-12-20T16:46:34Z"
+      "downloads": 716,
+      "metrics_at": "2026-12-20T18:49:28Z"
     },
     {
       "name": "iz2s-cheese",
@@ -107,8 +107,8 @@
       "category": "system",
       "stars": 17,
       "activity_score": 78,
-      "downloads": 90,
-      "metrics_at": "2026-12-20T11:36:16Z",
+      "downloads": 93,
+      "metrics_at": "2026-12-20T18:49:28Z",
       "published": 1797161555
     },
     {
@@ -152,8 +152,8 @@
       "category": "system",
       "stars": 45,
       "activity_score": 90,
-      "downloads": 1077,
-      "metrics_at": "2026-12-20T16:46:34Z"
+      "downloads": 1078,
+      "metrics_at": "2026-12-20T18:49:28Z"
     },
     {
       "name": "Moader",
@@ -198,8 +198,8 @@
       "published": 1796855976,
       "stars": 90,
       "activity_score": 90,
-      "downloads": 624,
-      "metrics_at": "2026-12-20T16:46:34Z"
+      "downloads": 627,
+      "metrics_at": "2026-12-20T18:49:28Z"
     },
     {
       "name": "nhse",
@@ -291,8 +291,8 @@
       "category": "system",
       "stars": 6,
       "activity_score": 75,
-      "downloads": 384,
-      "metrics_at": "2026-12-20T15:20:30Z"
+      "downloads": 386,
+      "metrics_at": "2026-12-20T18:49:28Z"
     },
     {
       "name": "Switch2-HBmenu-Home",
@@ -313,8 +313,8 @@
       "category": "system",
       "stars": 26,
       "activity_score": 80,
-      "downloads": 74,
-      "metrics_at": "2026-12-20T16:46:34Z",
+      "downloads": 75,
+      "metrics_at": "2026-12-20T18:49:28Z",
       "install_as": "sdmc:/switch/Switch2-HBmenu-Home.nro",
       "published": 1796847228
     },
@@ -336,8 +336,8 @@
       "category": "emulator",
       "stars": 30,
       "activity_score": 87,
-      "downloads": 650,
-      "metrics_at": "2026-12-20T16:46:34Z"
+      "downloads": 651,
+      "metrics_at": "2026-12-20T18:49:28Z"
     },
     {
       "name": "dolphin",
@@ -491,8 +491,8 @@
       "published": 1796362950,
       "stars": 46,
       "activity_score": 88,
-      "downloads": 617,
-      "metrics_at": "2026-12-20T16:46:34Z"
+      "downloads": 624,
+      "metrics_at": "2026-12-20T18:49:28Z"
     },
     {
       "name": "allnrostore",
@@ -561,8 +561,8 @@
       "category": "emulator",
       "stars": 18,
       "activity_score": 83,
-      "downloads": 321,
-      "metrics_at": "2026-12-20T16:46:34Z",
+      "downloads": 322,
+      "metrics_at": "2026-12-20T18:49:28Z",
       "published": 1796768990
     },
     {
@@ -629,8 +629,8 @@
       "category": "emulator",
       "stars": 193,
       "activity_score": 87,
-      "downloads": 120,
-      "metrics_at": "2026-12-20T16:46:34Z",
+      "downloads": 121,
+      "metrics_at": "2026-12-20T18:49:28Z",
       "size": 90418688,
       "published": 1797552789
     },
@@ -717,10 +717,10 @@
       "category": "media",
       "stars": 17,
       "activity_score": 82,
-      "metrics_at": "2026-12-20T16:46:34Z",
+      "metrics_at": "2026-12-20T18:49:28Z",
       "size": 46332206,
       "published": 1796671247,
-      "downloads": 285,
+      "downloads": 286,
       "install_as": "sdmc:/switch/kaitube-beta0.0.2.nro"
     },
     {
@@ -848,8 +848,8 @@
       "category": "network",
       "stars": 24,
       "activity_score": 81,
-      "downloads": 134,
-      "metrics_at": "2026-12-20T15:20:30Z",
+      "downloads": 135,
+      "metrics_at": "2026-12-20T18:49:28Z",
       "published": 1797246961
     },
     {
@@ -933,8 +933,8 @@
       "category": "network",
       "stars": 41,
       "activity_score": 83,
-      "downloads": 171,
-      "metrics_at": "2026-12-20T16:46:34Z",
+      "downloads": 174,
+      "metrics_at": "2026-12-20T18:49:28Z",
       "size": 489416,
       "published": 1797507985
     },
@@ -1213,8 +1213,8 @@
       "category": "ports",
       "stars": 105,
       "activity_score": 89,
-      "downloads": 405,
-      "metrics_at": "2026-12-20T16:46:34Z",
+      "downloads": 410,
+      "metrics_at": "2026-12-20T18:49:28Z",
       "install_as": "sdmc:/switch/nx2-brerun/nx2-brerun.nro",
       "size": 49405868,
       "published": 1797161273
@@ -1329,8 +1329,8 @@
       "category": "other",
       "stars": 9,
       "activity_score": 74,
-      "downloads": 175,
-      "metrics_at": "2026-12-20T13:47:08Z"
+      "downloads": 176,
+      "metrics_at": "2026-12-20T18:49:28Z"
     },
     {
       "name": "green-nx-switch2",
@@ -1393,8 +1393,8 @@
       "category": "emulator",
       "stars": 15,
       "activity_score": 76,
-      "downloads": 177,
-      "metrics_at": "2026-12-20T15:20:30Z"
+      "downloads": 178,
+      "metrics_at": "2026-12-20T18:49:28Z"
     },
     {
       "name": "uninstalled-ButtonBreakSwitch2",
@@ -1500,8 +1500,8 @@
       "size": 22361205,
       "stars": 27,
       "activity_score": 83,
-      "downloads": 192,
-      "metrics_at": "2026-12-20T15:20:30Z",
+      "downloads": 194,
+      "metrics_at": "2026-12-20T18:49:28Z",
       "source": "Curated",
       "shortcut": true
     },
@@ -1546,10 +1546,10 @@
       "category": "system",
       "size": 559301,
       "published": 1796253465,
-      "stars": 36,
-      "activity_score": 85,
-      "downloads": 415,
-      "metrics_at": "2026-12-20T15:20:30Z"
+      "stars": 37,
+      "activity_score": 86,
+      "downloads": 417,
+      "metrics_at": "2026-12-20T18:49:28Z"
     },
     {
       "name": "firefox-ounce",
@@ -1612,9 +1612,9 @@
       "target": "sdmc:/switch/NS2xUSBDirect",
       "install_as": "sdmc:/switch/NS2xUSBDirect/NS2xUSBDirect.nro",
       "stars": 16,
-      "metrics_at": "2026-12-20T16:46:34Z",
+      "metrics_at": "2026-12-20T18:49:28Z",
       "activity_score": 84,
-      "downloads": 501
+      "downloads": 504
     },
     {
       "name": "seedswap",
@@ -1634,8 +1634,8 @@
       "category": "system",
       "stars": 150,
       "activity_score": 90,
-      "downloads": 390,
-      "metrics_at": "2026-12-20T16:46:34Z",
+      "downloads": 396,
+      "metrics_at": "2026-12-20T18:49:28Z",
       "size": 2562142,
       "published": 1797559121
     },
@@ -1655,10 +1655,10 @@
       "target": "sdmc:/switch",
       "source": "Curated",
       "category": "system",
-      "stars": 28,
+      "stars": 29,
       "activity_score": 84,
-      "downloads": 259,
-      "metrics_at": "2026-12-20T16:46:34Z"
+      "downloads": 265,
+      "metrics_at": "2026-12-20T18:49:28Z"
     },
     {
       "name": "gamegear-switch2",
