@@ -141,9 +141,9 @@
       "size": 15755714,
       "stars": 9,
       "activity_score": 74,
-      "metrics_at": "2026-12-20T11:36:16Z",
+      "metrics_at": "2026-12-20T15:20:30Z",
       "published": 1795825464,
-      "downloads": 146
+      "downloads": 147
     },
     {
       "name": "donkey-kong-country-3",
@@ -163,9 +163,9 @@
       "size": 13054303,
       "stars": 11,
       "activity_score": 73,
-      "metrics_at": "2026-12-20T11:36:16Z",
+      "metrics_at": "2026-12-20T15:20:30Z",
       "published": 1795909084,
-      "downloads": 101
+      "downloads": 102
     },
     {
       "name": "metroid-zero-mission-nx",
@@ -208,9 +208,9 @@
       "size": 762891506,
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
-      "activity_score": 66,
-      "downloads": 175,
-      "metrics_at": "2026-12-20T07:04:48Z"
+      "activity_score": 67,
+      "downloads": 177,
+      "metrics_at": "2026-12-20T15:20:30Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 70,
-      "metrics_at": "2026-12-20T11:36:16Z",
+      "metrics_at": "2026-12-20T15:20:30Z",
       "published": 1796250808,
-      "downloads": 75
+      "downloads": 76
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -274,9 +274,9 @@
       "sha256": "8f8c1cd79a2b21f0d57ae349b971bd35ebee8cf15400da62fe22208e8f07882f",
       "size": 24994521,
       "stars": 4,
-      "activity_score": 66,
-      "downloads": 176,
-      "metrics_at": "2026-12-20T05:52:53Z"
+      "activity_score": 67,
+      "downloads": 177,
+      "metrics_at": "2026-12-20T15:20:30Z"
     },
     {
       "name": "gamepad-media-center-aggregator",
@@ -319,8 +319,8 @@
       "size": 364711,
       "stars": 3,
       "activity_score": 68,
-      "downloads": 240,
-      "metrics_at": "2026-12-20T11:36:16Z"
+      "downloads": 241,
+      "metrics_at": "2026-12-20T15:20:30Z"
     },
     {
       "name": "openrac",
