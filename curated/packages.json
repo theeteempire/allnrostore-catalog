@@ -18,8 +18,8 @@
       "category": "system",
       "stars": 92,
       "activity_score": 87,
-      "downloads": 1135,
-      "metrics_at": "2026-12-20T07:04:48Z"
+      "downloads": 1136,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "brewstore",
@@ -39,8 +39,8 @@
       "category": "system",
       "stars": 36,
       "activity_score": 83,
-      "downloads": 230,
-      "metrics_at": "2026-12-20T07:04:48Z",
+      "downloads": 233,
+      "metrics_at": "2026-12-20T08:26:37Z",
       "size": 1056064,
       "published": 1797362876
     },
@@ -85,8 +85,8 @@
       "category": "system",
       "stars": 68,
       "activity_score": 84,
-      "downloads": 708,
-      "metrics_at": "2026-12-20T05:52:53Z"
+      "downloads": 709,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "iz2s-cheese",
@@ -152,8 +152,8 @@
       "category": "system",
       "stars": 45,
       "activity_score": 90,
-      "downloads": 1064,
-      "metrics_at": "2026-12-20T07:04:48Z"
+      "downloads": 1065,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "Moader",
@@ -198,8 +198,8 @@
       "published": 1796855976,
       "stars": 90,
       "activity_score": 90,
-      "downloads": 612,
-      "metrics_at": "2026-12-20T07:04:48Z"
+      "downloads": 613,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "nhse",
@@ -379,8 +379,8 @@
       "category": "emulator",
       "stars": 32,
       "activity_score": 89,
-      "downloads": 1147,
-      "metrics_at": "2026-12-20T05:52:53Z"
+      "downloads": 1148,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "mgba",
@@ -561,8 +561,8 @@
       "category": "emulator",
       "stars": 18,
       "activity_score": 82,
-      "downloads": 313,
-      "metrics_at": "2026-12-20T05:52:53Z",
+      "downloads": 314,
+      "metrics_at": "2026-12-20T08:26:37Z",
       "published": 1796768990
     },
     {
@@ -848,8 +848,8 @@
       "category": "network",
       "stars": 24,
       "activity_score": 80,
-      "downloads": 122,
-      "metrics_at": "2026-12-20T05:52:53Z",
+      "downloads": 123,
+      "metrics_at": "2026-12-20T08:26:37Z",
       "published": 1797246961
     },
     {
@@ -933,8 +933,8 @@
       "category": "network",
       "stars": 41,
       "activity_score": 83,
-      "downloads": 159,
-      "metrics_at": "2026-12-20T07:04:48Z",
+      "downloads": 160,
+      "metrics_at": "2026-12-20T08:26:37Z",
       "size": 489416,
       "published": 1797507985
     },
@@ -1102,8 +1102,8 @@
       "category": "ports",
       "stars": 16,
       "activity_score": 74,
-      "downloads": 25,
-      "metrics_at": "2026-12-20T07:04:48Z",
+      "downloads": 26,
+      "metrics_at": "2026-12-20T08:26:37Z",
       "install_as": "sdmc:/switch/kaikart/kaikart.nro",
       "size": 2349978,
       "published": 1797633120
@@ -1127,8 +1127,8 @@
       "category": "ports",
       "stars": 20,
       "activity_score": 84,
-      "downloads": 418,
-      "metrics_at": "2026-12-20T07:04:48Z"
+      "downloads": 419,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "lswtcs-sx2",
@@ -1213,8 +1213,8 @@
       "category": "ports",
       "stars": 105,
       "activity_score": 89,
-      "downloads": 375,
-      "metrics_at": "2026-12-20T07:04:48Z",
+      "downloads": 378,
+      "metrics_at": "2026-12-20T08:26:37Z",
       "install_as": "sdmc:/switch/nx2-brerun/nx2-brerun.nro",
       "size": 49405868,
       "published": 1797161273
@@ -1393,8 +1393,8 @@
       "category": "emulator",
       "stars": 14,
       "activity_score": 80,
-      "downloads": 174,
-      "metrics_at": "2026-12-20T05:52:53Z"
+      "downloads": 175,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "uninstalled-ButtonBreakSwitch2",
@@ -1500,8 +1500,8 @@
       "size": 22361205,
       "stars": 27,
       "activity_score": 82,
-      "downloads": 174,
-      "metrics_at": "2026-12-20T07:04:48Z",
+      "downloads": 175,
+      "metrics_at": "2026-12-20T08:26:37Z",
       "source": "Curated",
       "shortcut": true
     },
@@ -1526,8 +1526,8 @@
       "published": 1795105954,
       "stars": 22,
       "activity_score": 84,
-      "metrics_at": "2026-12-20T05:52:53Z",
-      "downloads": 348
+      "metrics_at": "2026-12-20T08:26:37Z",
+      "downloads": 349
     },
     {
       "name": "local-update-tool",
@@ -1548,8 +1548,8 @@
       "published": 1796253465,
       "stars": 36,
       "activity_score": 85,
-      "downloads": 409,
-      "metrics_at": "2026-12-20T05:52:53Z"
+      "downloads": 411,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "firefox-ounce",
@@ -1634,8 +1634,8 @@
       "category": "system",
       "stars": 150,
       "activity_score": 90,
-      "downloads": 352,
-      "metrics_at": "2026-12-20T07:04:48Z",
+      "downloads": 356,
+      "metrics_at": "2026-12-20T08:26:37Z",
       "size": 2562142,
       "published": 1797559121
     }

@@ -139,10 +139,10 @@
       "size": 21605095,
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/localsend-nx.jpg",
       "category": "network",
-      "stars": 13,
-      "activity_score": 71,
+      "stars": 12,
+      "activity_score": 70,
       "downloads": 43,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "kanso",
@@ -285,8 +285,8 @@
       "category": "ports",
       "stars": 176,
       "activity_score": 79,
-      "downloads": 57,
-      "metrics_at": "2026-12-20T05:52:53Z"
+      "downloads": 58,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "aw-nx",
@@ -357,8 +357,8 @@
       "category": "network",
       "stars": 1754,
       "activity_score": 80,
-      "downloads": 48867,
-      "metrics_at": "2026-12-20T07:04:48Z"
+      "downloads": 48885,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "plume-usb",
@@ -459,8 +459,8 @@
       "protected": false,
       "stars": 26,
       "activity_score": 80,
-      "downloads": 387,
-      "metrics_at": "2026-12-20T07:04:48Z"
+      "downloads": 388,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "JKSV-NS2",
@@ -507,8 +507,8 @@
       "protected": false,
       "stars": 18,
       "activity_score": 77,
-      "downloads": 275,
-      "metrics_at": "2026-12-20T07:04:48Z"
+      "downloads": 276,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "ounce-mtp",
@@ -555,8 +555,8 @@
       "protected": false,
       "stars": 14,
       "activity_score": 75,
-      "downloads": 161,
-      "metrics_at": "2026-12-20T05:52:53Z"
+      "downloads": 162,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "IZDOOM",
@@ -779,8 +779,8 @@
       "protected": false,
       "stars": 6,
       "activity_score": 77,
-      "downloads": 627,
-      "metrics_at": "2026-12-20T07:04:48Z"
+      "downloads": 628,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "kaicanvas",
@@ -905,8 +905,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 71,
-      "downloads": 162,
-      "metrics_at": "2026-12-20T07:04:48Z"
+      "downloads": 164,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "kaijisho",
@@ -1381,8 +1381,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 68,
-      "downloads": 88,
-      "metrics_at": "2026-12-20T07:04:48Z"
+      "downloads": 89,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "s2xfer",
@@ -1479,8 +1479,8 @@
       "protected": false,
       "stars": 810,
       "activity_score": 87,
-      "downloads": 155,
-      "metrics_at": "2026-12-20T07:04:48Z"
+      "downloads": 166,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1531,8 +1531,8 @@
       "protected": false,
       "stars": 4,
       "activity_score": 69,
-      "downloads": 339,
-      "metrics_at": "2026-12-20T07:04:48Z"
+      "downloads": 340,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "ouncetato",
@@ -1609,8 +1609,8 @@
       "protected": false,
       "stars": 1075,
       "activity_score": 95,
-      "downloads": 20992,
-      "metrics_at": "2026-12-20T07:04:48Z"
+      "downloads": 21163,
+      "metrics_at": "2026-12-20T08:26:37Z"
     },
     {
       "name": "ounce-hbmenu",
