@@ -39,8 +39,8 @@
       "category": "system",
       "stars": 37,
       "activity_score": 84,
-      "downloads": 217,
-      "metrics_at": "2026-12-20T00:26:18Z",
+      "downloads": 218,
+      "metrics_at": "2026-12-20T01:25:56Z",
       "size": 1056064,
       "published": 1797362876
     },
@@ -336,8 +336,8 @@
       "category": "emulator",
       "stars": 30,
       "activity_score": 87,
-      "downloads": 645,
-      "metrics_at": "2026-12-20T00:26:18Z"
+      "downloads": 646,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "dolphin",
@@ -357,8 +357,8 @@
       "category": "emulator",
       "stars": 22,
       "activity_score": 81,
-      "downloads": 563,
-      "metrics_at": "2026-12-20T00:26:18Z"
+      "downloads": 564,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "eden-switch2",
@@ -400,8 +400,8 @@
       "category": "emulator",
       "stars": 6,
       "activity_score": 75,
-      "downloads": 356,
-      "metrics_at": "2026-12-20T00:26:18Z"
+      "downloads": 357,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "nces-switch2",
@@ -442,8 +442,8 @@
       "category": "emulator",
       "stars": 4,
       "activity_score": 78,
-      "downloads": 312,
-      "metrics_at": "2026-12-20T00:26:18Z"
+      "downloads": 313,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "psp2i",
@@ -584,8 +584,8 @@
       "category": "emulator",
       "stars": 5,
       "activity_score": 77,
-      "downloads": 156,
-      "metrics_at": "2026-12-20T00:26:18Z",
+      "downloads": 157,
+      "metrics_at": "2026-12-20T01:25:56Z",
       "published": 1796768983
     },
     {
@@ -629,8 +629,8 @@
       "category": "emulator",
       "stars": 192,
       "activity_score": 86,
-      "downloads": 103,
-      "metrics_at": "2026-12-20T00:26:18Z",
+      "downloads": 104,
+      "metrics_at": "2026-12-20T01:25:56Z",
       "size": 90418688,
       "published": 1797552789
     },
@@ -717,10 +717,10 @@
       "category": "media",
       "stars": 17,
       "activity_score": 82,
-      "metrics_at": "2026-12-20T00:26:18Z",
+      "metrics_at": "2026-12-20T01:25:56Z",
       "size": 46332206,
       "published": 1796671247,
-      "downloads": 275,
+      "downloads": 276,
       "install_as": "sdmc:/switch/kaitube-beta0.0.2.nro"
     },
     {
@@ -741,8 +741,8 @@
       "category": "media",
       "stars": 13,
       "activity_score": 81,
-      "downloads": 220,
-      "metrics_at": "2026-12-20T00:26:18Z"
+      "downloads": 222,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "nx2-torrent-player",
@@ -933,8 +933,8 @@
       "category": "network",
       "stars": 42,
       "activity_score": 83,
-      "downloads": 149,
-      "metrics_at": "2026-12-20T00:26:18Z",
+      "downloads": 150,
+      "metrics_at": "2026-12-20T01:25:56Z",
       "size": 489416,
       "published": 1797507985
     },
@@ -1081,8 +1081,8 @@
       "category": "ports",
       "stars": 12,
       "activity_score": 79,
-      "downloads": 587,
-      "metrics_at": "2026-12-20T00:26:18Z"
+      "downloads": 588,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "KaiKart-0.4.1",
@@ -1213,8 +1213,8 @@
       "category": "ports",
       "stars": 105,
       "activity_score": 89,
-      "downloads": 365,
-      "metrics_at": "2026-12-20T00:26:18Z",
+      "downloads": 366,
+      "metrics_at": "2026-12-20T01:25:56Z",
       "install_as": "sdmc:/switch/nx2-brerun/nx2-brerun.nro",
       "size": 49405868,
       "published": 1797161273
@@ -1500,8 +1500,8 @@
       "size": 22361205,
       "stars": 28,
       "activity_score": 82,
-      "downloads": 168,
-      "metrics_at": "2026-12-20T00:26:18Z",
+      "downloads": 169,
+      "metrics_at": "2026-12-20T01:25:56Z",
       "source": "Curated",
       "shortcut": true
     },
@@ -1632,10 +1632,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/seedswap.jpg",
       "source": "Curated",
       "category": "system",
-      "stars": 149,
-      "activity_score": 89,
-      "downloads": 312,
-      "metrics_at": "2026-12-20T00:26:18Z",
+      "stars": 150,
+      "activity_score": 90,
+      "downloads": 317,
+      "metrics_at": "2026-12-20T01:25:56Z",
       "size": 2562142,
       "published": 1797559121
     }

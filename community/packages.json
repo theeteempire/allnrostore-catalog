@@ -357,8 +357,8 @@
       "category": "network",
       "stars": 1754,
       "activity_score": 80,
-      "downloads": 48825,
-      "metrics_at": "2026-12-20T00:26:18Z"
+      "downloads": 48831,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "plume-usb",
@@ -407,8 +407,8 @@
       "protected": false,
       "stars": 25,
       "activity_score": 72,
-      "downloads": 188,
-      "metrics_at": "2026-12-20T00:26:18Z"
+      "downloads": 189,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "usbtool-ns2",
@@ -483,8 +483,8 @@
       "protected": false,
       "stars": 22,
       "activity_score": 80,
-      "downloads": 475,
-      "metrics_at": "2026-12-20T00:26:18Z"
+      "downloads": 476,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "VersionForge",
@@ -507,8 +507,8 @@
       "protected": false,
       "stars": 18,
       "activity_score": 77,
-      "downloads": 270,
-      "metrics_at": "2026-12-19T21:40:47Z"
+      "downloads": 271,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "ounce-mtp",
@@ -531,8 +531,8 @@
       "protected": false,
       "stars": 13,
       "activity_score": 76,
-      "downloads": 213,
-      "metrics_at": "2026-12-20T00:26:18Z"
+      "downloads": 214,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "kaihen-updater",
@@ -628,9 +628,9 @@
       "size": 29593714,
       "protected": false,
       "stars": 8,
-      "activity_score": 58,
-      "downloads": 1,
-      "metrics_at": "2026-12-20T00:26:18Z"
+      "activity_score": 60,
+      "downloads": 3,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "skate3-nx2",
@@ -779,8 +779,8 @@
       "protected": false,
       "stars": 6,
       "activity_score": 77,
-      "downloads": 617,
-      "metrics_at": "2026-12-20T00:26:18Z"
+      "downloads": 618,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "kaicanvas",
@@ -905,8 +905,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 71,
-      "downloads": 157,
-      "metrics_at": "2026-12-20T00:26:18Z"
+      "downloads": 158,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "kaijisho",
@@ -1477,10 +1477,10 @@
       "published": 1797720398,
       "size": 41583008,
       "protected": false,
-      "stars": 801,
-      "activity_score": 82,
-      "downloads": 40,
-      "metrics_at": "2026-12-20T00:26:18Z"
+      "stars": 803,
+      "activity_score": 84,
+      "downloads": 66,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1609,8 +1609,8 @@
       "protected": false,
       "stars": 1074,
       "activity_score": 95,
-      "downloads": 19770,
-      "metrics_at": "2026-12-20T00:26:18Z"
+      "downloads": 19986,
+      "metrics_at": "2026-12-20T01:25:56Z"
     },
     {
       "name": "ounce-hbmenu",
