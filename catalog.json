@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_version": "2.3.0",
-  "updated_at": "2026-12-20T22:22:06Z",
+  "updated_at": "2026-12-20T22:30:39Z",
   "count": 186,
   "categories": [
     {
@@ -38,9 +38,9 @@
       "url": "https://github.com/theeteempire/allnrostore",
       "version": "5.0.3",
       "release_tag": "v5.0.3",
-      "asset": "allnrostore.nro",
-      "download_url": "https://github.com/theeteempire/allnrostore/releases/download/v5.0.3/allnrostore.nro",
-      "sha256": "bc432f7318f9e0890e4bb78dd86e687ec857aaa2e2988d9a2c4944c8fbd75748",
+      "asset": "allnrostore-v5.0.3.nro",
+      "download_url": "https://github.com/theeteempire/allnrostore/releases/download/v5.0.3/allnrostore-v5.0.3.nro",
+      "sha256": "242e0e2ad7de9d6e7fa3296f896c582e53d984d4063968297afac5273877908b",
       "size": 1062847,
       "shortcut": false,
       "target": "sdmc:/switch/allnrostore",
@@ -53,7 +53,7 @@
       "activity_score": 69,
       "downloads": 24,
       "metrics_at": "2026-12-20T16:46:34Z",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__5.0.3__allnrostore.nro"
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__5.0.3__allnrostore-v5.0.3.nro"
     },
     {
       "name": "blacklist-manager",
