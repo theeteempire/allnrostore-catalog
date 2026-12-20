@@ -32,11 +32,13 @@ jobs:
         run: python scripts/auto_update.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Watch X releases (detect and verify only)
+        run: python scripts/x_watch.py
       - name: Commit verified changes
         run: |
           git config user.name "sw2store-bot"
           git config user.email "sw2store-bot@users.noreply.github.com"
-          git add catalog.json curated community discovered auto_update_status.json
+          git add catalog.json curated community discovered auto_update_status.json x_watch_state.json
           if git diff --cached --quiet; then
             echo "No catalog changes."
           else

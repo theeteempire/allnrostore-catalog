@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "watchers": {
+    "gamegear-switch2": {
+      "fingerprint": "2134593019093368917:768jfren8lld7ow",
+      "status_id": "2134593019093368917",
+      "status_url": "https://x.com/Markus00095/status/2134593019093368917",
+      "mediafire_url": "https://www.mediafire.com/file/768jfren8lld7ow/Gamegear_Switch2.rar/file",
+      "file_key": "768jfren8lld7ow",
+      "archive_sha256": "289955312a6090c8678a196277381bd201da1e7077aaed80335ce3ff0d2f78f3",
+      "archive_size": 15344777,
+      "detected_at": "2026-12-20T12:15:41+00:00",
+      "catalog_package": "gamegear-switch2"
+    },
+    "paprium-x": {
+      "fingerprint": "2134574710079820197:y60m4w6b0ym3qto",
+      "status_id": "2134574710079820197",
+      "status_url": "https://x.com/Markus00095/status/2134574710079820197",
+      "mediafire_url": "https://www.mediafire.com/file/y60m4w6b0ym3qto/Paprium_Switch2.rar/file",
+      "file_key": "y60m4w6b0ym3qto",
+      "archive_sha256": null,
+      "archive_size": null,
+      "detected_at": "2026-12-20T12:15:41+00:00",
+      "watch_only": true
+    }
+  }
+}

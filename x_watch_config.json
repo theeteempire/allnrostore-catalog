@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "reader_template": "https://r.jina.ai/https://x.com/{handle}",
+  "watchers": [
+    {
+      "id": "gamegear-switch2",
+      "handle": "Markus00095",
+      "package": "gamegear-switch2",
+      "match": ["Gamegear for Switch2"],
+      "enabled": true,
+      "note": "Release post points to a MediaFire RAR. Detection only; mirror and verify before editing the catalog."
+    },
+    {
+      "id": "paprium-x",
+      "handle": "Markus00095",
+      "package": null,
+      "match": ["Paprium v1.0.0 for Switch 2"],
+      "enabled": true,
+      "verify_archive": false,
+      "note": "Watch-only. Detected 2026-12-20; not yet in the catalog. Archive is ~475 MB, so only the post/file fingerprint is recorded."
+    }
+  ]
+}
