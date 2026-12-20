@@ -20,9 +20,9 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/PKForge-Switch2.jpg",
       "category": "system",
       "stars": 3,
-      "activity_score": 68,
-      "downloads": 72,
-      "metrics_at": "2026-12-20T11:36:16Z"
+      "activity_score": 69,
+      "downloads": 74,
+      "metrics_at": "2026-12-20T16:46:34Z"
     },
     {
       "name": "hozon-switch2",
@@ -213,8 +213,8 @@
       "category": "other",
       "stars": 20,
       "activity_score": 71,
-      "downloads": 36,
-      "metrics_at": "2026-12-20T13:47:08Z"
+      "downloads": 37,
+      "metrics_at": "2026-12-20T16:46:34Z"
     },
     {
       "name": "NxNow",
@@ -237,8 +237,8 @@
       "category": "network",
       "stars": 15,
       "activity_score": 69,
-      "downloads": 23,
-      "metrics_at": "2026-12-20T11:36:16Z"
+      "downloads": 24,
+      "metrics_at": "2026-12-20T16:46:34Z"
     },
     {
       "name": "SnaccMart",
@@ -309,8 +309,8 @@
       "category": "ports",
       "stars": 18,
       "activity_score": 73,
-      "downloads": 97,
-      "metrics_at": "2026-12-20T11:36:16Z"
+      "downloads": 98,
+      "metrics_at": "2026-12-20T16:46:34Z"
     },
     {
       "name": "Chiral-FTP",
@@ -357,8 +357,8 @@
       "category": "network",
       "stars": 1756,
       "activity_score": 80,
-      "downloads": 49005,
-      "metrics_at": "2026-12-20T15:20:30Z"
+      "downloads": 49027,
+      "metrics_at": "2026-12-20T16:46:34Z"
     },
     {
       "name": "plume-usb",
@@ -433,8 +433,8 @@
       "protected": false,
       "stars": 27,
       "activity_score": 80,
-      "downloads": 379,
-      "metrics_at": "2026-12-20T15:20:30Z"
+      "downloads": 381,
+      "metrics_at": "2026-12-20T16:46:34Z"
     },
     {
       "name": "reset-launch-version",
@@ -459,8 +459,8 @@
       "protected": false,
       "stars": 26,
       "activity_score": 80,
-      "downloads": 388,
-      "metrics_at": "2026-12-20T08:26:37Z"
+      "downloads": 389,
+      "metrics_at": "2026-12-20T16:46:34Z"
     },
     {
       "name": "JKSV-NS2",
@@ -483,8 +483,8 @@
       "protected": false,
       "stars": 22,
       "activity_score": 80,
-      "downloads": 493,
-      "metrics_at": "2026-12-20T15:20:30Z"
+      "downloads": 497,
+      "metrics_at": "2026-12-20T16:46:34Z"
     },
     {
       "name": "VersionForge",
@@ -531,8 +531,8 @@
       "protected": false,
       "stars": 13,
       "activity_score": 76,
-      "downloads": 226,
-      "metrics_at": "2026-12-20T13:47:08Z"
+      "downloads": 229,
+      "metrics_at": "2026-12-20T16:46:34Z"
     },
     {
       "name": "kaihen-updater",
@@ -579,8 +579,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 71,
-      "downloads": 72,
-      "metrics_at": "2026-12-20T11:36:16Z"
+      "downloads": 73,
+      "metrics_at": "2026-12-20T16:46:34Z"
     },
     {
       "name": "kodi-ns2",
@@ -779,8 +779,8 @@
       "protected": false,
       "stars": 6,
       "activity_score": 77,
-      "downloads": 632,
-      "metrics_at": "2026-12-20T15:20:30Z"
+      "downloads": 634,
+      "metrics_at": "2026-12-20T16:46:34Z"
     },
     {
       "name": "kaicanvas",
@@ -881,8 +881,8 @@
       "protected": false,
       "stars": 4,
       "activity_score": 63,
-      "downloads": 56,
-      "metrics_at": "2026-12-20T13:47:08Z"
+      "downloads": 57,
+      "metrics_at": "2026-12-20T16:46:34Z"
     },
     {
       "name": "KaiCheat",
@@ -905,8 +905,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 71,
-      "downloads": 165,
-      "metrics_at": "2026-12-20T11:36:16Z"
+      "downloads": 167,
+      "metrics_at": "2026-12-20T16:46:34Z"
     },
     {
       "name": "kaijisho",
@@ -1477,10 +1477,10 @@
       "published": 1797720398,
       "size": 41583008,
       "protected": false,
-      "stars": 819,
-      "activity_score": 89,
-      "downloads": 295,
-      "metrics_at": "2026-12-20T15:20:30Z"
+      "stars": 823,
+      "activity_score": 90,
+      "downloads": 318,
+      "metrics_at": "2026-12-20T16:46:34Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1607,10 +1607,10 @@
       "published": 1797429179,
       "size": 8943290,
       "protected": false,
-      "stars": 1077,
+      "stars": 1078,
       "activity_score": 95,
-      "downloads": 22621,
-      "metrics_at": "2026-12-20T15:20:30Z"
+      "downloads": 23011,
+      "metrics_at": "2026-12-20T16:46:34Z"
     },
     {
       "name": "ounce-hbmenu",
