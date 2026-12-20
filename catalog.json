@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "catalog_version": "2.3.0",
-  "updated_at": "2026-12-20T11:38:01Z",
-  "count": 184,
+  "updated_at": "2026-12-20T12:10:38Z",
+  "count": 186,
   "categories": [
     {
       "id": "system",
@@ -55,6 +55,24 @@
       "downloads": 21,
       "metrics_at": "2026-12-20T00:26:18Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__4.4.51__allnrostore.nro"
+    },
+    {
+      "name": "blacklist-manager",
+      "title": "Blacklist Manager",
+      "author": "WolfThatMoos",
+      "description": "Switch 2 homebrew GUI (point-and-click) for reading and modifying functionblacklist, built on ave's blacklist-tool. Shows which installed games the console refuses to start and lets you unblock them one at a time, with backup/restore and restart prompt. Switch 2 only; uses /switch/blacklist-tool/ for backups and can carry ban risk per upstream.",
+      "url": "https://github.com/WolfThatMoos/blacklist-tool",
+      "version": "1.0",
+      "release_tag": "v1.0",
+      "asset": "blacklist-manager.nro",
+      "download_url": "https://github.com/WolfThatMoos/blacklist-tool/releases/download/v1.0/blacklist-manager.nro",
+      "sha256": "4a95d5cbeb7feab0b3b7ba07915e80a968fe6b53d6ae5fbbff8858189650649d",
+      "size": 534725,
+      "shortcut": true,
+      "target": "sdmc:/switch",
+      "source": "Curated",
+      "category": "system",
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/blacklist-manager__1.0__blacklist-manager.nro"
     },
     {
       "name": "blacklist-tool-switch2",
@@ -1463,6 +1481,26 @@
       "activity_score": 88,
       "downloads": 614,
       "metrics_at": "2026-12-20T11:36:16Z"
+    },
+    {
+      "name": "gamegear-switch2",
+      "title": "Sega Game Gear (Switch 2)",
+      "author": "Markus95",
+      "description": "Sega Game Gear emulator/homebrew for Switch 2 (kaiHEN). Release shared by Markus95 (@Markus00095); no public source repository was found. Install the folder to /switch/gamegear/; place ROMs in /switch/gamegear/roms/ and optional covers (same name as ROM, .jpg/.png) in /switch/gamegear/covers/.",
+      "url": "https://github.com/markus00095",
+      "version": "1.0.0",
+      "release_tag": "v1.0.0",
+      "asset": "gamegear-switch2-v1.0.0.zip",
+      "member": "switch/gamegear/SegaGameGear.nro",
+      "download_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/gamegear-switch2-v1.0.0.zip",
+      "sha256": "a1e7eba1a34f340a601d8370a4e8882e667e0c5b79b6ec5997ffef9e7f001804",
+      "archive_sha256": "14fc3be97dfa23fce28d9f9da6b35908a76b300013e4e13bc0d3c813e71ef510",
+      "size": 29397100,
+      "shortcut": true,
+      "target": "sdmc:/switch/gamegear",
+      "install_as": "sdmc:/switch/gamegear/SegaGameGear.nro",
+      "source": "Curated",
+      "category": "emulator"
     },
     {
       "name": "sw2nes",
