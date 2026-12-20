@@ -71,10 +71,10 @@
       "download_url": "https://github.com/nyathea/OunceSX2/releases/download/1.1/OunceSX2.nro",
       "sha256": "5365cdec6953b6ae95b9ff083a97fbb71fb3ba11ad2287b155fe413a726b2f2f",
       "size": 43124194,
-      "stars": 5,
-      "activity_score": 71,
+      "stars": 4,
+      "activity_score": 70,
       "downloads": 127,
-      "metrics_at": "2026-12-20T05:52:53Z"
+      "metrics_at": "2026-12-20T07:04:48Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 66,
-      "downloads": 174,
-      "metrics_at": "2026-12-20T05:52:53Z"
+      "downloads": 175,
+      "metrics_at": "2026-12-20T07:04:48Z"
     },
     {
       "name": "xstarbound",
@@ -298,8 +298,8 @@
       "member": "GMCA-switch2.nro",
       "stars": 174,
       "activity_score": 83,
-      "downloads": 184,
-      "metrics_at": "2026-12-19T17:54:56Z"
+      "downloads": 185,
+      "metrics_at": "2026-12-20T07:04:48Z"
     },
     {
       "name": "force-internal-speakers",
@@ -384,10 +384,10 @@
       "archive_sha256": "93736798fe23606f8a04412dc154b4d24e9054f5410ae05b54302159b2493d9b",
       "size": 28124513,
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
-      "stars": 59,
+      "stars": 58,
       "activity_score": 78,
       "downloads": 106,
-      "metrics_at": "2026-12-19T17:54:56Z",
+      "metrics_at": "2026-12-20T07:04:48Z",
       "published": 1796077896
     }
   ]
