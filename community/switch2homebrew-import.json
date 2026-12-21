@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 67,
-      "downloads": 190,
-      "metrics_at": "2026-12-21T05:55:40Z"
+      "downloads": 191,
+      "metrics_at": "2026-12-21T15:50:09Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 70,
-      "metrics_at": "2026-12-21T05:55:40Z",
+      "metrics_at": "2026-12-21T15:50:09Z",
       "published": 1796250808,
-      "downloads": 83
+      "downloads": 84
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -362,9 +362,9 @@
       "archive_sha256": "1ba89eda9a06d80f28024a560ae8ded87de75074ff309300585877dd998cfc85",
       "size": 11466688,
       "member": "switch/torchlight/torchlight.nro",
-      "stars": 103,
+      "stars": 104,
       "activity_score": 64,
-      "metrics_at": "2026-12-18T15:51:45Z"
+      "metrics_at": "2026-12-21T15:50:09Z"
     },
     {
       "name": "openblops-nx",
