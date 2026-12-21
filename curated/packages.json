@@ -16,10 +16,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/blacklist-tool-switch2.jpg",
       "source": "Curated",
       "category": "system",
-      "stars": 92,
+      "stars": 94,
       "activity_score": 87,
-      "downloads": 1180,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 1184,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "brewstore",
@@ -39,8 +39,8 @@
       "category": "system",
       "stars": 36,
       "activity_score": 84,
-      "downloads": 255,
-      "metrics_at": "2026-12-21T00:09:47Z",
+      "downloads": 259,
+      "metrics_at": "2026-12-21T02:39:27Z",
       "size": 1056064,
       "published": 1797362876
     },
@@ -62,8 +62,8 @@
       "category": "system",
       "stars": 20,
       "activity_score": 85,
-      "downloads": 548,
-      "metrics_at": "2026-12-21T00:09:47Z",
+      "downloads": 549,
+      "metrics_at": "2026-12-21T02:39:27Z",
       "size": 21403221,
       "published": 1796391229
     },
@@ -150,10 +150,10 @@
       "size": 19840553,
       "published": 1795909332,
       "category": "system",
-      "stars": 45,
+      "stars": 46,
       "activity_score": 90,
-      "downloads": 1083,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 1089,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "Moader",
@@ -196,10 +196,10 @@
       "install_as": "sdmc:/switch/n-launcher/n-launcher.nro",
       "size": 20575431,
       "published": 1796855976,
-      "stars": 90,
+      "stars": 91,
       "activity_score": 90,
-      "downloads": 635,
-      "metrics_at": "2026-12-20T22:48:56Z"
+      "downloads": 638,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "nhse",
@@ -357,8 +357,8 @@
       "category": "emulator",
       "stars": 22,
       "activity_score": 81,
-      "downloads": 573,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 574,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "eden-switch2",
@@ -379,8 +379,8 @@
       "category": "emulator",
       "stars": 32,
       "activity_score": 89,
-      "downloads": 1164,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 1165,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "mgba",
@@ -491,8 +491,8 @@
       "published": 1796362950,
       "stars": 46,
       "activity_score": 88,
-      "downloads": 633,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 634,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "allnrostore",
@@ -514,9 +514,9 @@
       "category": "system",
       "protected": true,
       "stars": 2,
-      "activity_score": 61,
-      "downloads": 2,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "activity_score": 63,
+      "downloads": 4,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "sw2nes",
@@ -560,8 +560,8 @@
       "category": "emulator",
       "stars": 18,
       "activity_score": 83,
-      "downloads": 325,
-      "metrics_at": "2026-12-21T00:09:47Z",
+      "downloads": 326,
+      "metrics_at": "2026-12-21T02:39:27Z",
       "published": 1796768990
     },
     {
@@ -626,10 +626,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/Vita3K-NX2.jpg",
       "source": "Curated",
       "category": "emulator",
-      "stars": 193,
+      "stars": 194,
       "activity_score": 87,
-      "downloads": 128,
-      "metrics_at": "2026-12-21T00:09:47Z",
+      "downloads": 130,
+      "metrics_at": "2026-12-21T02:39:27Z",
       "size": 90418688,
       "published": 1797552789
     },
@@ -652,8 +652,8 @@
       "category": "media",
       "stars": 13,
       "activity_score": 81,
-      "downloads": 203,
-      "metrics_at": "2026-12-20T15:20:30Z"
+      "downloads": 204,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "KaiRadio",
@@ -673,8 +673,8 @@
       "category": "media",
       "stars": 4,
       "activity_score": 76,
-      "downloads": 165,
-      "metrics_at": "2026-12-20T11:36:16Z"
+      "downloads": 166,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "KaiReader",
@@ -716,10 +716,10 @@
       "category": "media",
       "stars": 17,
       "activity_score": 82,
-      "metrics_at": "2026-12-21T00:09:47Z",
+      "metrics_at": "2026-12-21T02:39:27Z",
       "size": 46332206,
       "published": 1796671247,
-      "downloads": 291,
+      "downloads": 293,
       "install_as": "sdmc:/switch/kaitube-beta0.0.2.nro"
     },
     {
@@ -740,8 +740,8 @@
       "category": "media",
       "stars": 13,
       "activity_score": 81,
-      "downloads": 229,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 230,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "nx2-torrent-player",
@@ -932,8 +932,8 @@
       "category": "network",
       "stars": 41,
       "activity_score": 84,
-      "downloads": 190,
-      "metrics_at": "2026-12-21T00:09:47Z",
+      "downloads": 191,
+      "metrics_at": "2026-12-21T02:39:27Z",
       "size": 489416,
       "published": 1797507985
     },
@@ -1210,10 +1210,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/nx2-brerun.jpg",
       "source": "Curated",
       "category": "ports",
-      "stars": 107,
-      "activity_score": 81,
-      "downloads": 40,
-      "metrics_at": "2026-12-21T00:09:47Z",
+      "stars": 110,
+      "activity_score": 82,
+      "downloads": 54,
+      "metrics_at": "2026-12-21T02:39:27Z",
       "install_as": "sdmc:/switch/nx2-brerun/nx2-brerun.nro",
       "size": 41525164,
       "published": 1797798594
@@ -1371,8 +1371,8 @@
       "category": "network",
       "stars": 6,
       "activity_score": 73,
-      "downloads": 199,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 200,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "toronja-switch2",
@@ -1499,8 +1499,8 @@
       "size": 22361205,
       "stars": 27,
       "activity_score": 83,
-      "downloads": 205,
-      "metrics_at": "2026-12-21T00:09:47Z",
+      "downloads": 206,
+      "metrics_at": "2026-12-21T02:39:27Z",
       "source": "Curated",
       "shortcut": true
     },
@@ -1547,8 +1547,8 @@
       "published": 1796253465,
       "stars": 39,
       "activity_score": 87,
-      "downloads": 421,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 423,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "firefox-ounce",
@@ -1611,9 +1611,9 @@
       "target": "sdmc:/switch/NS2xUSBDirect",
       "install_as": "sdmc:/switch/NS2xUSBDirect/NS2xUSBDirect.nro",
       "stars": 16,
-      "metrics_at": "2026-12-21T00:09:47Z",
+      "metrics_at": "2026-12-21T02:39:27Z",
       "activity_score": 84,
-      "downloads": 511
+      "downloads": 513
     },
     {
       "name": "seedswap",
@@ -1632,9 +1632,9 @@
       "source": "Curated",
       "category": "system",
       "stars": 150,
-      "activity_score": 90,
-      "downloads": 413,
-      "metrics_at": "2026-12-21T00:09:47Z",
+      "activity_score": 91,
+      "downloads": 424,
+      "metrics_at": "2026-12-21T02:39:27Z",
       "size": 2562142,
       "published": 1797559121
     },
@@ -1656,8 +1656,8 @@
       "category": "system",
       "stars": 29,
       "activity_score": 84,
-      "downloads": 272,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 273,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "gamegear-switch2",

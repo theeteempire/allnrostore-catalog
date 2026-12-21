@@ -115,10 +115,10 @@
       "size": 27292923,
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/LunaNX.jpg",
       "category": "network",
-      "stars": 19,
+      "stars": 20,
       "activity_score": 64,
       "downloads": 4,
-      "metrics_at": "2026-12-20T20:26:33Z"
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "localsend-nx",
@@ -213,8 +213,8 @@
       "category": "other",
       "stars": 20,
       "activity_score": 72,
-      "downloads": 43,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 46,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "NxNow",
@@ -333,8 +333,8 @@
       "category": "network",
       "stars": 22,
       "activity_score": 75,
-      "downloads": 105,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 106,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "Moonlight-Switch",
@@ -355,10 +355,10 @@
       "size": 17677907,
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/Moonlight-Switch.jpg",
       "category": "network",
-      "stars": 1756,
+      "stars": 1757,
       "activity_score": 80,
-      "downloads": 49141,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 49163,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "plume-usb",
@@ -407,8 +407,8 @@
       "protected": false,
       "stars": 25,
       "activity_score": 72,
-      "downloads": 190,
-      "metrics_at": "2026-12-20T05:52:53Z"
+      "downloads": 192,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "usbtool-ns2",
@@ -483,8 +483,8 @@
       "protected": false,
       "stars": 22,
       "activity_score": 80,
-      "downloads": 505,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 514,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "VersionForge",
@@ -507,8 +507,8 @@
       "protected": false,
       "stars": 18,
       "activity_score": 77,
-      "downloads": 284,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 285,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "ounce-mtp",
@@ -554,9 +554,9 @@
       "size": 413334,
       "protected": false,
       "stars": 15,
-      "activity_score": 75,
-      "downloads": 175,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "activity_score": 76,
+      "downloads": 177,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "IZDOOM",
@@ -605,8 +605,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 73,
-      "downloads": 111,
-      "metrics_at": "2026-12-20T22:48:56Z"
+      "downloads": 112,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "OunceCord",
@@ -629,8 +629,8 @@
       "protected": false,
       "stars": 8,
       "activity_score": 65,
-      "downloads": 14,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 16,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "skate3-nx2",
@@ -707,8 +707,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 72,
-      "downloads": 83,
-      "metrics_at": "2026-12-20T22:48:56Z"
+      "downloads": 84,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "kaiupdater",
@@ -779,8 +779,8 @@
       "protected": false,
       "stars": 6,
       "activity_score": 77,
-      "downloads": 643,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 645,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "kaicanvas",
@@ -905,8 +905,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 71,
-      "downloads": 168,
-      "metrics_at": "2026-12-20T18:49:28Z"
+      "downloads": 170,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "kaijisho",
@@ -1003,8 +1003,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 66,
-      "downloads": 45,
-      "metrics_at": "2026-12-20T18:49:28Z"
+      "downloads": 46,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "UZDoom-NX2",
@@ -1029,8 +1029,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 67,
-      "downloads": 72,
-      "metrics_at": "2026-12-20T20:26:33Z"
+      "downloads": 73,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "perfectdark-switch2",
@@ -1103,10 +1103,10 @@
       "published": 1797288567,
       "size": 274367,
       "protected": false,
-      "stars": 8,
-      "activity_score": 68,
-      "downloads": 39,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "stars": 9,
+      "activity_score": 69,
+      "downloads": 40,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "bully-nx2",
@@ -1283,8 +1283,8 @@
       "protected": false,
       "stars": 0,
       "activity_score": 58,
-      "downloads": 10,
-      "metrics_at": "2026-12-19T13:24:46Z"
+      "downloads": 11,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "Ubuntu-Ounce",
@@ -1429,8 +1429,8 @@
       "protected": false,
       "stars": 6,
       "activity_score": 66,
-      "downloads": 25,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 27,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "ounce-dash",
@@ -1477,10 +1477,10 @@
       "published": 1797720398,
       "size": 41583008,
       "protected": false,
-      "stars": 828,
-      "activity_score": 90,
-      "downloads": 411,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "stars": 831,
+      "activity_score": 91,
+      "downloads": 438,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1531,8 +1531,8 @@
       "protected": false,
       "stars": 4,
       "activity_score": 69,
-      "downloads": 345,
-      "metrics_at": "2026-12-20T20:26:33Z"
+      "downloads": 346,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "ouncetato",
@@ -1607,10 +1607,10 @@
       "published": 1797429179,
       "size": 8943290,
       "protected": false,
-      "stars": 1079,
+      "stars": 1080,
       "activity_score": 95,
-      "downloads": 24715,
-      "metrics_at": "2026-12-21T00:09:47Z"
+      "downloads": 25252,
+      "metrics_at": "2026-12-21T02:39:27Z"
     },
     {
       "name": "ounce-hbmenu",
