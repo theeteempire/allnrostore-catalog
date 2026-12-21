@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_version": "2.3.0",
-  "updated_at": "2026-12-20T22:50:38Z",
+  "updated_at": "2026-12-21T00:11:09Z",
   "count": 186,
   "categories": [
     {
@@ -50,9 +50,9 @@
       "category": "system",
       "protected": true,
       "stars": 2,
-      "activity_score": 60,
-      "downloads": 1,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "activity_score": 61,
+      "downloads": 2,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__5.0.3__allnrostore-v5.0.3.nro"
     },
     {
@@ -73,8 +73,8 @@
       "category": "system",
       "stars": 29,
       "activity_score": 84,
-      "downloads": 271,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 272,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/blacklist-manager__1.0__blacklist-manager.nro"
     },
     {
@@ -95,8 +95,8 @@
       "category": "system",
       "stars": 92,
       "activity_score": 87,
-      "downloads": 1177,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 1180,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/blacklist-tool-switch2__1.1.0__blacklist-tool-switch2.nro"
     },
     {
@@ -117,8 +117,8 @@
       "category": "system",
       "stars": 36,
       "activity_score": 84,
-      "downloads": 252,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 255,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "size": 1056064,
       "published": 1797362876,
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/brewstore__1.6.2__brewstore.nro"
@@ -141,8 +141,8 @@
       "category": "system",
       "stars": 20,
       "activity_score": 85,
-      "downloads": 545,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 548,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "size": 21403221,
       "published": 1796391229,
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Checkpoint-hen__5.3.0-switch2-3__Checkpoint-hen.nro"
@@ -198,8 +198,8 @@
       "category": "system",
       "stars": 68,
       "activity_score": 84,
-      "downloads": 716,
-      "metrics_at": "2026-12-20T18:49:28Z",
+      "downloads": 718,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/game-vault__0.4.5__game-vault-v045.nro"
     },
     {
@@ -258,8 +258,8 @@
       "category": "system",
       "stars": 17,
       "activity_score": 78,
-      "downloads": 97,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 98,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "published": 1797161555,
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/iz2s-cheese__0.9.6__iz2s-cheese.nro"
     },
@@ -280,9 +280,9 @@
       "source": "Curated",
       "category": "system",
       "stars": 3,
-      "activity_score": 74,
-      "downloads": 98,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "activity_score": 75,
+      "downloads": 99,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/IZtwiNS2-0.11.0__0.11.0__IZtwiNS2-0.11.0.nro"
     },
     {
@@ -306,8 +306,8 @@
       "protected": false,
       "stars": 22,
       "activity_score": 80,
-      "downloads": 504,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 505,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/JKSV-NS2__1.0.2__JKSV-NS2-1.0.2.nro"
     },
@@ -392,8 +392,8 @@
       "category": "system",
       "stars": 45,
       "activity_score": 90,
-      "downloads": 1081,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 1083,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kaidump__1.1.1__KaiDump.nro"
     },
     {
@@ -428,8 +428,8 @@
       "protected": false,
       "stars": 15,
       "activity_score": 75,
-      "downloads": 174,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 175,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kaihen-updater__1.0.0__kaihen-updater.nro"
     },
@@ -542,9 +542,9 @@
       "size": 559301,
       "published": 1796253465,
       "stars": 39,
-      "activity_score": 86,
-      "downloads": 420,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "activity_score": 87,
+      "downloads": 421,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/local-update-tool__1.1.0__local-update-tool.nro"
     },
     {
@@ -649,9 +649,9 @@
       "target": "sdmc:/switch/NS2xUSBDirect",
       "install_as": "sdmc:/switch/NS2xUSBDirect/NS2xUSBDirect.nro",
       "stars": 16,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "metrics_at": "2026-12-21T00:09:47Z",
       "activity_score": 84,
-      "downloads": 510
+      "downloads": 511
     },
     {
       "name": "nx2-exfat-installer",
@@ -755,10 +755,10 @@
       "published": 1797720398,
       "size": 41583008,
       "protected": false,
-      "stars": 827,
+      "stars": 828,
       "activity_score": 90,
-      "downloads": 391,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 411,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community"
     },
     {
@@ -805,8 +805,8 @@
       "category": "system",
       "stars": 2,
       "activity_score": 72,
-      "downloads": 70,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 71,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "install_as": "sdmc:/switch/pkforge/PKForge.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/PKForge__0.7.5__PKForge-2D.nro"
     },
@@ -831,8 +831,8 @@
       "category": "system",
       "stars": 3,
       "activity_score": 69,
-      "downloads": 75,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 76,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/PKForge-Switch2__0.5.2__PKForge.nro"
     },
@@ -854,8 +854,8 @@
       "category": "system",
       "stars": 6,
       "activity_score": 75,
-      "downloads": 387,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 388,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/PKSM-hen__10.4.0-switch2-1__PKSM-hen.nro"
     },
     {
@@ -903,10 +903,10 @@
       "published": 1797591617,
       "size": 21584069,
       "protected": false,
-      "stars": 5,
+      "stars": 6,
       "activity_score": 66,
       "downloads": 25,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SaveTinker__0.6.0__SaveTinker-switch2.nro"
     },
@@ -928,8 +928,8 @@
       "category": "system",
       "stars": 150,
       "activity_score": 90,
-      "downloads": 408,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 413,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "size": 2562142,
       "published": 1797559121,
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/seedswap__1.11.0__seedswap.nro"
@@ -983,8 +983,8 @@
       "protected": false,
       "stars": 1079,
       "activity_score": 95,
-      "downloads": 24439,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 24715,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community"
     },
     {
@@ -1005,8 +1005,8 @@
       "size": 597176,
       "stars": 13,
       "activity_score": 75,
-      "downloads": 138,
-      "metrics_at": "2026-12-20T18:49:28Z",
+      "downloads": 139,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Discovered",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sw2-nro-forwarder__1.1.1__sw2-nro-forwarder.nro"
     },
@@ -1028,8 +1028,8 @@
       "size": 22361205,
       "stars": 27,
       "activity_score": 83,
-      "downloads": 203,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 205,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Curated",
       "shortcut": true,
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SW2Transfer__2.2.2__sw2transfer.nro"
@@ -1109,8 +1109,8 @@
       "protected": false,
       "stars": 27,
       "activity_score": 80,
-      "downloads": 389,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 391,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community"
     },
     {
@@ -1145,8 +1145,8 @@
       "protected": false,
       "stars": 18,
       "activity_score": 77,
-      "downloads": 282,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 284,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/VersionForge__2.3.0__VersionForge.nro"
     },
@@ -1179,8 +1179,8 @@
       "category": "emulator",
       "stars": 30,
       "activity_score": 87,
-      "downloads": 652,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 653,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/cemu-switch2__1.4.1__cemu-switch2.nro"
     },
     {
@@ -1201,8 +1201,8 @@
       "category": "emulator",
       "stars": 22,
       "activity_score": 81,
-      "downloads": 572,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 573,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/dolphin__1.0.0__dolphin.nro"
     },
     {
@@ -1242,8 +1242,8 @@
       "category": "emulator",
       "stars": 32,
       "activity_score": 89,
-      "downloads": 1163,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 1164,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/eden-switch2__0.1.16__eden-switch2.nro"
     },
     {
@@ -1362,8 +1362,8 @@
       "category": "emulator",
       "stars": 4,
       "activity_score": 74,
-      "downloads": 344,
-      "metrics_at": "2026-12-20T15:20:30Z",
+      "downloads": 345,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nces-switch2__release__nces-switch2.nro"
     },
     {
@@ -1383,9 +1383,9 @@
       "sha256": "5365cdec6953b6ae95b9ff083a97fbb71fb3ba11ad2287b155fe413a726b2f2f",
       "size": 43124194,
       "stars": 4,
-      "activity_score": 70,
-      "downloads": 132,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "activity_score": 71,
+      "downloads": 133,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/ouncesx2__1.1__OunceSX2.nro"
     },
     {
@@ -1409,8 +1409,8 @@
       "published": 1795105954,
       "stars": 22,
       "activity_score": 79,
-      "metrics_at": "2026-12-20T20:26:33Z",
-      "downloads": 359,
+      "metrics_at": "2026-12-21T00:09:47Z",
+      "downloads": 360,
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/ppsspp-nx2-xitrix__0.1.0__PPSSPP-NX2.nro"
     },
     {
@@ -1431,8 +1431,8 @@
       "category": "emulator",
       "stars": 4,
       "activity_score": 79,
-      "downloads": 320,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 321,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/PPSSPP-switch2__1.1.9__PPSSPP-switch2.nro"
     },
     {
@@ -1454,8 +1454,8 @@
       "category": "emulator",
       "stars": 2,
       "activity_score": 71,
-      "downloads": 43,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 44,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "published": 1796772820,
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/psp2i__0.9.93__psp2i.nro"
     },
@@ -1482,8 +1482,8 @@
       "published": 1796362950,
       "stars": 46,
       "activity_score": 88,
-      "downloads": 632,
-      "metrics_at": "2026-12-20T22:48:56Z"
+      "downloads": 633,
+      "metrics_at": "2026-12-21T00:09:47Z"
     },
     {
       "name": "gamegear-switch2",
@@ -1524,8 +1524,8 @@
       "category": "emulator",
       "stars": 25,
       "activity_score": 81,
-      "downloads": 161,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 162,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "published": 1796768979,
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sw2nes__2.18.2__sw2nes.nro"
     },
@@ -1548,8 +1548,8 @@
       "category": "emulator",
       "stars": 18,
       "activity_score": 83,
-      "downloads": 324,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 325,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "published": 1796768990,
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sw2ps2__1.8.2__sw2ps2.nro"
     },
@@ -1572,8 +1572,8 @@
       "category": "emulator",
       "stars": 5,
       "activity_score": 77,
-      "downloads": 163,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 164,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "published": 1796768983,
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/sw2snes__1.6.2__sw2snes.nro"
     },
@@ -1641,8 +1641,8 @@
       "category": "emulator",
       "stars": 193,
       "activity_score": 87,
-      "downloads": 125,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 128,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "size": 90418688,
       "published": 1797552789,
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Vita3K-NX2__1.5.2__Vita3K-NX2.nro"
@@ -1793,10 +1793,10 @@
       "category": "media",
       "stars": 17,
       "activity_score": 82,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "metrics_at": "2026-12-21T00:09:47Z",
       "size": 46332206,
       "published": 1796671247,
-      "downloads": 289,
+      "downloads": 291,
       "install_as": "sdmc:/switch/kaitube-beta0.0.2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/KaiTube-beta0.0.2__1.1.0__KaiTube-1.1.0.nro"
     },
@@ -1818,8 +1818,8 @@
       "category": "media",
       "stars": 13,
       "activity_score": 81,
-      "downloads": 228,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 229,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/KaiVideo__1.18.0__KaiVideo.nro"
     },
     {
@@ -1860,8 +1860,8 @@
       "category": "media",
       "stars": 45,
       "activity_score": 79,
-      "downloads": 191,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 192,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nx2-torrent-player__0.6.0__NX2-torrent-player.nro"
     },
     {
@@ -1882,8 +1882,8 @@
       "category": "media",
       "stars": 8,
       "activity_score": 77,
-      "downloads": 437,
-      "metrics_at": "2026-12-20T15:20:30Z",
+      "downloads": 439,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/NXGallery-hen__2.0.0-switch2-1__NXGallery-hen.nro"
     },
     {
@@ -1938,8 +1938,8 @@
       "category": "media",
       "stars": 6,
       "activity_score": 78,
-      "downloads": 187,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 188,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SwitchfinNX2__1.0.3__SwitchfinNX2.nro"
     },
     {
@@ -1960,8 +1960,8 @@
       "category": "media",
       "stars": 4,
       "activity_score": 72,
-      "downloads": 177,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 178,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-switch2iptv__1.0.8__IptvPlayerSwitch-switch2.nro"
     },
     {
@@ -2009,8 +2009,8 @@
       "category": "network",
       "stars": 22,
       "activity_score": 75,
-      "downloads": 103,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 105,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Chiral-FTP__1.3__chiral-ftp-switch2.nro"
     },
@@ -2032,8 +2032,8 @@
       "category": "network",
       "stars": 117,
       "activity_score": 87,
-      "downloads": 819,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 821,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/chromium-nx2__0.2.0__chromium-nx2.nro"
     },
     {
@@ -2057,8 +2057,8 @@
       "published": 1796335710,
       "stars": 10,
       "activity_score": 80,
-      "downloads": 225,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 226,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/firefox-ounce__0.1.0__firefox-ounce.nro"
     },
     {
@@ -2179,8 +2179,8 @@
       "category": "network",
       "stars": 1756,
       "activity_score": 80,
-      "downloads": 49129,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 49141,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Moonlight-Switch__1.5.0__Moonlight-Switch.nro"
     },
@@ -2202,8 +2202,8 @@
       "category": "network",
       "stars": 1,
       "activity_score": 69,
-      "downloads": 133,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 134,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/netsurf-switch2__3.12-switch2__netsurf-switch2.nro"
     },
     {
@@ -2274,9 +2274,9 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/NxNow.jpg",
       "category": "network",
       "stars": 15,
-      "activity_score": 62,
-      "downloads": 3,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "activity_score": 63,
+      "downloads": 4,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/NxNow__0.3.2__NxNow-Switch2.nro"
     },
@@ -2298,8 +2298,8 @@
       "category": "network",
       "stars": 41,
       "activity_score": 84,
-      "downloads": 188,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 190,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "size": 489416,
       "published": 1797507985,
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/ouncemtp__1.1.0__ouncemtp.nro"
@@ -2322,8 +2322,8 @@
       "category": "network",
       "stars": 3,
       "activity_score": 70,
-      "downloads": 118,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 119,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "install_as": "sdmc:/switch/punktfunk/punktfunk.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/punktfunk__0.1.0__punktfunk-switch2.nro"
     },
@@ -2397,8 +2397,8 @@
       "category": "network",
       "stars": 5,
       "activity_score": 72,
-      "downloads": 146,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 147,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "install_as": "sdmc:/switch/stremnx2/stremnx2.nro",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/stremnx2__0.3.2__stremnx-switch2.nro"
     },
@@ -2444,8 +2444,8 @@
       "category": "network",
       "stars": 6,
       "activity_score": 73,
-      "downloads": 198,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 199,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/SwitchNOW-switch2__1.3.0__SwitchNOW-switch2.nro"
     },
     {
@@ -2536,8 +2536,8 @@
       "size": 58013138,
       "stars": 1,
       "activity_score": 67,
-      "downloads": 342,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 344,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/cave-story-nxengine-evo__v2.6.5-oz__Ounce-NXEngine-Evo-2.6.5.nro"
     },
     {
@@ -2569,8 +2569,8 @@
       "category": "ports",
       "stars": 5,
       "activity_score": 70,
-      "downloads": 85,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 86,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/devilutionx__Switch-2-port__devilutionx.nro"
     },
     {
@@ -2693,8 +2693,8 @@
       "category": "ports",
       "stars": 12,
       "activity_score": 79,
-      "downloads": 598,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 599,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/dusklight__2.0.3-switch2-1__dusklight.nro"
     },
     {
@@ -2729,8 +2729,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 72,
-      "downloads": 74,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 75,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/IZDOOM__0.2.0__izdoom.nro"
     },
@@ -2778,8 +2778,8 @@
       "category": "ports",
       "stars": 20,
       "activity_score": 85,
-      "downloads": 427,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 428,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kaizhar-2126.2-kaizhar3__2126.2-kaizhar3__kaizhar.nro"
     },
     {
@@ -2925,9 +2925,9 @@
       "source": "Curated",
       "category": "ports",
       "stars": 107,
-      "activity_score": 69,
-      "downloads": 414,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "activity_score": 81,
+      "downloads": 40,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "install_as": "sdmc:/switch/nx2-brerun/nx2-brerun.nro",
       "size": 41525164,
       "published": 1797798594,
@@ -2980,8 +2980,8 @@
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
       "stars": 58,
       "activity_score": 78,
-      "downloads": 107,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 108,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "published": 1796077896
     },
     {
@@ -3024,8 +3024,8 @@
       "category": "ports",
       "stars": 5,
       "activity_score": 72,
-      "downloads": 171,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 172,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/openrct2__1.0-ounce__openrct2.nro"
     },
     {
@@ -3136,22 +3136,23 @@
       "author": "cybervisi0n",
       "description": "Port nativo de Pok?mon Platinum para Switch 2 con controles t?ctiles. Requiere una ROM volcada de tu cartucho original; el puerto prepara sus datos desde esa ROM. No incluye datos del juego.",
       "url": "https://github.com/cybervisi0n/pokeplatinum",
-      "version": "0.2.8",
-      "release_tag": "v0.2.8",
+      "version": "0.2.9",
+      "release_tag": "v0.2.9",
       "target": "sdmc:/switch/pokeplatinum",
       "category": "ports",
       "source": "Community",
       "shortcut": true,
       "asset": "release_ounce.zip",
-      "download_url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.8/release_ounce.zip",
-      "sha256": "af92d7c9468aa97067793b8cc36bce298218276f16dddb622887c95d02b06558",
-      "archive_sha256": "a6c779d6e45f166667ad68b8a59f19bd4509b76428d652810d5ef9e22c4452d3",
-      "size": 9878471,
+      "download_url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.9/release_ounce.zip",
+      "sha256": "62d4810901df25d058b8a53d9e5a4143ff1194d73fc26a0221b11e958de0f8d4",
+      "archive_sha256": "4fc85112a5617ac5ea6f895007f7e7843bd5a62bcf5f7517663be4abad2bc927",
+      "size": 9885390,
       "member": "pokeplatinum/pokeplatinum.nro",
       "stars": 174,
-      "activity_score": 80,
-      "downloads": 84,
-      "metrics_at": "2026-12-20T18:49:28Z"
+      "activity_score": 70,
+      "downloads": 4,
+      "metrics_at": "2026-12-21T00:09:47Z",
+      "published": 1797809845
     },
     {
       "name": "scummvm-s2",
@@ -3315,8 +3316,8 @@
       "category": "ports",
       "stars": 5,
       "activity_score": 73,
-      "downloads": 225,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 228,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/UnleashedRecomp__1.0.0__UnleashedRecomp.nro"
     },
     {
@@ -3340,8 +3341,8 @@
       "category": "ports",
       "stars": 181,
       "activity_score": 80,
-      "downloads": 74,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 79,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/UprisingRecompiled__0.4.2__uprising_nx.nro"
     },
@@ -3443,8 +3444,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 64,
-      "downloads": 87,
-      "metrics_at": "2026-12-20T13:47:08Z",
+      "downloads": 88,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community"
     },
     {
@@ -3468,10 +3469,10 @@
       "published": 1796947200,
       "size": 12756552,
       "protected": false,
-      "stars": 5,
+      "stars": 6,
       "activity_score": 69,
       "downloads": 58,
-      "metrics_at": "2026-12-20T18:49:28Z",
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community"
     },
     {
@@ -3497,8 +3498,8 @@
       "protected": false,
       "stars": 8,
       "activity_score": 68,
-      "downloads": 38,
-      "metrics_at": "2026-12-20T13:47:08Z",
+      "downloads": 39,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community"
     },
     {
@@ -3570,8 +3571,8 @@
       "category": "other",
       "stars": 20,
       "activity_score": 72,
-      "downloads": 42,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "downloads": 43,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Greeny__1.0.6__greeny.nro"
     },
@@ -3723,9 +3724,9 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/kanso.jpg",
       "category": "other",
       "stars": 31,
-      "activity_score": 68,
-      "downloads": 10,
-      "metrics_at": "2026-12-20T20:26:33Z",
+      "activity_score": 69,
+      "downloads": 13,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/kanso__0.2.33__kanso.nro"
     },
@@ -3852,9 +3853,9 @@
       "size": 540617,
       "protected": false,
       "stars": 13,
-      "activity_score": 76,
-      "downloads": 236,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "activity_score": 77,
+      "downloads": 238,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/ounce-mtp__0.0.4__ounce-mtp.nro"
     },
@@ -3932,8 +3933,8 @@
       "protected": false,
       "stars": 8,
       "activity_score": 65,
-      "downloads": 13,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 14,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/OunceCord__0.2.1-beta__OunceCord.nro"
     },
@@ -4196,8 +4197,8 @@
       "protected": false,
       "stars": 6,
       "activity_score": 77,
-      "downloads": 642,
-      "metrics_at": "2026-12-20T22:48:56Z",
+      "downloads": 643,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "source": "Community",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/Switch2Homebrew-Store__0.5.2__Switch2Homebrew-Store-v0.5.2.nro"
     },
@@ -4274,8 +4275,8 @@
       "category": "other",
       "stars": 1,
       "activity_score": 71,
-      "downloads": 62,
-      "metrics_at": "2026-12-19T13:24:46Z",
+      "downloads": 63,
+      "metrics_at": "2026-12-21T00:09:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/uninstalled-ButtonBreakSwitch2__1.0__ButtonBreakSwitch2.nro"
     },
     {
