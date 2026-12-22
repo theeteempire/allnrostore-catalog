@@ -189,8 +189,8 @@
       "category": "system",
       "stars": 0,
       "activity_score": 62,
-      "downloads": 36,
-      "metrics_at": "2026-12-21T23:07:59Z"
+      "downloads": 37,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "Greeny",
@@ -213,8 +213,8 @@
       "category": "other",
       "stars": 20,
       "activity_score": 73,
-      "downloads": 56,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 57,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "NxNow",
@@ -285,8 +285,8 @@
       "category": "ports",
       "stars": 188,
       "activity_score": 80,
-      "downloads": 90,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 92,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "aw-nx",
@@ -309,8 +309,8 @@
       "category": "ports",
       "stars": 18,
       "activity_score": 68,
-      "downloads": 20,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 22,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "Chiral-FTP",
@@ -357,8 +357,8 @@
       "category": "network",
       "stars": 1759,
       "activity_score": 80,
-      "downloads": 49493,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 49519,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "plume-usb",
@@ -407,8 +407,8 @@
       "protected": false,
       "stars": 25,
       "activity_score": 72,
-      "downloads": 199,
-      "metrics_at": "2026-12-21T23:07:59Z"
+      "downloads": 200,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "usbtool-ns2",
@@ -433,8 +433,8 @@
       "protected": false,
       "stars": 27,
       "activity_score": 80,
-      "downloads": 405,
-      "metrics_at": "2026-12-21T23:07:59Z"
+      "downloads": 407,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "reset-launch-version",
@@ -481,10 +481,10 @@
       "published": 1796083200,
       "size": 20666727,
       "protected": false,
-      "stars": 23,
+      "stars": 24,
       "activity_score": 80,
-      "downloads": 538,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 540,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "VersionForge",
@@ -507,8 +507,8 @@
       "protected": false,
       "stars": 18,
       "activity_score": 77,
-      "downloads": 294,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 295,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "ounce-mtp",
@@ -531,8 +531,8 @@
       "protected": false,
       "stars": 13,
       "activity_score": 77,
-      "downloads": 255,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 256,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "kaihen-updater",
@@ -555,8 +555,8 @@
       "protected": false,
       "stars": 15,
       "activity_score": 76,
-      "downloads": 192,
-      "metrics_at": "2026-12-22T02:24:27Z"
+      "downloads": 194,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "IZDOOM",
@@ -614,23 +614,23 @@
       "author": "nyathea",
       "description": "WIP Discord Client for Switch 2 (KaiHEN).",
       "url": "https://github.com/nyathea/OunceCord",
-      "version": "0.2.1-beta",
-      "release_tag": "v0.2.1-beta",
+      "version": "0.3-beta",
+      "release_tag": "v0.3-beta",
       "asset": "OunceCord.nro",
-      "download_url": "https://github.com/nyathea/OunceCord/releases/download/v0.2.1-beta/OunceCord.nro",
-      "sha256": "6c95b3f3bb23348e5927738ca5026f5c40b85ee3032b575ea83bc2103e0f5836",
+      "download_url": "https://github.com/nyathea/OunceCord/releases/download/v0.3-beta/OunceCord.nro",
+      "sha256": "8dd88ec8b62cc9915b9fc01c622963a657a51c468f4a25fb514566a99035a241",
       "shortcut": false,
       "target": "sdmc:/switch/OunceCord",
       "install_as": "sdmc:/switch/OunceCord/OunceCord.nro",
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/OunceCord.jpg",
       "category": "other",
-      "published": 1797720807,
-      "size": 29593714,
+      "published": 1797920649,
+      "size": 44789874,
       "protected": false,
       "stars": 8,
-      "activity_score": 67,
-      "downloads": 28,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "activity_score": 62,
+      "downloads": 6,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "skate3-nx2",
@@ -779,8 +779,8 @@
       "protected": false,
       "stars": 6,
       "activity_score": 77,
-      "downloads": 664,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 667,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "kaicanvas",
@@ -1105,8 +1105,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 70,
-      "downloads": 42,
-      "metrics_at": "2026-12-21T23:07:59Z"
+      "downloads": 44,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "bully-nx2",
@@ -1131,8 +1131,8 @@
       "protected": false,
       "stars": 6,
       "activity_score": 69,
-      "downloads": 61,
-      "metrics_at": "2026-12-21T19:57:06Z"
+      "downloads": 62,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "SMO-Downgrader-NS2",
@@ -1181,8 +1181,8 @@
       "protected": false,
       "stars": 1,
       "activity_score": 69,
-      "downloads": 164,
-      "metrics_at": "2026-12-21T19:57:06Z"
+      "downloads": 165,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "trishula",
@@ -1427,10 +1427,10 @@
       "published": 1797591617,
       "size": 21584069,
       "protected": false,
-      "stars": 7,
-      "activity_score": 67,
-      "downloads": 30,
-      "metrics_at": "2026-12-22T02:24:27Z"
+      "stars": 8,
+      "activity_score": 68,
+      "downloads": 31,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "ounce-dash",
@@ -1477,10 +1477,10 @@
       "published": 1797720398,
       "size": 41583008,
       "protected": false,
-      "stars": 855,
+      "stars": 857,
       "activity_score": 93,
-      "downloads": 836,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 869,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1609,8 +1609,8 @@
       "protected": false,
       "stars": 1082,
       "activity_score": 95,
-      "downloads": 4467,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 5215,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "ounce-hbmenu",

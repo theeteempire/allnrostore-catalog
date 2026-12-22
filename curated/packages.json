@@ -18,8 +18,8 @@
       "category": "system",
       "stars": 98,
       "activity_score": 87,
-      "downloads": 1224,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 1233,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "brewstore",
@@ -39,8 +39,8 @@
       "category": "system",
       "stars": 36,
       "activity_score": 84,
-      "downloads": 291,
-      "metrics_at": "2026-12-22T05:26:39Z",
+      "downloads": 294,
+      "metrics_at": "2026-12-22T09:32:51Z",
       "size": 1056064,
       "published": 1797362876
     },
@@ -62,8 +62,8 @@
       "category": "system",
       "stars": 20,
       "activity_score": 86,
-      "downloads": 577,
-      "metrics_at": "2026-12-22T05:26:39Z",
+      "downloads": 578,
+      "metrics_at": "2026-12-22T09:32:51Z",
       "size": 21403221,
       "published": 1796391229
     },
@@ -83,10 +83,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/game-vault.jpg",
       "source": "Curated",
       "category": "system",
-      "stars": 68,
+      "stars": 69,
       "activity_score": 84,
       "downloads": 722,
-      "metrics_at": "2026-12-21T23:07:59Z"
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "iz2s-cheese",
@@ -107,8 +107,8 @@
       "category": "system",
       "stars": 17,
       "activity_score": 79,
-      "downloads": 108,
-      "metrics_at": "2026-12-22T05:26:39Z",
+      "downloads": 109,
+      "metrics_at": "2026-12-22T09:32:51Z",
       "published": 1797161555
     },
     {
@@ -152,8 +152,8 @@
       "category": "system",
       "stars": 46,
       "activity_score": 90,
-      "downloads": 1109,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 1113,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "Moader",
@@ -198,8 +198,8 @@
       "published": 1796855976,
       "stars": 91,
       "activity_score": 90,
-      "downloads": 667,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 669,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "nhse",
@@ -379,8 +379,8 @@
       "category": "emulator",
       "stars": 32,
       "activity_score": 89,
-      "downloads": 1194,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 1195,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "mgba",
@@ -491,8 +491,8 @@
       "published": 1796362950,
       "stars": 46,
       "activity_score": 88,
-      "downloads": 667,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 670,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "allnrostore",
@@ -515,8 +515,8 @@
       "protected": true,
       "stars": 2,
       "activity_score": 66,
-      "downloads": 10,
-      "metrics_at": "2026-12-21T23:07:59Z"
+      "downloads": 11,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "sw2nes",
@@ -560,8 +560,8 @@
       "category": "emulator",
       "stars": 18,
       "activity_score": 83,
-      "downloads": 353,
-      "metrics_at": "2026-12-22T05:26:39Z",
+      "downloads": 356,
+      "metrics_at": "2026-12-22T09:32:51Z",
       "published": 1796768990
     },
     {
@@ -627,9 +627,9 @@
       "source": "Curated",
       "category": "emulator",
       "stars": 194,
-      "activity_score": 88,
-      "downloads": 174,
-      "metrics_at": "2026-12-22T05:26:39Z",
+      "activity_score": 89,
+      "downloads": 182,
+      "metrics_at": "2026-12-22T09:32:51Z",
       "size": 90418688,
       "published": 1797552789
     },
@@ -931,9 +931,9 @@
       "source": "Curated",
       "category": "network",
       "stars": 42,
-      "activity_score": 84,
-      "downloads": 230,
-      "metrics_at": "2026-12-22T05:26:39Z",
+      "activity_score": 85,
+      "downloads": 237,
+      "metrics_at": "2026-12-22T09:32:51Z",
       "size": 489416,
       "published": 1797507985
     },
@@ -998,10 +998,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/super-moonlight.jpg",
       "source": "Curated",
       "category": "network",
-      "stars": 24,
+      "stars": 25,
       "activity_score": 77,
       "downloads": 193,
-      "metrics_at": "2026-12-21T15:50:09Z"
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "BeatsaberNS2",
@@ -1101,8 +1101,8 @@
       "category": "ports",
       "stars": 16,
       "activity_score": 76,
-      "downloads": 42,
-      "metrics_at": "2026-12-22T03:59:09Z",
+      "downloads": 43,
+      "metrics_at": "2026-12-22T09:32:51Z",
       "install_as": "sdmc:/switch/kaikart/kaikart.nro",
       "size": 2349978,
       "published": 1797633120
@@ -1212,8 +1212,8 @@
       "category": "ports",
       "stars": 113,
       "activity_score": 87,
-      "downloads": 185,
-      "metrics_at": "2026-12-22T05:26:39Z",
+      "downloads": 192,
+      "metrics_at": "2026-12-22T09:32:51Z",
       "install_as": "sdmc:/switch/nx2-brerun/nx2-brerun.nro",
       "size": 41525164,
       "published": 1797798594
@@ -1498,9 +1498,9 @@
       "published": 1797417815,
       "size": 22361205,
       "stars": 27,
-      "activity_score": 83,
-      "downloads": 236,
-      "metrics_at": "2026-12-22T05:26:39Z",
+      "activity_score": 84,
+      "downloads": 237,
+      "metrics_at": "2026-12-22T09:32:51Z",
       "source": "Curated",
       "shortcut": true
     },
@@ -1525,8 +1525,8 @@
       "published": 1795105954,
       "stars": 22,
       "activity_score": 79,
-      "metrics_at": "2026-12-22T05:26:39Z",
-      "downloads": 373
+      "metrics_at": "2026-12-22T09:32:51Z",
+      "downloads": 374
     },
     {
       "name": "local-update-tool",
@@ -1545,10 +1545,10 @@
       "category": "system",
       "size": 559301,
       "published": 1796253465,
-      "stars": 39,
+      "stars": 40,
       "activity_score": 87,
-      "downloads": 442,
-      "metrics_at": "2026-12-22T03:59:09Z"
+      "downloads": 444,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "firefox-ounce",
@@ -1570,9 +1570,9 @@
       "size": 40351709,
       "published": 1796335710,
       "stars": 10,
-      "activity_score": 80,
-      "downloads": 236,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "activity_score": 81,
+      "downloads": 237,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "nx2-exfat-installer",
@@ -1611,9 +1611,9 @@
       "target": "sdmc:/switch/NS2xUSBDirect",
       "install_as": "sdmc:/switch/NS2xUSBDirect/NS2xUSBDirect.nro",
       "stars": 17,
-      "metrics_at": "2026-12-22T05:26:39Z",
+      "metrics_at": "2026-12-22T09:32:51Z",
       "activity_score": 84,
-      "downloads": 551
+      "downloads": 556
     },
     {
       "name": "seedswap",
@@ -1631,10 +1631,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/seedswap.jpg",
       "source": "Curated",
       "category": "system",
-      "stars": 151,
-      "activity_score": 84,
-      "downloads": 70,
-      "metrics_at": "2026-12-22T05:26:39Z",
+      "stars": 152,
+      "activity_score": 86,
+      "downloads": 114,
+      "metrics_at": "2026-12-22T09:32:51Z",
       "size": 2574430,
       "published": 1797893259
     },
@@ -1656,8 +1656,8 @@
       "category": "system",
       "stars": 29,
       "activity_score": 84,
-      "downloads": 307,
-      "metrics_at": "2026-12-22T05:26:39Z"
+      "downloads": 308,
+      "metrics_at": "2026-12-22T09:32:51Z"
     },
     {
       "name": "gamegear-switch2",
