@@ -18,8 +18,8 @@
       "category": "system",
       "stars": 98,
       "activity_score": 87,
-      "downloads": 1249,
-      "metrics_at": "2026-12-22T17:14:24Z"
+      "downloads": 1254,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "brewstore",
@@ -39,8 +39,8 @@
       "category": "system",
       "stars": 36,
       "activity_score": 84,
-      "downloads": 313,
-      "metrics_at": "2026-12-22T17:14:24Z",
+      "downloads": 315,
+      "metrics_at": "2026-12-22T19:29:03Z",
       "size": 1056064,
       "published": 1797362876
     },
@@ -62,8 +62,8 @@
       "category": "system",
       "stars": 20,
       "activity_score": 86,
-      "downloads": 593,
-      "metrics_at": "2026-12-22T17:14:24Z",
+      "downloads": 595,
+      "metrics_at": "2026-12-22T19:29:03Z",
       "size": 21403221,
       "published": 1796391229
     },
@@ -152,8 +152,8 @@
       "category": "system",
       "stars": 46,
       "activity_score": 90,
-      "downloads": 1117,
-      "metrics_at": "2026-12-22T17:14:24Z"
+      "downloads": 1121,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "Moader",
@@ -198,8 +198,8 @@
       "published": 1796855976,
       "stars": 91,
       "activity_score": 90,
-      "downloads": 677,
-      "metrics_at": "2026-12-22T17:14:24Z"
+      "downloads": 680,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "nhse",
@@ -313,8 +313,8 @@
       "category": "system",
       "stars": 26,
       "activity_score": 80,
-      "downloads": 90,
-      "metrics_at": "2026-12-22T17:14:24Z",
+      "downloads": 91,
+      "metrics_at": "2026-12-22T19:29:03Z",
       "install_as": "sdmc:/switch/Switch2-HBmenu-Home.nro",
       "published": 1796847228
     },
@@ -357,8 +357,8 @@
       "category": "emulator",
       "stars": 22,
       "activity_score": 81,
-      "downloads": 590,
-      "metrics_at": "2026-12-22T17:14:24Z"
+      "downloads": 591,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "eden-switch2",
@@ -379,8 +379,8 @@
       "category": "emulator",
       "stars": 32,
       "activity_score": 89,
-      "downloads": 1201,
-      "metrics_at": "2026-12-22T17:14:24Z"
+      "downloads": 1203,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "mgba",
@@ -442,8 +442,8 @@
       "category": "emulator",
       "stars": 4,
       "activity_score": 74,
-      "downloads": 333,
-      "metrics_at": "2026-12-22T13:26:47Z"
+      "downloads": 334,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "psp2i",
@@ -491,8 +491,8 @@
       "published": 1796362950,
       "stars": 46,
       "activity_score": 88,
-      "downloads": 679,
-      "metrics_at": "2026-12-22T17:14:24Z"
+      "downloads": 685,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "allnrostore",
@@ -537,8 +537,8 @@
       "category": "emulator",
       "stars": 25,
       "activity_score": 81,
-      "downloads": 173,
-      "metrics_at": "2026-12-22T17:14:24Z",
+      "downloads": 174,
+      "metrics_at": "2026-12-22T19:29:03Z",
       "published": 1796768979
     },
     {
@@ -628,8 +628,8 @@
       "category": "emulator",
       "stars": 194,
       "activity_score": 89,
-      "downloads": 190,
-      "metrics_at": "2026-12-22T17:14:24Z",
+      "downloads": 195,
+      "metrics_at": "2026-12-22T19:29:03Z",
       "size": 90418688,
       "published": 1797552789
     },
@@ -716,10 +716,10 @@
       "category": "media",
       "stars": 17,
       "activity_score": 83,
-      "metrics_at": "2026-12-22T17:14:24Z",
+      "metrics_at": "2026-12-22T19:29:03Z",
       "size": 46332206,
       "published": 1796671247,
-      "downloads": 332,
+      "downloads": 333,
       "install_as": "sdmc:/switch/kaitube-beta0.0.2.nro"
     },
     {
@@ -740,8 +740,8 @@
       "category": "media",
       "stars": 13,
       "activity_score": 82,
-      "downloads": 247,
-      "metrics_at": "2026-12-22T13:26:47Z"
+      "downloads": 248,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "nx2-torrent-player",
@@ -803,9 +803,9 @@
       "source": "Curated",
       "category": "media",
       "stars": 6,
-      "activity_score": 78,
+      "activity_score": 73,
       "downloads": 195,
-      "metrics_at": "2026-12-22T13:26:47Z"
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "uninstalled-switch2iptv",
@@ -825,8 +825,8 @@
       "category": "media",
       "stars": 4,
       "activity_score": 72,
-      "downloads": 186,
-      "metrics_at": "2026-12-22T13:26:47Z"
+      "downloads": 187,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "akira",
@@ -847,8 +847,8 @@
       "category": "network",
       "stars": 24,
       "activity_score": 81,
-      "downloads": 153,
-      "metrics_at": "2026-12-22T17:14:24Z",
+      "downloads": 154,
+      "metrics_at": "2026-12-22T19:29:03Z",
       "published": 1797246961
     },
     {
@@ -911,8 +911,8 @@
       "category": "network",
       "stars": 10,
       "activity_score": 75,
-      "downloads": 186,
-      "metrics_at": "2026-12-21T23:07:59Z"
+      "downloads": 187,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "ouncemtp",
@@ -932,8 +932,8 @@
       "category": "network",
       "stars": 42,
       "activity_score": 85,
-      "downloads": 247,
-      "metrics_at": "2026-12-22T17:14:24Z",
+      "downloads": 251,
+      "metrics_at": "2026-12-22T19:29:03Z",
       "size": 489416,
       "published": 1797507985
     },
@@ -1000,8 +1000,8 @@
       "category": "network",
       "stars": 25,
       "activity_score": 77,
-      "downloads": 196,
-      "metrics_at": "2026-12-22T17:14:24Z"
+      "downloads": 198,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "BeatsaberNS2",
@@ -1080,8 +1080,8 @@
       "category": "ports",
       "stars": 12,
       "activity_score": 79,
-      "downloads": 613,
-      "metrics_at": "2026-12-22T13:26:47Z"
+      "downloads": 615,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "KaiKart-0.4.1",
@@ -1126,8 +1126,8 @@
       "category": "ports",
       "stars": 20,
       "activity_score": 80,
-      "downloads": 444,
-      "metrics_at": "2026-12-22T13:26:47Z"
+      "downloads": 446,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "lswtcs-sx2",
@@ -1191,8 +1191,8 @@
       "category": "ports",
       "stars": 6,
       "activity_score": 69,
-      "downloads": 70,
-      "metrics_at": "2026-12-21T05:55:40Z"
+      "downloads": 71,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "nx2-brerun",
@@ -1212,8 +1212,8 @@
       "category": "ports",
       "stars": 113,
       "activity_score": 87,
-      "downloads": 211,
-      "metrics_at": "2026-12-22T17:14:24Z",
+      "downloads": 218,
+      "metrics_at": "2026-12-22T19:29:03Z",
       "install_as": "sdmc:/switch/nx2-brerun/nx2-brerun.nro",
       "size": 41525164,
       "published": 1797798594
@@ -1392,8 +1392,8 @@
       "category": "emulator",
       "stars": 16,
       "activity_score": 76,
-      "downloads": 184,
-      "metrics_at": "2026-12-22T11:49:39Z"
+      "downloads": 185,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "uninstalled-ButtonBreakSwitch2",
@@ -1547,8 +1547,8 @@
       "published": 1796253465,
       "stars": 41,
       "activity_score": 87,
-      "downloads": 447,
-      "metrics_at": "2026-12-22T17:14:24Z"
+      "downloads": 448,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "firefox-ounce",
@@ -1611,9 +1611,9 @@
       "target": "sdmc:/switch/NS2xUSBDirect",
       "install_as": "sdmc:/switch/NS2xUSBDirect/NS2xUSBDirect.nro",
       "stars": 17,
-      "metrics_at": "2026-12-22T17:14:24Z",
+      "metrics_at": "2026-12-22T19:29:03Z",
       "activity_score": 85,
-      "downloads": 563
+      "downloads": 564
     },
     {
       "name": "seedswap",
@@ -1621,22 +1621,22 @@
       "author": "Hinoaaaaaf212",
       "description": "Play Switch 1 games on a Switch 2 by running them in place of Seedsow Lullaby or another installed Switch 1 game, or put them on the HOME menu with their own icon. Needs firmware 23.0.1 and kaiHEN 20261201.1. Requires your own legally dumped games/keys; can modify saves/files and carries ban/brick risk per upstream.",
       "url": "https://github.com/Hinoaaaaaf212/SeedSwap",
-      "version": "1.12.0",
-      "release_tag": "v1.12.0",
+      "version": "1.13.0",
+      "release_tag": "v1.13.0",
       "asset": "seedswap.nro",
-      "download_url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.12.0/seedswap.nro",
-      "sha256": "25b82d888c113c8bbe7361bc2ede20569849465bd3bd09abe1db0d6052a79740",
+      "download_url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/download/v1.13.0/seedswap.nro",
+      "sha256": "6ff3d028c55fc395e8bc595067ff11a3ced077e16ce0c1ffdb76099bcffd05e2",
       "shortcut": true,
       "target": "sdmc:/switch/seedswap",
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/seedswap.jpg",
       "source": "Curated",
       "category": "system",
       "stars": 153,
-      "activity_score": 88,
-      "downloads": 223,
-      "metrics_at": "2026-12-22T17:14:24Z",
-      "size": 2574430,
-      "published": 1797893259
+      "activity_score": 81,
+      "downloads": 30,
+      "metrics_at": "2026-12-22T19:29:03Z",
+      "size": 2623582,
+      "published": 1797960869
     },
     {
       "name": "blacklist-manager",
@@ -1656,8 +1656,8 @@
       "category": "system",
       "stars": 30,
       "activity_score": 85,
-      "downloads": 322,
-      "metrics_at": "2026-12-22T17:14:24Z"
+      "downloads": 327,
+      "metrics_at": "2026-12-22T19:29:03Z"
     },
     {
       "name": "gamegear-switch2",
