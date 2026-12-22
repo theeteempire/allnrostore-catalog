@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_version": "2.3.0",
-  "updated_at": "2026-12-22T23:14:49Z",
+  "updated_at": "2026-12-22T23:39:13Z",
   "count": 188,
   "categories": [
     {
@@ -36,12 +36,12 @@
       "author": "theeteempire",
       "description": "Switch 2 homebrew store. Installs apps to /switch so hbMenu and kaiHEN see them, updates each app in place, and can update itself from this catalog. Install/update results and errors are written to /allnrostore/allnrostore.log.",
       "url": "https://github.com/theeteempire/allnrostore",
-      "version": "5.0.3",
-      "release_tag": "v5.0.3",
-      "asset": "allnrostore-v5.0.3.nro",
-      "download_url": "https://github.com/theeteempire/allnrostore/releases/download/v5.0.3/allnrostore-v5.0.3.nro",
-      "sha256": "242e0e2ad7de9d6e7fa3296f896c582e53d984d4063968297afac5273877908b",
-      "size": 1062847,
+      "version": "5.0.4",
+      "release_tag": "v5.0.4",
+      "asset": "allnrostore-v5.0.4.nro",
+      "download_url": "https://github.com/theeteempire/allnrostore/releases/download/v5.0.4/allnrostore-v5.0.4.nro",
+      "sha256": "5a19c8d7cf62dfab626e2589fa189dcd3f2c0bc22b19da500d953be786edbd54",
+      "size": 1079231,
       "shortcut": false,
       "target": "sdmc:/switch/allnrostore",
       "install_as": "sdmc:/switch/allnrostore/allnrostore.nro",
@@ -53,7 +53,7 @@
       "activity_score": 67,
       "downloads": 13,
       "metrics_at": "2026-12-22T22:27:01Z",
-      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__5.0.3__allnrostore-v5.0.3.nro"
+      "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/allnrostore__5.0.4__allnrostore-v5.0.4.nro"
     },
     {
       "name": "blacklist-manager",
