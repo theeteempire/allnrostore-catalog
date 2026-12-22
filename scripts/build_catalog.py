@@ -53,7 +53,7 @@ def safe_member(value: str) -> bool:
         return False
     if ".." in value or "\\" in value or ":" in value:
         return False
-    return value.lower().endswith(".nro")
+    return value.lower().endswith(".nro") or value.lower().endswith(".nso")
 
 
 def safe_sd_path(value: str) -> bool:
@@ -71,6 +71,8 @@ def safe_target(value: str) -> bool:
         return True
     if not safe_sd_path(value):
         return False
+    if value.startswith("sdmc:/kaihen/plugins/"):
+        return bool(re.fullmatch(r"sdmc:/kaihen/plugins/[a-z][a-z0-9_-]{0,47}", value))
     return value.startswith("sdmc:/switch/") or value.startswith("sdmc:/iz2s/")
 
 
@@ -93,7 +95,8 @@ def derived_path(package: dict) -> str:
         target = "sdmc:/switch"
     basename = install_as or str(package.get("member") or package.get("asset") or "")
     basename = basename.rsplit("/", 1)[-1]
-    if not basename.lower().endswith(".nro"):
+    is_plugin = str(package.get("kind") or package.get("type") or "").lower() in {"kaihen-plugin", "kaihen_plugin"}
+    if not basename.lower().endswith(".nro") and not (is_plugin and basename.lower().endswith(".nso")):
         return ""
     return f"{target}/{basename}".lower()
 
@@ -164,6 +167,27 @@ def validate(entries: list[dict]) -> list[str]:
         asset = str(package.get("asset") or "")
         sha = str(package.get("sha256") or "")
         variant = str(package.get("variant") or "")
+        kind = str(package.get("kind") or package.get("type") or "")
+        is_plugin = kind.lower() in {"kaihen-plugin", "kaihen_plugin"}
+        plugin_name = str(package.get("plugin_name") or "")
+        if is_plugin:
+            if not re.fullmatch(r"[a-z][a-z0-9_-]{0,47}", plugin_name):
+                errors.append(f"{label}: kaihen plugin_name invalid")
+            expected_target = f"sdmc:/kaihen/plugins/{plugin_name}"
+            if str(package.get("target") or "").lower() != expected_target:
+                errors.append(f"{label}: kaihen plugin target must be {expected_target}")
+            if "atmosphere/" in download.lower() or "atmosphere/" in asset.lower():
+                errors.append(f"{label}: kaihen plugin rejects Atmosphere paths")
+            if asset.lower().endswith(".elf") or member.lower().endswith(".elf"):
+                errors.append(f"{label}: kaihen plugin rejects .elf")
+            if "switch 1 only" in str(package.get("description") or "").lower():
+                errors.append(f"{label}: kaihen plugin rejects Switch 1 only")
+            if member and not member.lower().endswith(".nso"):
+                errors.append(f"{label}: kaihen plugin member must be .nso")
+            if not member and not download.lower().endswith(".nso"):
+                errors.append(f"{label}: kaihen plugin download must be .nso or archive with .nso member")
+            if member and not str(package.get("archive_sha256") or ""):
+                errors.append(f"{label}: kaihen plugin member requires archive_sha256")
 
         if not local_only:
             for key in DISTRIBUTION_REQUIRED:
@@ -173,7 +197,7 @@ def validate(entries: list[dict]) -> list[str]:
                 errors.append(f"{label}: member requires an archive download_url")
             if member and not safe_member(member):
                 errors.append(f"{label}: invalid archive member")
-            if not member and not download.lower().endswith(".nro"):
+            if not member and not download.lower().endswith(".nro") and not is_plugin:
                 errors.append(f"{label}: download_url is not a direct .nro")
             if member and not str(package.get("archive_sha256") or ""):
                 errors.append(f"{label}: member requires archive_sha256")
