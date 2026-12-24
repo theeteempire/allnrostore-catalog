@@ -92,9 +92,9 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/nx2-ps5-save-sync.jpg",
       "category": "other",
       "stars": 3,
-      "activity_score": 59,
-      "downloads": 4,
-      "metrics_at": "2026-12-23T18:12:39Z"
+      "activity_score": 60,
+      "downloads": 5,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "LunaNX",
@@ -213,8 +213,8 @@
       "category": "other",
       "stars": 20,
       "activity_score": 67,
-      "downloads": 11,
-      "metrics_at": "2026-12-24T11:56:28Z"
+      "downloads": 12,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "NxNow",
@@ -270,23 +270,23 @@
       "author": "Angle-Brackets",
       "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
       "url": "https://github.com/Angle-Brackets/UprisingRecompiled",
-      "version": "0.4.2",
-      "release_tag": "v0.4.2",
+      "version": "0.4.3",
+      "release_tag": "v0.4.3",
       "asset": "uprising_nx.nro",
-      "download_url": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/download/v0.4.2/uprising_nx.nro",
-      "sha256": "1b52b20d83758ef7fc893814d68fcbc44ba232770bcbe012a2a03b9e4d9584c7",
+      "download_url": "https://github.com/Angle-Brackets/UprisingRecompiled/releases/download/v0.4.3/uprising_nx.nro",
+      "sha256": "3dda3ab6c8c90f663b0efd13e74aeff92bb71a1f857805fcc06452d8fefbc889",
       "shortcut": false,
       "target": "sdmc:/switch/UprisingRecompiled",
       "install_as": "sdmc:/switch/UprisingRecompiled/uprising_nx.nro",
       "protected": false,
-      "published": 1797554919,
-      "size": 23855229,
+      "published": 1798114262,
+      "size": 23896189,
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/UprisingRecompiled.jpg",
       "category": "ports",
-      "stars": 191,
-      "activity_score": 81,
-      "downloads": 118,
-      "metrics_at": "2026-12-24T09:48:59Z"
+      "stars": 192,
+      "activity_score": 73,
+      "downloads": 11,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "aw-nx",
@@ -309,8 +309,8 @@
       "category": "ports",
       "stars": 18,
       "activity_score": 72,
-      "downloads": 66,
-      "metrics_at": "2026-12-24T11:56:28Z"
+      "downloads": 69,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "Chiral-FTP",
@@ -333,8 +333,8 @@
       "category": "network",
       "stars": 23,
       "activity_score": 75,
-      "downloads": 113,
-      "metrics_at": "2026-12-23T21:02:27Z"
+      "downloads": 114,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "Moonlight-Switch",
@@ -357,8 +357,8 @@
       "category": "network",
       "stars": 1760,
       "activity_score": 80,
-      "downloads": 50175,
-      "metrics_at": "2026-12-24T11:56:28Z"
+      "downloads": 50261,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "plume-usb",
@@ -381,8 +381,8 @@
       "protected": false,
       "stars": 34,
       "activity_score": 76,
-      "downloads": 516,
-      "metrics_at": "2026-12-24T09:48:59Z"
+      "downloads": 517,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "nxhid",
@@ -433,8 +433,8 @@
       "protected": false,
       "stars": 28,
       "activity_score": 81,
-      "downloads": 451,
-      "metrics_at": "2026-12-24T11:56:28Z"
+      "downloads": 454,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "reset-launch-version",
@@ -459,8 +459,8 @@
       "protected": false,
       "stars": 26,
       "activity_score": 76,
-      "downloads": 451,
-      "metrics_at": "2026-12-24T11:56:28Z"
+      "downloads": 453,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "JKSV-NS2",
@@ -483,8 +483,8 @@
       "protected": false,
       "stars": 25,
       "activity_score": 81,
-      "downloads": 581,
-      "metrics_at": "2026-12-24T09:48:59Z"
+      "downloads": 595,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "VersionForge",
@@ -507,8 +507,8 @@
       "protected": false,
       "stars": 18,
       "activity_score": 78,
-      "downloads": 319,
-      "metrics_at": "2026-12-24T09:48:59Z"
+      "downloads": 324,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "ounce-mtp",
@@ -531,8 +531,8 @@
       "protected": false,
       "stars": 13,
       "activity_score": 77,
-      "downloads": 282,
-      "metrics_at": "2026-12-24T09:48:59Z"
+      "downloads": 283,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "kaihen-updater",
@@ -555,8 +555,8 @@
       "protected": false,
       "stars": 17,
       "activity_score": 76,
-      "downloads": 219,
-      "metrics_at": "2026-12-24T11:56:28Z"
+      "downloads": 225,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "IZDOOM",
@@ -579,8 +579,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 72,
-      "downloads": 92,
-      "metrics_at": "2026-12-24T11:56:28Z"
+      "downloads": 93,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "kodi-ns2",
@@ -605,8 +605,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 74,
-      "downloads": 140,
-      "metrics_at": "2026-12-24T11:56:28Z"
+      "downloads": 142,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "OunceCord",
@@ -629,8 +629,8 @@
       "protected": false,
       "stars": 8,
       "activity_score": 69,
-      "downloads": 50,
-      "metrics_at": "2026-12-24T11:56:28Z"
+      "downloads": 52,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "skate3-nx2",
@@ -653,10 +653,10 @@
       "published": 1795305600,
       "size": 52716821,
       "protected": false,
-      "stars": 8,
-      "activity_score": 66,
-      "downloads": 89,
-      "metrics_at": "2026-12-24T11:56:28Z"
+      "stars": 9,
+      "activity_score": 67,
+      "downloads": 91,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "KaiMods",
@@ -707,8 +707,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 68,
-      "downloads": 23,
-      "metrics_at": "2026-12-24T02:13:08Z"
+      "downloads": 24,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "kaiupdater",
@@ -731,8 +731,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 73,
-      "downloads": 100,
-      "metrics_at": "2026-12-24T09:48:59Z"
+      "downloads": 103,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "nx2-layered",
@@ -779,8 +779,8 @@
       "protected": false,
       "stars": 6,
       "activity_score": 77,
-      "downloads": 690,
-      "metrics_at": "2026-12-24T11:56:28Z"
+      "downloads": 696,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "kaicanvas",
@@ -803,8 +803,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 68,
-      "downloads": 69,
-      "metrics_at": "2026-12-24T02:13:08Z"
+      "downloads": 70,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "switch2-modbridge",
@@ -829,8 +829,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 66,
-      "downloads": 168,
-      "metrics_at": "2026-12-23T23:30:13Z"
+      "downloads": 169,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "balatro-switch2",
@@ -905,8 +905,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 72,
-      "downloads": 188,
-      "metrics_at": "2026-12-24T09:48:59Z"
+      "downloads": 191,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "kaijisho",
@@ -1003,8 +1003,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 68,
-      "downloads": 78,
-      "metrics_at": "2026-12-24T09:48:59Z"
+      "downloads": 81,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "UZDoom-NX2",
@@ -1131,8 +1131,8 @@
       "protected": false,
       "stars": 7,
       "activity_score": 71,
-      "downloads": 78,
-      "metrics_at": "2026-12-24T09:48:59Z"
+      "downloads": 79,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "SMO-Downgrader-NS2",
@@ -1181,8 +1181,8 @@
       "protected": false,
       "stars": 1,
       "activity_score": 65,
-      "downloads": 185,
-      "metrics_at": "2026-12-24T11:56:28Z"
+      "downloads": 187,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "trishula",
@@ -1429,8 +1429,8 @@
       "protected": false,
       "stars": 10,
       "activity_score": 69,
-      "downloads": 35,
-      "metrics_at": "2026-12-24T09:48:59Z"
+      "downloads": 37,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "ounce-dash",
@@ -1477,10 +1477,10 @@
       "published": 1797720398,
       "size": 41583008,
       "protected": false,
-      "stars": 872,
+      "stars": 876,
       "activity_score": 95,
-      "downloads": 1412,
-      "metrics_at": "2026-12-24T11:56:28Z"
+      "downloads": 1466,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1505,8 +1505,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 66,
-      "downloads": 152,
-      "metrics_at": "2026-12-24T02:13:08Z"
+      "downloads": 153,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "sm64ex-alo-s2",
@@ -1531,8 +1531,8 @@
       "protected": false,
       "stars": 4,
       "activity_score": 69,
-      "downloads": 363,
-      "metrics_at": "2026-12-24T09:48:59Z"
+      "downloads": 364,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "ouncetato",
@@ -1583,8 +1583,8 @@
       "protected": false,
       "stars": 1,
       "activity_score": 59,
-      "downloads": 37,
-      "metrics_at": "2026-12-24T02:13:08Z"
+      "downloads": 38,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "sphaira",
@@ -1592,25 +1592,25 @@
       "author": "NaGaa95",
       "description": "Homebrew menu replacement for Nintendo Switch and Switch 2 (kaiHEN): browse and launch .nro apps, file manager, and install NSP/XCI/NSZ/XCZ packages. This entry installs the official NX2 (libounce) build from the release ZIP.",
       "url": "https://github.com/NaGaa95/sphaira",
-      "version": "1.1.5",
-      "release_tag": "1.1.5",
+      "version": "1.1.6",
+      "release_tag": "1.1.6",
       "asset": "sphaira.zip",
-      "download_url": "https://github.com/NaGaa95/sphaira/releases/download/1.1.5/sphaira.zip",
-      "sha256": "a747e14563373d9ee1ee7fb356f68c3619a329ec61d995b593ef0ce43b993fab",
+      "download_url": "https://github.com/NaGaa95/sphaira/releases/download/1.1.6/sphaira.zip",
+      "sha256": "7270bc52e760089c49d5cf430c035a0283c4e281dd44edcd26806809e42916f2",
       "shortcut": true,
       "target": "sdmc:/switch/sphaira",
       "install_as": "sdmc:/switch/sphaira/sphaira.nro",
       "member": "nx2/switch/sphaira/sphaira.nro",
-      "archive_sha256": "0d0ba4af8d279faf4719e17892692bb1a3e25ed85ab580638d05f0919d1af926",
+      "archive_sha256": "872b5ae6c19cefd48c9c029a54137116c91898b9a5f54812f60882002a990e64",
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/sphaira.jpg",
       "category": "system",
-      "published": 1797871826,
-      "size": 9024840,
+      "published": 1798127891,
+      "size": 9179013,
       "protected": false,
-      "stars": 1089,
-      "activity_score": 95,
-      "downloads": 16227,
-      "metrics_at": "2026-12-24T11:56:28Z"
+      "stars": 1091,
+      "activity_score": 91,
+      "downloads": 462,
+      "metrics_at": "2026-12-24T16:59:52Z"
     },
     {
       "name": "ounce-hbmenu",
