@@ -96,8 +96,8 @@
       "member": "GravityRush-NX2-v1.0.0/switch/gravityrush/GravityRush.nro",
       "stars": 8,
       "activity_score": 68,
-      "downloads": 153,
-      "metrics_at": "2026-12-23T21:02:27Z"
+      "downloads": 154,
+      "metrics_at": "2026-12-24T02:13:08Z"
     },
     {
       "name": "lost-odyssey-recomp",
@@ -141,9 +141,9 @@
       "size": 15755714,
       "stars": 9,
       "activity_score": 74,
-      "metrics_at": "2026-12-23T23:30:13Z",
+      "metrics_at": "2026-12-24T02:13:08Z",
       "published": 1795825464,
-      "downloads": 166
+      "downloads": 167
     },
     {
       "name": "donkey-kong-country-3",
@@ -163,9 +163,9 @@
       "size": 13054303,
       "stars": 11,
       "activity_score": 73,
-      "metrics_at": "2026-12-23T23:30:13Z",
+      "metrics_at": "2026-12-24T02:13:08Z",
       "published": 1795909084,
-      "downloads": 113
+      "downloads": 114
     },
     {
       "name": "metroid-zero-mission-nx",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 67,
-      "downloads": 211,
-      "metrics_at": "2026-12-23T21:02:27Z"
+      "downloads": 214,
+      "metrics_at": "2026-12-24T02:13:08Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 71,
-      "metrics_at": "2026-12-23T21:02:27Z",
+      "metrics_at": "2026-12-24T02:13:08Z",
       "published": 1796250808,
-      "downloads": 101
+      "downloads": 104
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -275,8 +275,8 @@
       "size": 24994521,
       "stars": 4,
       "activity_score": 67,
-      "downloads": 187,
-      "metrics_at": "2026-12-23T21:02:27Z"
+      "downloads": 188,
+      "metrics_at": "2026-12-24T02:13:08Z"
     },
     {
       "name": "gamepad-media-center-aggregator",
@@ -298,8 +298,8 @@
       "member": "GMCA-switch2.nro",
       "stars": 174,
       "activity_score": 78,
-      "downloads": 208,
-      "metrics_at": "2026-12-23T23:30:13Z"
+      "downloads": 210,
+      "metrics_at": "2026-12-24T02:13:08Z"
     },
     {
       "name": "force-internal-speakers",
@@ -319,8 +319,8 @@
       "size": 364711,
       "stars": 3,
       "activity_score": 68,
-      "downloads": 259,
-      "metrics_at": "2026-12-23T21:02:27Z"
+      "downloads": 260,
+      "metrics_at": "2026-12-24T02:13:08Z"
     },
     {
       "name": "openrac",
@@ -372,23 +372,23 @@
       "author": "HDErick",
       "description": "Reimplementación del motor de Call of Duty: Black Ops.",
       "url": "https://github.com/HDErick/OpenBLOPS-NX",
-      "version": "1.1.1",
-      "release_tag": "1.1.1",
+      "version": "1.2.0",
+      "release_tag": "1.2.0",
       "target": "sdmc:/switch/OpenBLOPS-NX2",
       "category": "ports",
       "source": "Community",
       "shortcut": true,
       "asset": "OpenBLOPS-NX2.zip",
-      "download_url": "https://github.com/HDErick/OpenBLOPS-NX/releases/download/1.1.1/OpenBLOPS-NX2.zip",
-      "sha256": "f23a2c42d08edad469b7b8594aee4f31f4e1bbb981cd664175128f79812a0442",
-      "archive_sha256": "93736798fe23606f8a04412dc154b4d24e9054f5410ae05b54302159b2493d9b",
-      "size": 28124513,
+      "download_url": "https://github.com/HDErick/OpenBLOPS-NX/releases/download/1.2.0/OpenBLOPS-NX2.zip",
+      "sha256": "ad43b765664658d51e470ede0d36895a5c6382518f8ab2cd79530cb79724cae4",
+      "archive_sha256": "609429104ee1801e1ed4e9eb64d646610efe2439966cfe5d601db4d272b75e43",
+      "size": 28663955,
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
       "stars": 59,
-      "activity_score": 79,
-      "downloads": 134,
-      "metrics_at": "2026-12-23T23:30:13Z",
-      "published": 1796077896
+      "activity_score": 68,
+      "downloads": 6,
+      "metrics_at": "2026-12-24T02:13:08Z",
+      "published": 1798069826
     }
   ]
 }
