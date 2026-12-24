@@ -141,9 +141,9 @@
       "size": 15755714,
       "stars": 9,
       "activity_score": 74,
-      "metrics_at": "2026-12-24T11:56:28Z",
+      "metrics_at": "2026-12-24T21:55:23Z",
       "published": 1795825464,
-      "downloads": 171
+      "downloads": 173
     },
     {
       "name": "donkey-kong-country-3",
@@ -163,9 +163,9 @@
       "size": 13054303,
       "stars": 11,
       "activity_score": 73,
-      "metrics_at": "2026-12-24T09:48:59Z",
+      "metrics_at": "2026-12-24T21:55:23Z",
       "published": 1795909084,
-      "downloads": 117
+      "downloads": 118
     },
     {
       "name": "metroid-zero-mission-nx",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 67,
-      "downloads": 217,
-      "metrics_at": "2026-12-24T19:15:00Z"
+      "downloads": 218,
+      "metrics_at": "2026-12-24T21:55:23Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 71,
-      "metrics_at": "2026-12-24T16:59:52Z",
+      "metrics_at": "2026-12-24T21:55:23Z",
       "published": 1796250808,
-      "downloads": 106
+      "downloads": 107
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -275,8 +275,8 @@
       "size": 24994521,
       "stars": 4,
       "activity_score": 67,
-      "downloads": 188,
-      "metrics_at": "2026-12-24T02:13:08Z"
+      "downloads": 189,
+      "metrics_at": "2026-12-24T21:55:23Z"
     },
     {
       "name": "gamepad-media-center-aggregator",
@@ -319,8 +319,8 @@
       "size": 364711,
       "stars": 3,
       "activity_score": 68,
-      "downloads": 261,
-      "metrics_at": "2026-12-24T16:59:52Z"
+      "downloads": 262,
+      "metrics_at": "2026-12-24T21:55:23Z"
     },
     {
       "name": "openrac",
@@ -362,9 +362,9 @@
       "archive_sha256": "1ba89eda9a06d80f28024a560ae8ded87de75074ff309300585877dd998cfc85",
       "size": 11466688,
       "member": "switch/torchlight/torchlight.nro",
-      "stars": 104,
+      "stars": 105,
       "activity_score": 64,
-      "metrics_at": "2026-12-24T03:42:11Z"
+      "metrics_at": "2026-12-24T21:55:23Z"
     },
     {
       "name": "openblops-nx",
