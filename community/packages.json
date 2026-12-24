@@ -21,8 +21,8 @@
       "category": "system",
       "stars": 4,
       "activity_score": 69,
-      "downloads": 96,
-      "metrics_at": "2026-12-23T23:30:13Z"
+      "downloads": 97,
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "hozon-switch2",
@@ -212,9 +212,9 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/Greeny.jpg",
       "category": "other",
       "stars": 20,
-      "activity_score": 62,
-      "downloads": 2,
-      "metrics_at": "2026-12-24T02:13:08Z"
+      "activity_score": 64,
+      "downloads": 4,
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "NxNow",
@@ -236,9 +236,9 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/NxNow.jpg",
       "category": "network",
       "stars": 15,
-      "activity_score": 67,
-      "downloads": 16,
-      "metrics_at": "2026-12-23T23:30:13Z"
+      "activity_score": 68,
+      "downloads": 17,
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "SnaccMart",
@@ -285,8 +285,8 @@
       "category": "ports",
       "stars": 190,
       "activity_score": 81,
-      "downloads": 113,
-      "metrics_at": "2026-12-23T23:30:13Z"
+      "downloads": 114,
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "aw-nx",
@@ -309,8 +309,8 @@
       "category": "ports",
       "stars": 18,
       "activity_score": 72,
-      "downloads": 61,
-      "metrics_at": "2026-12-23T23:30:13Z"
+      "downloads": 62,
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "Chiral-FTP",
@@ -357,8 +357,8 @@
       "category": "network",
       "stars": 1760,
       "activity_score": 80,
-      "downloads": 50081,
-      "metrics_at": "2026-12-24T02:13:08Z"
+      "downloads": 50094,
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "plume-usb",
@@ -459,8 +459,8 @@
       "protected": false,
       "stars": 26,
       "activity_score": 76,
-      "downloads": 443,
-      "metrics_at": "2026-12-23T21:02:27Z"
+      "downloads": 444,
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "JKSV-NS2",
@@ -579,8 +579,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 72,
-      "downloads": 90,
-      "metrics_at": "2026-12-23T23:30:13Z"
+      "downloads": 91,
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "kodi-ns2",
@@ -629,8 +629,8 @@
       "protected": false,
       "stars": 8,
       "activity_score": 69,
-      "downloads": 45,
-      "metrics_at": "2026-12-24T02:13:08Z"
+      "downloads": 47,
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "skate3-nx2",
@@ -779,8 +779,8 @@
       "protected": false,
       "stars": 6,
       "activity_score": 77,
-      "downloads": 687,
-      "metrics_at": "2026-12-23T23:30:13Z"
+      "downloads": 688,
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "kaicanvas",
@@ -1003,8 +1003,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 68,
-      "downloads": 75,
-      "metrics_at": "2026-12-23T23:30:13Z"
+      "downloads": 76,
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "UZDoom-NX2",
@@ -1479,8 +1479,8 @@
       "protected": false,
       "stars": 868,
       "activity_score": 95,
-      "downloads": 1352,
-      "metrics_at": "2026-12-24T02:13:08Z"
+      "downloads": 1365,
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1607,10 +1607,10 @@
       "published": 1797871826,
       "size": 9024840,
       "protected": false,
-      "stars": 1086,
+      "stars": 1087,
       "activity_score": 95,
-      "downloads": 14678,
-      "metrics_at": "2026-12-24T02:13:08Z"
+      "downloads": 14998,
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "ounce-hbmenu",

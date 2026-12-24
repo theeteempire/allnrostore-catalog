@@ -73,8 +73,8 @@
       "size": 43124194,
       "stars": 4,
       "activity_score": 71,
-      "downloads": 150,
-      "metrics_at": "2026-12-23T23:30:13Z"
+      "downloads": 151,
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -254,8 +254,8 @@
       "size": 58013138,
       "stars": 1,
       "activity_score": 67,
-      "downloads": 359,
-      "metrics_at": "2026-12-23T23:30:13Z"
+      "downloads": 360,
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "ouncedonut-and-bad-apple",
@@ -362,9 +362,9 @@
       "archive_sha256": "1ba89eda9a06d80f28024a560ae8ded87de75074ff309300585877dd998cfc85",
       "size": 11466688,
       "member": "switch/torchlight/torchlight.nro",
-      "stars": 105,
+      "stars": 104,
       "activity_score": 64,
-      "metrics_at": "2026-12-22T13:26:47Z"
+      "metrics_at": "2026-12-24T03:42:11Z"
     },
     {
       "name": "openblops-nx",
@@ -385,9 +385,9 @@
       "size": 28663955,
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
       "stars": 59,
-      "activity_score": 68,
-      "downloads": 6,
-      "metrics_at": "2026-12-24T02:13:08Z",
+      "activity_score": 69,
+      "downloads": 7,
+      "metrics_at": "2026-12-24T03:42:11Z",
       "published": 1798069826
     }
   ]
