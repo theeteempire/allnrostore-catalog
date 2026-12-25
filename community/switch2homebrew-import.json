@@ -319,8 +319,8 @@
       "size": 364711,
       "stars": 3,
       "activity_score": 68,
-      "downloads": 263,
-      "metrics_at": "2026-12-24T23:06:17Z"
+      "downloads": 264,
+      "metrics_at": "2026-12-25T02:08:28Z"
     },
     {
       "name": "openrac",
@@ -384,10 +384,10 @@
       "archive_sha256": "609429104ee1801e1ed4e9eb64d646610efe2439966cfe5d601db4d272b75e43",
       "size": 28663955,
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
-      "stars": 59,
-      "activity_score": 71,
-      "downloads": 16,
-      "metrics_at": "2026-12-24T23:06:17Z",
+      "stars": 61,
+      "activity_score": 72,
+      "downloads": 17,
+      "metrics_at": "2026-12-25T02:08:28Z",
       "published": 1798069826
     }
   ]
