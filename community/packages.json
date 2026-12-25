@@ -283,10 +283,10 @@
       "size": 23896189,
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/UprisingRecompiled.jpg",
       "category": "ports",
-      "stars": 193,
+      "stars": 194,
       "activity_score": 78,
-      "downloads": 31,
-      "metrics_at": "2026-12-25T09:51:53Z"
+      "downloads": 32,
+      "metrics_at": "2026-12-25T10:49:43Z"
     },
     {
       "name": "aw-nx",
@@ -357,8 +357,8 @@
       "category": "network",
       "stars": 1762,
       "activity_score": 80,
-      "downloads": 50430,
-      "metrics_at": "2026-12-25T09:51:53Z"
+      "downloads": 50436,
+      "metrics_at": "2026-12-25T10:49:43Z"
     },
     {
       "name": "plume-usb",
@@ -459,8 +459,8 @@
       "protected": false,
       "stars": 26,
       "activity_score": 76,
-      "downloads": 468,
-      "metrics_at": "2026-12-25T09:51:53Z"
+      "downloads": 471,
+      "metrics_at": "2026-12-25T10:49:43Z"
     },
     {
       "name": "JKSV-NS2",
@@ -483,8 +483,8 @@
       "protected": false,
       "stars": 25,
       "activity_score": 81,
-      "downloads": 641,
-      "metrics_at": "2026-12-25T06:57:07Z"
+      "downloads": 642,
+      "metrics_at": "2026-12-25T10:49:43Z"
     },
     {
       "name": "VersionForge",
@@ -555,8 +555,8 @@
       "protected": false,
       "stars": 17,
       "activity_score": 77,
-      "downloads": 237,
-      "metrics_at": "2026-12-25T09:51:53Z"
+      "downloads": 238,
+      "metrics_at": "2026-12-25T10:49:43Z"
     },
     {
       "name": "IZDOOM",
@@ -605,8 +605,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 74,
-      "downloads": 150,
-      "metrics_at": "2026-12-25T09:51:53Z"
+      "downloads": 151,
+      "metrics_at": "2026-12-25T10:49:43Z"
     },
     {
       "name": "OunceCord",
@@ -629,8 +629,8 @@
       "protected": false,
       "stars": 8,
       "activity_score": 70,
-      "downloads": 57,
-      "metrics_at": "2026-12-25T06:57:07Z"
+      "downloads": 58,
+      "metrics_at": "2026-12-25T10:49:43Z"
     },
     {
       "name": "skate3-nx2",
@@ -655,8 +655,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 67,
-      "downloads": 91,
-      "metrics_at": "2026-12-24T16:59:52Z"
+      "downloads": 92,
+      "metrics_at": "2026-12-25T10:49:43Z"
     },
     {
       "name": "KaiMods",
@@ -779,8 +779,8 @@
       "protected": false,
       "stars": 6,
       "activity_score": 72,
-      "downloads": 704,
-      "metrics_at": "2026-12-25T06:57:07Z"
+      "downloads": 705,
+      "metrics_at": "2026-12-25T10:49:43Z"
     },
     {
       "name": "kaicanvas",
@@ -1429,8 +1429,8 @@
       "protected": false,
       "stars": 11,
       "activity_score": 70,
-      "downloads": 44,
-      "metrics_at": "2026-12-25T06:57:07Z"
+      "downloads": 46,
+      "metrics_at": "2026-12-25T10:49:43Z"
     },
     {
       "name": "ounce-dash",
@@ -1479,8 +1479,8 @@
       "protected": false,
       "stars": 888,
       "activity_score": 82,
-      "downloads": 39,
-      "metrics_at": "2026-12-25T09:51:53Z"
+      "downloads": 41,
+      "metrics_at": "2026-12-25T10:49:43Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1609,8 +1609,8 @@
       "protected": false,
       "stars": 1091,
       "activity_score": 95,
-      "downloads": 5081,
-      "metrics_at": "2026-12-25T09:51:53Z"
+      "downloads": 5280,
+      "metrics_at": "2026-12-25T10:49:43Z"
     },
     {
       "name": "ounce-hbmenu",
