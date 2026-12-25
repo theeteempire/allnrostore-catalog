@@ -73,8 +73,8 @@
       "size": 43124194,
       "stars": 4,
       "activity_score": 66,
-      "downloads": 156,
-      "metrics_at": "2026-12-25T15:11:28Z"
+      "downloads": 157,
+      "metrics_at": "2026-12-25T20:51:48Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -163,9 +163,9 @@
       "size": 13054303,
       "stars": 11,
       "activity_score": 73,
-      "metrics_at": "2026-12-25T06:57:07Z",
+      "metrics_at": "2026-12-25T20:51:48Z",
       "published": 1795909084,
-      "downloads": 119
+      "downloads": 120
     },
     {
       "name": "metroid-zero-mission-nx",
@@ -254,8 +254,8 @@
       "size": 58013138,
       "stars": 1,
       "activity_score": 67,
-      "downloads": 364,
-      "metrics_at": "2026-12-25T15:11:28Z"
+      "downloads": 365,
+      "metrics_at": "2026-12-25T20:51:48Z"
     },
     {
       "name": "ouncedonut-and-bad-apple",
@@ -275,8 +275,8 @@
       "size": 24994521,
       "stars": 4,
       "activity_score": 67,
-      "downloads": 191,
-      "metrics_at": "2026-12-25T06:57:07Z"
+      "downloads": 192,
+      "metrics_at": "2026-12-25T20:51:48Z"
     },
     {
       "name": "gamepad-media-center-aggregator",
@@ -298,8 +298,8 @@
       "member": "GMCA-switch2.nro",
       "stars": 174,
       "activity_score": 78,
-      "downloads": 224,
-      "metrics_at": "2026-12-25T17:02:00Z"
+      "downloads": 226,
+      "metrics_at": "2026-12-25T20:51:48Z"
     },
     {
       "name": "force-internal-speakers",
@@ -362,9 +362,9 @@
       "archive_sha256": "1ba89eda9a06d80f28024a560ae8ded87de75074ff309300585877dd998cfc85",
       "size": 11466688,
       "member": "switch/torchlight/torchlight.nro",
-      "stars": 105,
+      "stars": 104,
       "activity_score": 64,
-      "metrics_at": "2026-12-24T21:55:23Z"
+      "metrics_at": "2026-12-25T20:51:48Z"
     },
     {
       "name": "openblops-nx",
