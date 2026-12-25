@@ -116,9 +116,9 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/LunaNX.jpg",
       "category": "network",
       "stars": 21,
-      "activity_score": 70,
-      "downloads": 25,
-      "metrics_at": "2026-12-25T02:08:28Z"
+      "activity_score": 71,
+      "downloads": 34,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "localsend-nx",
@@ -212,9 +212,9 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/Greeny.jpg",
       "category": "other",
       "stars": 20,
-      "activity_score": 69,
-      "downloads": 22,
-      "metrics_at": "2026-12-25T02:08:28Z"
+      "activity_score": 70,
+      "downloads": 23,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "NxNow",
@@ -285,8 +285,8 @@
       "category": "ports",
       "stars": 193,
       "activity_score": 77,
-      "downloads": 23,
-      "metrics_at": "2026-12-25T02:08:28Z"
+      "downloads": 25,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "aw-nx",
@@ -332,9 +332,9 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/Chiral-FTP.jpg",
       "category": "network",
       "stars": 23,
-      "activity_score": 75,
-      "downloads": 129,
-      "metrics_at": "2026-12-25T02:08:28Z"
+      "activity_score": 76,
+      "downloads": 138,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "Moonlight-Switch",
@@ -357,8 +357,8 @@
       "category": "network",
       "stars": 1762,
       "activity_score": 80,
-      "downloads": 50366,
-      "metrics_at": "2026-12-25T02:08:28Z"
+      "downloads": 50390,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "plume-usb",
@@ -433,8 +433,8 @@
       "protected": false,
       "stars": 28,
       "activity_score": 81,
-      "downloads": 474,
-      "metrics_at": "2026-12-25T02:08:28Z"
+      "downloads": 484,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "reset-launch-version",
@@ -483,8 +483,8 @@
       "protected": false,
       "stars": 25,
       "activity_score": 81,
-      "downloads": 621,
-      "metrics_at": "2026-12-25T02:08:28Z"
+      "downloads": 631,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "VersionForge",
@@ -507,8 +507,8 @@
       "protected": false,
       "stars": 18,
       "activity_score": 78,
-      "downloads": 329,
-      "metrics_at": "2026-12-25T02:08:28Z"
+      "downloads": 330,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "ounce-mtp",
@@ -531,8 +531,8 @@
       "protected": false,
       "stars": 13,
       "activity_score": 77,
-      "downloads": 301,
-      "metrics_at": "2026-12-25T02:08:28Z"
+      "downloads": 311,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "kaihen-updater",
@@ -555,8 +555,8 @@
       "protected": false,
       "stars": 17,
       "activity_score": 76,
-      "downloads": 232,
-      "metrics_at": "2026-12-25T02:08:28Z"
+      "downloads": 233,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "IZDOOM",
@@ -605,8 +605,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 74,
-      "downloads": 145,
-      "metrics_at": "2026-12-24T23:06:17Z"
+      "downloads": 146,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "OunceCord",
@@ -977,8 +977,8 @@
       "protected": false,
       "stars": 4,
       "activity_score": 69,
-      "downloads": 86,
-      "metrics_at": "2026-12-25T02:08:28Z"
+      "downloads": 87,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "ounce-the-spire-2",
@@ -1181,8 +1181,8 @@
       "protected": false,
       "stars": 1,
       "activity_score": 65,
-      "downloads": 199,
-      "metrics_at": "2026-12-25T02:08:28Z"
+      "downloads": 200,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "trishula",
@@ -1478,9 +1478,9 @@
       "size": 47495302,
       "protected": false,
       "stars": 883,
-      "activity_score": 72,
-      "downloads": 1,
-      "metrics_at": "2026-12-25T02:08:28Z"
+      "activity_score": 80,
+      "downloads": 18,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1557,8 +1557,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 60,
-      "downloads": 37,
-      "metrics_at": "2026-12-24T02:13:08Z"
+      "downloads": 38,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "tower-of-slop",
@@ -1609,8 +1609,8 @@
       "protected": false,
       "stars": 1091,
       "activity_score": 95,
-      "downloads": 3633,
-      "metrics_at": "2026-12-25T02:08:28Z"
+      "downloads": 3918,
+      "metrics_at": "2026-12-25T03:13:59Z"
     },
     {
       "name": "ounce-hbmenu",
