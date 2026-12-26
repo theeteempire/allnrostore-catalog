@@ -73,8 +73,8 @@
       "size": 43124194,
       "stars": 4,
       "activity_score": 66,
-      "downloads": 160,
-      "metrics_at": "2026-12-26T01:45:24Z"
+      "downloads": 161,
+      "metrics_at": "2026-12-26T09:03:23Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -141,9 +141,9 @@
       "size": 15755714,
       "stars": 9,
       "activity_score": 75,
-      "metrics_at": "2026-12-25T22:27:06Z",
+      "metrics_at": "2026-12-26T09:03:23Z",
       "published": 1795825464,
-      "downloads": 177
+      "downloads": 179
     },
     {
       "name": "donkey-kong-country-3",
@@ -163,9 +163,9 @@
       "size": 13054303,
       "stars": 11,
       "activity_score": 73,
-      "metrics_at": "2026-12-25T22:27:06Z",
+      "metrics_at": "2026-12-26T09:03:23Z",
       "published": 1795909084,
-      "downloads": 124
+      "downloads": 125
     },
     {
       "name": "metroid-zero-mission-nx",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 67,
-      "downloads": 228,
-      "metrics_at": "2026-12-26T01:45:24Z"
+      "downloads": 229,
+      "metrics_at": "2026-12-26T09:03:23Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 71,
-      "metrics_at": "2026-12-26T01:45:24Z",
+      "metrics_at": "2026-12-26T09:03:23Z",
       "published": 1796250808,
-      "downloads": 118
+      "downloads": 119
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -254,8 +254,8 @@
       "size": 58013138,
       "stars": 1,
       "activity_score": 67,
-      "downloads": 366,
-      "metrics_at": "2026-12-26T01:45:24Z"
+      "downloads": 367,
+      "metrics_at": "2026-12-26T09:03:23Z"
     },
     {
       "name": "ouncedonut-and-bad-apple",
@@ -275,8 +275,8 @@
       "size": 24994521,
       "stars": 4,
       "activity_score": 67,
-      "downloads": 193,
-      "metrics_at": "2026-12-25T22:27:06Z"
+      "downloads": 196,
+      "metrics_at": "2026-12-26T09:03:23Z"
     },
     {
       "name": "gamepad-media-center-aggregator",
@@ -298,8 +298,8 @@
       "member": "GMCA-switch2.nro",
       "stars": 174,
       "activity_score": 78,
-      "downloads": 232,
-      "metrics_at": "2026-12-26T02:44:11Z"
+      "downloads": 233,
+      "metrics_at": "2026-12-26T09:03:23Z"
     },
     {
       "name": "force-internal-speakers",
@@ -386,8 +386,8 @@
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
       "stars": 61,
       "activity_score": 73,
-      "downloads": 25,
-      "metrics_at": "2026-12-25T22:27:06Z",
+      "downloads": 27,
+      "metrics_at": "2026-12-26T09:03:23Z",
       "published": 1798069826
     }
   ]
