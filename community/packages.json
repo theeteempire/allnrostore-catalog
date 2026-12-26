@@ -45,8 +45,8 @@
       "category": "other",
       "stars": 2,
       "activity_score": 68,
-      "downloads": 74,
-      "metrics_at": "2026-12-26T09:03:23Z"
+      "downloads": 75,
+      "metrics_at": "2026-12-26T20:59:25Z"
     },
     {
       "name": "sshd-switch2",
@@ -117,8 +117,8 @@
       "category": "network",
       "stars": 21,
       "activity_score": 73,
-      "downloads": 56,
-      "metrics_at": "2026-12-26T15:54:07Z"
+      "downloads": 57,
+      "metrics_at": "2026-12-26T20:59:25Z"
     },
     {
       "name": "localsend-nx",
@@ -212,9 +212,9 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/Greeny.jpg",
       "category": "other",
       "stars": 20,
-      "activity_score": 64,
-      "downloads": 4,
-      "metrics_at": "2026-12-26T20:01:52Z"
+      "activity_score": 65,
+      "downloads": 5,
+      "metrics_at": "2026-12-26T20:59:25Z"
     },
     {
       "name": "NxNow",
@@ -333,8 +333,8 @@
       "category": "network",
       "stars": 25,
       "activity_score": 77,
-      "downloads": 228,
-      "metrics_at": "2026-12-26T20:01:52Z"
+      "downloads": 231,
+      "metrics_at": "2026-12-26T20:59:25Z"
     },
     {
       "name": "Moonlight-Switch",
@@ -357,8 +357,8 @@
       "category": "network",
       "stars": 1765,
       "activity_score": 80,
-      "downloads": 50941,
-      "metrics_at": "2026-12-26T20:01:52Z"
+      "downloads": 50951,
+      "metrics_at": "2026-12-26T20:59:25Z"
     },
     {
       "name": "plume-usb",
@@ -433,8 +433,8 @@
       "protected": false,
       "stars": 29,
       "activity_score": 81,
-      "downloads": 507,
-      "metrics_at": "2026-12-26T20:01:52Z"
+      "downloads": 508,
+      "metrics_at": "2026-12-26T20:59:25Z"
     },
     {
       "name": "reset-launch-version",
@@ -459,8 +459,8 @@
       "protected": false,
       "stars": 26,
       "activity_score": 76,
-      "downloads": 491,
-      "metrics_at": "2026-12-26T20:01:52Z"
+      "downloads": 492,
+      "metrics_at": "2026-12-26T20:59:25Z"
     },
     {
       "name": "JKSV-NS2",
@@ -483,8 +483,8 @@
       "protected": false,
       "stars": 28,
       "activity_score": 82,
-      "downloads": 677,
-      "metrics_at": "2026-12-26T20:01:52Z"
+      "downloads": 679,
+      "metrics_at": "2026-12-26T20:59:25Z"
     },
     {
       "name": "VersionForge",
@@ -706,9 +706,9 @@
       "size": 722687,
       "protected": false,
       "stars": 10,
-      "activity_score": 68,
-      "downloads": 30,
-      "metrics_at": "2026-12-26T20:01:52Z"
+      "activity_score": 69,
+      "downloads": 31,
+      "metrics_at": "2026-12-26T20:59:25Z"
     },
     {
       "name": "kaiupdater",
@@ -1429,8 +1429,8 @@
       "protected": false,
       "stars": 11,
       "activity_score": 71,
-      "downloads": 57,
-      "metrics_at": "2026-12-26T16:54:15Z"
+      "downloads": 58,
+      "metrics_at": "2026-12-26T20:59:25Z"
     },
     {
       "name": "ounce-dash",
@@ -1477,10 +1477,10 @@
       "published": 1798163962,
       "size": 47495302,
       "protected": false,
-      "stars": 911,
+      "stars": 912,
       "activity_score": 88,
-      "downloads": 208,
-      "metrics_at": "2026-12-26T20:01:52Z"
+      "downloads": 215,
+      "metrics_at": "2026-12-26T20:59:25Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1531,8 +1531,8 @@
       "protected": false,
       "stars": 4,
       "activity_score": 69,
-      "downloads": 377,
-      "metrics_at": "2026-12-26T16:54:15Z"
+      "downloads": 378,
+      "metrics_at": "2026-12-26T20:59:25Z"
     },
     {
       "name": "ouncetato",
@@ -1609,8 +1609,8 @@
       "protected": false,
       "stars": 1097,
       "activity_score": 95,
-      "downloads": 13980,
-      "metrics_at": "2026-12-26T20:01:52Z"
+      "downloads": 14202,
+      "metrics_at": "2026-12-26T20:59:25Z"
     },
     {
       "name": "ounce-hbmenu",
