@@ -18,8 +18,8 @@
       "category": "system",
       "stars": 99,
       "activity_score": 89,
-      "downloads": 1334,
-      "metrics_at": "2026-12-26T01:45:24Z"
+      "downloads": 1335,
+      "metrics_at": "2026-12-26T02:44:11Z"
     },
     {
       "name": "brewstore",
@@ -39,8 +39,8 @@
       "category": "system",
       "stars": 36,
       "activity_score": 86,
-      "downloads": 435,
-      "metrics_at": "2026-12-26T01:45:24Z",
+      "downloads": 436,
+      "metrics_at": "2026-12-26T02:44:11Z",
       "size": 1056064,
       "published": 1797362876
     },
@@ -62,8 +62,8 @@
       "category": "system",
       "stars": 20,
       "activity_score": 86,
-      "downloads": 690,
-      "metrics_at": "2026-12-26T01:45:24Z",
+      "downloads": 691,
+      "metrics_at": "2026-12-26T02:44:11Z",
       "size": 21403221,
       "published": 1796391229
     },
@@ -107,8 +107,8 @@
       "category": "system",
       "stars": 18,
       "activity_score": 80,
-      "downloads": 141,
-      "metrics_at": "2026-12-26T01:45:24Z",
+      "downloads": 142,
+      "metrics_at": "2026-12-26T02:44:11Z",
       "published": 1797161555
     },
     {
@@ -152,8 +152,8 @@
       "category": "system",
       "stars": 48,
       "activity_score": 90,
-      "downloads": 1246,
-      "metrics_at": "2026-12-26T01:45:24Z"
+      "downloads": 1249,
+      "metrics_at": "2026-12-26T02:44:11Z"
     },
     {
       "name": "Moader",
@@ -198,8 +198,8 @@
       "published": 1798219387,
       "stars": 97,
       "activity_score": 82,
-      "downloads": 57,
-      "metrics_at": "2026-12-26T01:45:24Z"
+      "downloads": 61,
+      "metrics_at": "2026-12-26T02:44:11Z"
     },
     {
       "name": "nhse",
@@ -607,8 +607,8 @@
       "category": "emulator",
       "stars": 6,
       "activity_score": 72,
-      "downloads": 35,
-      "metrics_at": "2026-12-26T01:45:24Z",
+      "downloads": 40,
+      "metrics_at": "2026-12-26T02:44:11Z",
       "size": 21603878,
       "published": 1798223997
     },
@@ -849,8 +849,8 @@
       "category": "network",
       "stars": 25,
       "activity_score": 76,
-      "downloads": 36,
-      "metrics_at": "2026-12-26T01:45:24Z",
+      "downloads": 38,
+      "metrics_at": "2026-12-26T02:44:11Z",
       "published": 1798196179
     },
     {
@@ -934,8 +934,8 @@
       "category": "network",
       "stars": 42,
       "activity_score": 86,
-      "downloads": 378,
-      "metrics_at": "2026-12-26T01:45:24Z",
+      "downloads": 380,
+      "metrics_at": "2026-12-26T02:44:11Z",
       "size": 489416,
       "published": 1797507985
     },
@@ -1216,8 +1216,8 @@
       "category": "ports",
       "stars": 116,
       "activity_score": 89,
-      "downloads": 332,
-      "metrics_at": "2026-12-26T01:45:24Z",
+      "downloads": 334,
+      "metrics_at": "2026-12-26T02:44:11Z",
       "install_as": "sdmc:/switch/nx2-brerun/nx2-brerun.nro",
       "size": 41525164,
       "published": 1797798594
@@ -1551,8 +1551,8 @@
       "published": 1796253465,
       "stars": 40,
       "activity_score": 87,
-      "downloads": 498,
-      "metrics_at": "2026-12-26T01:45:24Z"
+      "downloads": 499,
+      "metrics_at": "2026-12-26T02:44:11Z"
     },
     {
       "name": "firefox-ounce",
@@ -1615,9 +1615,9 @@
       "target": "sdmc:/switch/NS2xUSBDirect",
       "install_as": "sdmc:/switch/NS2xUSBDirect/NS2xUSBDirect.nro",
       "stars": 17,
-      "metrics_at": "2026-12-26T01:45:24Z",
+      "metrics_at": "2026-12-26T02:44:11Z",
       "activity_score": 85,
-      "downloads": 658
+      "downloads": 659
     },
     {
       "name": "seedswap",
@@ -1637,8 +1637,8 @@
       "category": "system",
       "stars": 162,
       "activity_score": 91,
-      "downloads": 430,
-      "metrics_at": "2026-12-26T01:45:24Z",
+      "downloads": 433,
+      "metrics_at": "2026-12-26T02:44:11Z",
       "size": 2623582,
       "published": 1797960869
     },
