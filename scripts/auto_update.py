@@ -54,8 +54,6 @@ def request(url: str) -> dict:
 
 def download_sha256(url: str) -> str:
     headers = {"User-Agent": "sw2store-catalog-bot/2.0"}
-    if TOKEN:
-        headers["Authorization"] = f"Bearer {TOKEN}"
     req = urllib.request.Request(url, headers=headers)
     digest = hashlib.sha256()
     with urllib.request.urlopen(req, timeout=180) as response:
@@ -80,8 +78,6 @@ def download_archive_member_sha256(url: str, member: str) -> tuple[str, str, int
         archive = Path(folder) / "asset"
         digest = hashlib.sha256()
         request_obj = urllib.request.Request(url, headers={"User-Agent": "sw2store-catalog-bot/2.0"})
-        if TOKEN:
-            request_obj.add_header("Authorization", f"Bearer {TOKEN}")
         with urllib.request.urlopen(request_obj, timeout=300) as response, archive.open("wb") as out:
             while True:
                 block = response.read(1 << 20)
@@ -383,6 +379,9 @@ def main() -> int:
                 skipped.append((name, "no direct .nro asset"))
                 continue
             preferred = [asset for asset in assets if asset.get("name") == package.get("asset")]
+            if not preferred and (package.get("pin_asset") or len(assets) != 1):
+                skipped.append((name, "ambiguous or missing pinned asset"))
+                continue
             asset = (preferred or assets)[0]
             declared = str(asset.get("digest") or "").lower()
             if declared.startswith("sha256:"):
@@ -413,6 +412,10 @@ def main() -> int:
                 str(release.get("published_at", "1970-01-01T00:00:00Z")).replace("Z", "+00:00")
             ).timestamp()),
         }
+        if not member:
+            fields["size_bytes"] = fields["size"]
+            if "display_version" in package or name == "allnrostore":
+                fields["display_version"] = fields["version"]
         if archive_sha:
             fields["archive_sha256"] = archive_sha
         package.update(fields)
@@ -452,3 +455,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+

@@ -25,5 +25,7 @@ jobs:
         run: |
           python -m json.tool catalog.json >/dev/null
           python -m py_compile scripts/*.py
+          python -m unittest discover -s tests -v
           python scripts/build_catalog.py --check
           python scripts/hybrid_check.py
+

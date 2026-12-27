@@ -23,6 +23,7 @@ import urllib.parse
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from community_sources import refresh
 from auto_update import API, download_sha256, normalize, request  # noqa: E402
 from build_catalog import (DISCOVERED, NAME_RE, OUT, SHA_RE, ROOT,  # noqa: E402
                            build, validate)
@@ -132,6 +133,8 @@ def make_entry(owner: str, repo: dict, release: dict, asset: dict,
     download_url = as_text(asset.get("browser_download_url"))
     if not version or not tag or not download_url.startswith("https://"):
         return None
+    if not download_url.lower().startswith(f"https://github.com/{owner}/{as_text(repo.get('name'))}/releases/download/".lower()):
+        return None
     if not download_url.lower().endswith(".nro") or not safe_asset_name(asset_name):
         return None
     try:
@@ -163,6 +166,8 @@ def make_entry(owner: str, repo: dict, release: dict, asset: dict,
         "icon": f"https://github.com/{urllib.parse.quote(owner)}.png?size=200",
         "target": f"sdmc:/switch/{name}"[:255],
         "category": guess_category(repo_text(repo)),
+        "stars": int(repo.get("stargazers_count") or 0),
+        "downloads": int(asset.get("download_count") or 0),
     }
     if published:
         entry["published"] = str(published)
@@ -191,7 +196,7 @@ def main() -> int:
 
     catalog = json.loads(OUT.read_text(encoding="utf-8"))
     state = load_state()
-    seen_names = {as_text(item.get("name")).lower() for item in state}
+    seen_names = {as_text(item.get("name")).lower() for item in catalog.get("packages", []) + state}
     seen_urls = {canonical_url(as_text(item.get("url"))) for item in catalog.get("packages", [])}
     seen_urls.update(canonical_url(as_text(item.get("url"))) for item in state)
     seen_downloads = {
@@ -202,6 +207,18 @@ def main() -> int:
         as_text(item.get("download_url")).lower().rstrip("/") for item in state
     )
 
+    # Daily multi-source discovery; unknown owners are review-only. A community
+    # list never authorizes an executable or supplies its installation URL.
+    feeds = refresh()
+    feed_repos: dict[str, set[str]] = {}
+    for label, repositories in feeds.items():
+        for repository in repositories:
+            feed_repos.setdefault(repository, set()).add(label)
+    unknown = sorted(repo for repo in feed_repos
+                     if repo.split("/", 1)[0] not in owners
+                     and f"https://github.com/{repo}" not in seen_urls)
+    print(json.dumps({"community_sources": {k: len(v) for k, v in feeds.items()},
+                      "untrusted_owner_review": unknown}, ensure_ascii=False))
     added: list[str] = []
     skipped: list[dict] = []
     for owner in owners:
@@ -212,10 +229,24 @@ def main() -> int:
         except Exception as exc:  # noqa: BLE001
             skipped.append({"owner": owner, "reason": type(exc).__name__})
             continue
+        # Prefer community-listed repositories, even if they fall outside the
+        # owner's most recently updated repositories.
+        listed = sorted(repo for repo in feed_repos if repo.startswith(owner + "/"))
+        known = {as_text(repo.get("full_name")).lower() for repo in repositories}
+        for full_name in listed:
+            if full_name in known or f"https://github.com/{full_name}" in seen_urls:
+                continue
+            try:
+                repo = request(f"{API}/repos/{full_name}")
+                if isinstance(repo, dict) and as_text(repo.get("full_name")).lower() == full_name:
+                    repositories.append(repo)
+            except Exception:
+                continue
+        repositories.sort(key=lambda repo: as_text(repo.get("full_name")).lower() not in feed_repos)
         for repo in repositories:
             if len(added) >= max_new:
                 break
-            if repo.get("fork") or repo.get("archived") or repo.get("disabled"):
+            if repo.get("fork") or repo.get("archived") or repo.get("disabled") or repo.get("private"):
                 continue
             text = repo_text(repo)
             if not matches_signal(text, signals):
@@ -237,9 +268,9 @@ def main() -> int:
                 and safe_asset_name(as_text(asset.get("name")))
                 and as_text(asset.get("browser_download_url")).startswith("https://")
             ]
-            if not candidates:
+            if len(candidates) != 1:
                 skipped.append({"repo": as_text(repo.get("full_name")),
-                                "reason": "no direct .nro asset"})
+                                "reason": "no unique direct .nro asset"})
                 continue
             name = make_name(as_text(repo.get("name")), seen_names)
             if not name or not NAME_RE.fullmatch(name):
@@ -253,6 +284,11 @@ def main() -> int:
                 if entry:
                     break
             if not entry:
+                continue
+            # Keep source provenance, and reject collisions with existing packages.
+            entry["pin_asset"] = True
+            entry["discovery_sources"] = sorted(feed_repos.get(as_text(repo.get("full_name")).lower(), set()))
+            if validate(catalog.get("packages", []) + [x for x in state if x.get("name") not in {p.get("name") for p in catalog.get("packages", [])}] + [entry]):
                 continue
             state.append(entry)
             seen_names.add(name.lower())
@@ -288,3 +324,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+

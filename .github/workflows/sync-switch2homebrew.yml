@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: sw2store-catalog-sync-switch2homebrew
+  group: allnrostore-catalog-writers
   cancel-in-progress: false
 
 jobs:
@@ -55,3 +55,4 @@ jobs:
             git commit -m "chore: sync Switch2Homebrew catalog entries"
             git push
           fi
+
