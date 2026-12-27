@@ -18,8 +18,8 @@
       "category": "system",
       "stars": 101,
       "activity_score": 89,
-      "downloads": 1384,
-      "metrics_at": "2026-12-27T19:09:01Z"
+      "downloads": 1386,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "brewstore",
@@ -39,8 +39,8 @@
       "category": "system",
       "stars": 37,
       "activity_score": 87,
-      "downloads": 500,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "downloads": 502,
+      "metrics_at": "2026-12-27T20:48:35Z",
       "size": 1056064,
       "published": 1797362876
     },
@@ -85,8 +85,8 @@
       "category": "system",
       "stars": 69,
       "activity_score": 85,
-      "downloads": 769,
-      "metrics_at": "2026-12-27T19:09:01Z"
+      "downloads": 770,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "iz2s-cheese",
@@ -107,8 +107,8 @@
       "category": "system",
       "stars": 18,
       "activity_score": 80,
-      "downloads": 149,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "downloads": 150,
+      "metrics_at": "2026-12-27T20:48:35Z",
       "published": 1797161555
     },
     {
@@ -152,8 +152,8 @@
       "category": "system",
       "stars": 49,
       "activity_score": 90,
-      "downloads": 1289,
-      "metrics_at": "2026-12-27T19:09:01Z"
+      "downloads": 1292,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "Moader",
@@ -198,8 +198,8 @@
       "published": 1798253710,
       "stars": 97,
       "activity_score": 82,
-      "downloads": 62,
-      "metrics_at": "2026-12-27T19:09:01Z"
+      "downloads": 67,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "nhse",
@@ -244,10 +244,10 @@
       "install_as": "sdmc:/switch/nx2-flow/nx2-flow.nro",
       "size": 7231867,
       "published": 1796091096,
-      "stars": 220,
+      "stars": 221,
       "activity_score": 71,
       "downloads": 244,
-      "metrics_at": "2026-12-27T19:09:01Z"
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "PKForge",
@@ -357,8 +357,8 @@
       "category": "emulator",
       "stars": 22,
       "activity_score": 81,
-      "downloads": 701,
-      "metrics_at": "2026-12-27T19:09:01Z"
+      "downloads": 703,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "eden-switch2",
@@ -379,8 +379,8 @@
       "category": "emulator",
       "stars": 35,
       "activity_score": 84,
-      "downloads": 1323,
-      "metrics_at": "2026-12-27T19:09:01Z"
+      "downloads": 1327,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "mgba",
@@ -442,8 +442,8 @@
       "category": "emulator",
       "stars": 4,
       "activity_score": 74,
-      "downloads": 385,
-      "metrics_at": "2026-12-27T19:09:01Z"
+      "downloads": 387,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "psp2i",
@@ -516,9 +516,9 @@
       "category": "system",
       "protected": true,
       "stars": 2,
-      "activity_score": 66,
-      "downloads": 12,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "activity_score": 60,
+      "downloads": 1,
+      "metrics_at": "2026-12-27T20:48:35Z",
       "published": 1798402887
     },
     {
@@ -540,8 +540,8 @@
       "category": "emulator",
       "stars": 25,
       "activity_score": 83,
-      "downloads": 258,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "downloads": 259,
+      "metrics_at": "2026-12-27T20:48:35Z",
       "published": 1796768979
     },
     {
@@ -586,8 +586,8 @@
       "category": "emulator",
       "stars": 5,
       "activity_score": 78,
-      "downloads": 228,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "downloads": 229,
+      "metrics_at": "2026-12-27T20:48:35Z",
       "published": 1796768983
     },
     {
@@ -608,8 +608,8 @@
       "category": "emulator",
       "stars": 7,
       "activity_score": 75,
-      "downloads": 58,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "downloads": 59,
+      "metrics_at": "2026-12-27T20:48:35Z",
       "size": 21616166,
       "published": 1798285288
     },
@@ -631,8 +631,8 @@
       "category": "emulator",
       "stars": 196,
       "activity_score": 91,
-      "downloads": 316,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "downloads": 317,
+      "metrics_at": "2026-12-27T20:48:35Z",
       "size": 90418688,
       "published": 1797552789
     },
@@ -655,8 +655,8 @@
       "category": "media",
       "stars": 13,
       "activity_score": 82,
-      "downloads": 280,
-      "metrics_at": "2026-12-27T13:58:06Z"
+      "downloads": 281,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "KaiRadio",
@@ -850,8 +850,8 @@
       "category": "network",
       "stars": 25,
       "activity_score": 79,
-      "downloads": 81,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "downloads": 84,
+      "metrics_at": "2026-12-27T20:48:35Z",
       "published": 1798196179
     },
     {
@@ -872,8 +872,8 @@
       "category": "network",
       "stars": 121,
       "activity_score": 87,
-      "downloads": 939,
-      "metrics_at": "2026-12-27T19:09:01Z"
+      "downloads": 940,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "netsurf-switch2",
@@ -935,8 +935,8 @@
       "category": "network",
       "stars": 42,
       "activity_score": 86,
-      "downloads": 410,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "downloads": 411,
+      "metrics_at": "2026-12-27T20:48:35Z",
       "size": 489416,
       "published": 1797507985
     },
@@ -1245,10 +1245,10 @@
       "install_as": "sdmc:/switch/nx2-flow/nx2-game.nro",
       "size": 7231867,
       "published": 1796091096,
-      "stars": 220,
+      "stars": 221,
       "activity_score": 71,
       "downloads": 244,
-      "metrics_at": "2026-12-27T19:09:01Z"
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "openrct2",
@@ -1289,8 +1289,8 @@
       "category": "ports",
       "stars": 6,
       "activity_score": 74,
-      "downloads": 281,
-      "metrics_at": "2026-12-27T19:09:01Z"
+      "downloads": 282,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "abreloaded_nx",
@@ -1397,8 +1397,8 @@
       "category": "emulator",
       "stars": 16,
       "activity_score": 76,
-      "downloads": 203,
-      "metrics_at": "2026-12-27T15:28:28Z"
+      "downloads": 204,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "uninstalled-ButtonBreakSwitch2",
@@ -1504,8 +1504,8 @@
       "size": 22361205,
       "stars": 28,
       "activity_score": 85,
-      "downloads": 360,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "downloads": 362,
+      "metrics_at": "2026-12-27T20:48:35Z",
       "source": "Curated",
       "shortcut": true
     },
@@ -1530,8 +1530,8 @@
       "published": 1795105954,
       "stars": 22,
       "activity_score": 79,
-      "metrics_at": "2026-12-27T19:09:01Z",
-      "downloads": 416
+      "metrics_at": "2026-12-27T20:48:35Z",
+      "downloads": 417
     },
     {
       "name": "local-update-tool",
@@ -1616,9 +1616,9 @@
       "target": "sdmc:/switch/NS2xUSBDirect",
       "install_as": "sdmc:/switch/NS2xUSBDirect/NS2xUSBDirect.nro",
       "stars": 17,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "metrics_at": "2026-12-27T20:48:35Z",
       "activity_score": 85,
-      "downloads": 708
+      "downloads": 711
     },
     {
       "name": "seedswap",
@@ -1638,8 +1638,8 @@
       "category": "system",
       "stars": 166,
       "activity_score": 92,
-      "downloads": 568,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "downloads": 573,
+      "metrics_at": "2026-12-27T20:48:35Z",
       "size": 2623582,
       "published": 1797960869
     },
@@ -1757,7 +1757,9 @@
       "published": 1797241033,
       "icon": "https://raw.githubusercontent.com/blueshockz47/NS2xZilla/v1.0.5/switch2/resources/icon.jpg",
       "pin_asset": true,
-      "compatibility_source": "Official Switch 2 release / community listing"
+      "compatibility_source": "Official Switch 2 release / community listing",
+      "activity_score": 78,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "kailocale",
@@ -1780,7 +1782,9 @@
       "published": 1795591729,
       "icon": "https://raw.githubusercontent.com/thedavidweng/kailocale/v0.1.1/assets/icon.jpg",
       "pin_asset": true,
-      "compatibility_source": "Official Switch 2 release / community listing"
+      "compatibility_source": "Official Switch 2 release / community listing",
+      "activity_score": 72,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "wiliwili-plus",
@@ -1803,7 +1807,9 @@
       "published": 1795934039,
       "icon": "https://raw.githubusercontent.com/thedavidweng/wiliwili-plus/v1.6.3/resources/icon/icon.jpg",
       "pin_asset": true,
-      "compatibility_source": "Official Switch 2 release / community listing"
+      "compatibility_source": "Official Switch 2 release / community listing",
+      "activity_score": 75,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "miiport-s2",
@@ -1825,7 +1831,9 @@
       "downloads": 6,
       "published": 1796088042,
       "pin_asset": true,
-      "compatibility_source": "Official Switch 2 release / community listing"
+      "compatibility_source": "Official Switch 2 release / community listing",
+      "activity_score": 66,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "90dns-tester-ounce",
@@ -1848,7 +1856,9 @@
       "published": 1794603998,
       "icon": "https://raw.githubusercontent.com/souldbminerr/90DNS-Tester/1.0.5-Ounce/appicon.jpg",
       "pin_asset": true,
-      "compatibility_source": "Official Switch 2 release / community listing"
+      "compatibility_source": "Official Switch 2 release / community listing",
+      "activity_score": 81,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "cemu-nx2-nagaa95",
@@ -1871,7 +1881,9 @@
       "published": 1797535276,
       "icon": "https://raw.githubusercontent.com/NaGaa95/Cemu-nx/1.3.6/dist/switch/icon.jpg",
       "pin_asset": true,
-      "compatibility_source": "Official Switch 2 release / community listing"
+      "compatibility_source": "Official Switch 2 release / community listing",
+      "activity_score": 90,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "dolphin-nx2-nagaa95",
@@ -1893,7 +1905,9 @@
       "downloads": 476,
       "published": 1797541387,
       "pin_asset": true,
-      "compatibility_source": "Official Switch 2 release / community listing"
+      "compatibility_source": "Official Switch 2 release / community listing",
+      "activity_score": 92,
+      "metrics_at": "2026-12-27T20:48:35Z"
     },
     {
       "name": "kirikiroid2-nx2",
@@ -1916,7 +1930,9 @@
       "published": 1796540686,
       "icon": "https://raw.githubusercontent.com/pdapandapda/Kirikiroid2-NX2/1.0.3/platforms/switch/icon.jpg",
       "pin_asset": true,
-      "compatibility_source": "Official Switch 2 release / community listing"
+      "compatibility_source": "Official Switch 2 release / community listing",
+      "activity_score": 68,
+      "metrics_at": "2026-12-27T20:48:35Z"
     }
   ]
 }
