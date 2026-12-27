@@ -73,8 +73,8 @@
       "size": 43124194,
       "stars": 4,
       "activity_score": 66,
-      "downloads": 167,
-      "metrics_at": "2026-12-27T06:32:47Z"
+      "downloads": 168,
+      "metrics_at": "2026-12-27T13:58:06Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -119,9 +119,9 @@
       "member": "switch/LostOdysseyRecomp/LostOdysseyRecomp.nro",
       "stars": 3,
       "activity_score": 66,
-      "metrics_at": "2026-12-27T00:57:06Z",
+      "metrics_at": "2026-12-27T13:58:06Z",
       "published": 1797911714,
-      "downloads": 35
+      "downloads": 37
     },
     {
       "name": "donkey-kong-country-2-and-3",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 67,
-      "downloads": 234,
-      "metrics_at": "2026-12-27T06:32:47Z"
+      "downloads": 235,
+      "metrics_at": "2026-12-27T13:58:06Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 71,
-      "metrics_at": "2026-12-27T06:32:47Z",
+      "metrics_at": "2026-12-27T13:58:06Z",
       "published": 1796250808,
-      "downloads": 126
+      "downloads": 127
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -254,8 +254,8 @@
       "size": 58013138,
       "stars": 1,
       "activity_score": 67,
-      "downloads": 371,
-      "metrics_at": "2026-12-27T06:32:47Z"
+      "downloads": 372,
+      "metrics_at": "2026-12-27T13:58:06Z"
     },
     {
       "name": "ouncedonut-and-bad-apple",
@@ -275,8 +275,8 @@
       "size": 24994521,
       "stars": 4,
       "activity_score": 67,
-      "downloads": 199,
-      "metrics_at": "2026-12-26T16:54:15Z"
+      "downloads": 201,
+      "metrics_at": "2026-12-27T13:58:06Z"
     },
     {
       "name": "gamepad-media-center-aggregator",
@@ -298,8 +298,8 @@
       "member": "GMCA-switch2.nro",
       "stars": 174,
       "activity_score": 79,
-      "downloads": 239,
-      "metrics_at": "2026-12-27T00:57:06Z"
+      "downloads": 241,
+      "metrics_at": "2026-12-27T13:58:06Z"
     },
     {
       "name": "force-internal-speakers",
@@ -385,9 +385,9 @@
       "size": 28663955,
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
       "stars": 62,
-      "activity_score": 73,
-      "downloads": 30,
-      "metrics_at": "2026-12-27T00:00:45Z",
+      "activity_score": 74,
+      "downloads": 31,
+      "metrics_at": "2026-12-27T13:58:06Z",
       "published": 1798069826
     }
   ]
