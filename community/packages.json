@@ -213,8 +213,8 @@
       "category": "other",
       "stars": 20,
       "activity_score": 66,
-      "downloads": 7,
-      "metrics_at": "2026-12-27T00:00:45Z"
+      "downloads": 8,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "NxNow",
@@ -333,8 +333,8 @@
       "category": "network",
       "stars": 25,
       "activity_score": 77,
-      "downloads": 232,
-      "metrics_at": "2026-12-27T00:00:45Z"
+      "downloads": 233,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "Moonlight-Switch",
@@ -357,8 +357,8 @@
       "category": "network",
       "stars": 1765,
       "activity_score": 80,
-      "downloads": 50993,
-      "metrics_at": "2026-12-27T00:00:45Z"
+      "downloads": 51009,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "plume-usb",
@@ -381,8 +381,8 @@
       "protected": false,
       "stars": 34,
       "activity_score": 76,
-      "downloads": 527,
-      "metrics_at": "2026-12-26T15:54:07Z"
+      "downloads": 529,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "nxhid",
@@ -605,8 +605,8 @@
       "protected": false,
       "stars": 10,
       "activity_score": 74,
-      "downloads": 162,
-      "metrics_at": "2026-12-26T20:01:52Z"
+      "downloads": 163,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "OunceCord",
@@ -707,8 +707,8 @@
       "protected": false,
       "stars": 10,
       "activity_score": 69,
-      "downloads": 33,
-      "metrics_at": "2026-12-27T00:00:45Z"
+      "downloads": 34,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "kaiupdater",
@@ -855,8 +855,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 65,
-      "downloads": 109,
-      "metrics_at": "2026-12-26T15:54:07Z"
+      "downloads": 111,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "halflife-switch2",
@@ -880,9 +880,9 @@
       "size": 10690996,
       "protected": false,
       "stars": 4,
-      "activity_score": 63,
-      "downloads": 73,
-      "metrics_at": "2026-12-27T00:00:45Z"
+      "activity_score": 64,
+      "downloads": 74,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "KaiCheat",
@@ -905,8 +905,8 @@
       "protected": false,
       "stars": 3,
       "activity_score": 72,
-      "downloads": 204,
-      "metrics_at": "2026-12-26T20:01:52Z"
+      "downloads": 205,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "kaijisho",
@@ -1029,8 +1029,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 64,
-      "downloads": 109,
-      "metrics_at": "2026-12-26T20:01:52Z"
+      "downloads": 110,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "perfectdark-switch2",
@@ -1055,8 +1055,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 62,
-      "downloads": 66,
-      "metrics_at": "2026-12-26T20:01:52Z"
+      "downloads": 67,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "CivSwitchChat",
@@ -1181,8 +1181,8 @@
       "protected": false,
       "stars": 1,
       "activity_score": 65,
-      "downloads": 206,
-      "metrics_at": "2026-12-27T00:00:45Z"
+      "downloads": 207,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "trishula",
@@ -1381,8 +1381,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 64,
-      "downloads": 101,
-      "metrics_at": "2026-12-25T06:57:07Z"
+      "downloads": 102,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "s2xfer",
@@ -1479,8 +1479,8 @@
       "protected": false,
       "stars": 914,
       "activity_score": 88,
-      "downloads": 231,
-      "metrics_at": "2026-12-27T00:00:45Z"
+      "downloads": 236,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1531,8 +1531,8 @@
       "protected": false,
       "stars": 4,
       "activity_score": 69,
-      "downloads": 379,
-      "metrics_at": "2026-12-27T00:00:45Z"
+      "downloads": 380,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "ouncetato",
@@ -1557,8 +1557,8 @@
       "protected": false,
       "stars": 2,
       "activity_score": 60,
-      "downloads": 39,
-      "metrics_at": "2026-12-25T17:02:00Z"
+      "downloads": 40,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "tower-of-slop",
@@ -1607,10 +1607,10 @@
       "published": 1798127891,
       "size": 9179013,
       "protected": false,
-      "stars": 1097,
+      "stars": 1098,
       "activity_score": 95,
-      "downloads": 14958,
-      "metrics_at": "2026-12-27T00:00:45Z"
+      "downloads": 15127,
+      "metrics_at": "2026-12-27T00:57:06Z"
     },
     {
       "name": "ounce-hbmenu",
