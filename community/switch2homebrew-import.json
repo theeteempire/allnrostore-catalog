@@ -73,8 +73,8 @@
       "size": 43124194,
       "stars": 4,
       "activity_score": 66,
-      "downloads": 165,
-      "metrics_at": "2026-12-27T00:00:45Z"
+      "downloads": 167,
+      "metrics_at": "2026-12-27T06:32:47Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -141,9 +141,9 @@
       "size": 15755714,
       "stars": 9,
       "activity_score": 75,
-      "metrics_at": "2026-12-26T16:54:15Z",
+      "metrics_at": "2026-12-27T06:32:47Z",
       "published": 1795825464,
-      "downloads": 181
+      "downloads": 182
     },
     {
       "name": "donkey-kong-country-3",
@@ -163,9 +163,9 @@
       "size": 13054303,
       "stars": 11,
       "activity_score": 73,
-      "metrics_at": "2026-12-26T16:54:15Z",
+      "metrics_at": "2026-12-27T06:32:47Z",
       "published": 1795909084,
-      "downloads": 127
+      "downloads": 128
     },
     {
       "name": "metroid-zero-mission-nx",
@@ -185,9 +185,9 @@
       "size": 2502180,
       "stars": 11,
       "activity_score": 67,
-      "metrics_at": "2026-12-26T20:01:52Z",
+      "metrics_at": "2026-12-27T06:32:47Z",
       "published": 1795065581,
-      "downloads": 89
+      "downloads": 90
     },
     {
       "name": "dr-robotniks-ring-racers",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 67,
-      "downloads": 233,
-      "metrics_at": "2026-12-27T00:57:06Z"
+      "downloads": 234,
+      "metrics_at": "2026-12-27T06:32:47Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 71,
-      "metrics_at": "2026-12-27T00:57:06Z",
+      "metrics_at": "2026-12-27T06:32:47Z",
       "published": 1796250808,
-      "downloads": 125
+      "downloads": 126
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -254,8 +254,8 @@
       "size": 58013138,
       "stars": 1,
       "activity_score": 67,
-      "downloads": 370,
-      "metrics_at": "2026-12-27T00:00:45Z"
+      "downloads": 371,
+      "metrics_at": "2026-12-27T06:32:47Z"
     },
     {
       "name": "ouncedonut-and-bad-apple",
@@ -362,9 +362,9 @@
       "archive_sha256": "1ba89eda9a06d80f28024a560ae8ded87de75074ff309300585877dd998cfc85",
       "size": 11466688,
       "member": "switch/torchlight/torchlight.nro",
-      "stars": 104,
+      "stars": 105,
       "activity_score": 64,
-      "metrics_at": "2026-12-25T20:51:48Z"
+      "metrics_at": "2026-12-27T06:32:47Z"
     },
     {
       "name": "openblops-nx",
