@@ -185,9 +185,9 @@
       "size": 2502180,
       "stars": 11,
       "activity_score": 67,
-      "metrics_at": "2026-12-27T20:48:35Z",
+      "metrics_at": "2026-12-28T01:23:18Z",
       "published": 1795065581,
-      "downloads": 91
+      "downloads": 92
     },
     {
       "name": "dr-robotniks-ring-racers",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 71,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "metrics_at": "2026-12-28T01:23:18Z",
       "published": 1796250808,
-      "downloads": 128
+      "downloads": 129
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -319,8 +319,8 @@
       "size": 364711,
       "stars": 3,
       "activity_score": 68,
-      "downloads": 277,
-      "metrics_at": "2026-12-27T19:09:01Z"
+      "downloads": 279,
+      "metrics_at": "2026-12-28T01:23:18Z"
     },
     {
       "name": "openrac",
@@ -384,10 +384,10 @@
       "archive_sha256": "609429104ee1801e1ed4e9eb64d646610efe2439966cfe5d601db4d272b75e43",
       "size": 28663955,
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
-      "stars": 62,
+      "stars": 63,
       "activity_score": 74,
       "downloads": 32,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "metrics_at": "2026-12-28T01:23:18Z",
       "published": 1798069826
     }
   ]

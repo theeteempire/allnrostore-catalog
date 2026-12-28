@@ -18,8 +18,8 @@
       "category": "system",
       "stars": 101,
       "activity_score": 89,
-      "downloads": 1390,
-      "metrics_at": "2026-12-27T23:15:21Z"
+      "downloads": 1392,
+      "metrics_at": "2026-12-28T01:23:18Z"
     },
     {
       "name": "brewstore",
@@ -39,8 +39,8 @@
       "category": "system",
       "stars": 37,
       "activity_score": 87,
-      "downloads": 504,
-      "metrics_at": "2026-12-27T23:15:21Z",
+      "downloads": 506,
+      "metrics_at": "2026-12-28T01:23:18Z",
       "size": 1056064,
       "published": 1797362876
     },
@@ -152,8 +152,8 @@
       "category": "system",
       "stars": 49,
       "activity_score": 90,
-      "downloads": 1293,
-      "metrics_at": "2026-12-27T23:15:21Z"
+      "downloads": 1298,
+      "metrics_at": "2026-12-28T01:23:18Z"
     },
     {
       "name": "Moader",
@@ -198,8 +198,8 @@
       "published": 1798253710,
       "stars": 97,
       "activity_score": 82,
-      "downloads": 68,
-      "metrics_at": "2026-12-27T23:15:21Z"
+      "downloads": 69,
+      "metrics_at": "2026-12-28T01:23:18Z"
     },
     {
       "name": "nhse",
@@ -491,8 +491,8 @@
       "published": 1796362950,
       "stars": 47,
       "activity_score": 89,
-      "downloads": 815,
-      "metrics_at": "2026-12-27T23:15:21Z"
+      "downloads": 819,
+      "metrics_at": "2026-12-28T01:23:18Z"
     },
     {
       "name": "allnrostore",
@@ -563,8 +563,8 @@
       "category": "emulator",
       "stars": 21,
       "activity_score": 85,
-      "downloads": 458,
-      "metrics_at": "2026-12-27T23:15:21Z",
+      "downloads": 459,
+      "metrics_at": "2026-12-28T01:23:18Z",
       "published": 1796768990
     },
     {
@@ -608,8 +608,8 @@
       "category": "emulator",
       "stars": 7,
       "activity_score": 75,
-      "downloads": 60,
-      "metrics_at": "2026-12-27T23:15:21Z",
+      "downloads": 65,
+      "metrics_at": "2026-12-28T01:23:18Z",
       "size": 21616166,
       "published": 1798285288
     },
@@ -631,8 +631,8 @@
       "category": "emulator",
       "stars": 196,
       "activity_score": 91,
-      "downloads": 320,
-      "metrics_at": "2026-12-27T23:15:21Z",
+      "downloads": 322,
+      "metrics_at": "2026-12-28T01:23:18Z",
       "size": 90418688,
       "published": 1797552789
     },
@@ -676,8 +676,8 @@
       "category": "media",
       "stars": 4,
       "activity_score": 73,
-      "downloads": 266,
-      "metrics_at": "2026-12-27T00:00:45Z"
+      "downloads": 267,
+      "metrics_at": "2026-12-28T01:23:18Z"
     },
     {
       "name": "KaiReader",
@@ -719,10 +719,10 @@
       "category": "media",
       "stars": 18,
       "activity_score": 84,
-      "metrics_at": "2026-12-27T23:15:21Z",
+      "metrics_at": "2026-12-28T01:23:18Z",
       "size": 46332206,
       "published": 1796671247,
-      "downloads": 433,
+      "downloads": 435,
       "install_as": "sdmc:/switch/kaitube-beta0.0.2.nro"
     },
     {
@@ -743,8 +743,8 @@
       "category": "media",
       "stars": 14,
       "activity_score": 77,
-      "downloads": 308,
-      "metrics_at": "2026-12-27T15:28:28Z"
+      "downloads": 309,
+      "metrics_at": "2026-12-28T01:23:18Z"
     },
     {
       "name": "nx2-torrent-player",
@@ -850,8 +850,8 @@
       "category": "network",
       "stars": 25,
       "activity_score": 79,
-      "downloads": 87,
-      "metrics_at": "2026-12-27T23:15:21Z",
+      "downloads": 89,
+      "metrics_at": "2026-12-28T01:23:18Z",
       "published": 1798196179
     },
     {
@@ -870,10 +870,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/chromium-nx2.jpg",
       "source": "Curated",
       "category": "network",
-      "stars": 121,
+      "stars": 122,
       "activity_score": 87,
-      "downloads": 942,
-      "metrics_at": "2026-12-27T23:15:21Z"
+      "downloads": 945,
+      "metrics_at": "2026-12-28T01:23:18Z"
     },
     {
       "name": "netsurf-switch2",
@@ -935,8 +935,8 @@
       "category": "network",
       "stars": 42,
       "activity_score": 86,
-      "downloads": 413,
-      "metrics_at": "2026-12-27T23:15:21Z",
+      "downloads": 415,
+      "metrics_at": "2026-12-28T01:23:18Z",
       "size": 489416,
       "published": 1797507985
     },
@@ -1104,8 +1104,8 @@
       "category": "ports",
       "stars": 17,
       "activity_score": 77,
-      "downloads": 61,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "downloads": 62,
+      "metrics_at": "2026-12-28T01:23:18Z",
       "install_as": "sdmc:/switch/kaikart/kaikart.nro",
       "size": 2349978,
       "published": 1797633120
@@ -1194,8 +1194,8 @@
       "category": "ports",
       "stars": 8,
       "activity_score": 71,
-      "downloads": 19,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "downloads": 20,
+      "metrics_at": "2026-12-28T01:23:18Z",
       "size": 11673992,
       "published": 1798081409
     },
@@ -1310,8 +1310,8 @@
       "category": "other",
       "stars": 5,
       "activity_score": 76,
-      "downloads": 116,
-      "metrics_at": "2026-12-27T19:09:01Z",
+      "downloads": 117,
+      "metrics_at": "2026-12-28T01:23:18Z",
       "size": 18085317,
       "published": 1796272485
     },
@@ -1395,10 +1395,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/toronja-switch2.jpg",
       "source": "Curated",
       "category": "emulator",
-      "stars": 16,
+      "stars": 17,
       "activity_score": 76,
-      "downloads": 204,
-      "metrics_at": "2026-12-27T20:48:35Z"
+      "downloads": 205,
+      "metrics_at": "2026-12-28T01:23:18Z"
     },
     {
       "name": "uninstalled-ButtonBreakSwitch2",
@@ -1504,8 +1504,8 @@
       "size": 22361205,
       "stars": 28,
       "activity_score": 85,
-      "downloads": 364,
-      "metrics_at": "2026-12-27T23:15:21Z",
+      "downloads": 367,
+      "metrics_at": "2026-12-28T01:23:18Z",
       "source": "Curated",
       "shortcut": true
     },
@@ -1552,8 +1552,8 @@
       "published": 1796253465,
       "stars": 40,
       "activity_score": 87,
-      "downloads": 517,
-      "metrics_at": "2026-12-27T19:09:01Z"
+      "downloads": 518,
+      "metrics_at": "2026-12-28T01:23:18Z"
     },
     {
       "name": "firefox-ounce",
@@ -1576,8 +1576,8 @@
       "published": 1796335710,
       "stars": 11,
       "activity_score": 82,
-      "downloads": 363,
-      "metrics_at": "2026-12-27T23:15:21Z"
+      "downloads": 365,
+      "metrics_at": "2026-12-28T01:23:18Z"
     },
     {
       "name": "nx2-exfat-installer",
@@ -1616,9 +1616,9 @@
       "target": "sdmc:/switch/NS2xUSBDirect",
       "install_as": "sdmc:/switch/NS2xUSBDirect/NS2xUSBDirect.nro",
       "stars": 17,
-      "metrics_at": "2026-12-27T23:15:21Z",
+      "metrics_at": "2026-12-28T01:23:18Z",
       "activity_score": 85,
-      "downloads": 718
+      "downloads": 720
     },
     {
       "name": "seedswap",
@@ -1638,8 +1638,8 @@
       "category": "system",
       "stars": 167,
       "activity_score": 92,
-      "downloads": 579,
-      "metrics_at": "2026-12-27T23:15:21Z",
+      "downloads": 582,
+      "metrics_at": "2026-12-28T01:23:18Z",
       "size": 2623582,
       "published": 1797960869
     },
@@ -1877,13 +1877,13 @@
       "install_as": "sdmc:/switch/cemu-nx2-nagaa95/cemu-nx2.nro",
       "category": "emulator",
       "stars": 255,
-      "downloads": 254,
+      "downloads": 256,
       "published": 1797535276,
       "icon": "https://raw.githubusercontent.com/NaGaa95/Cemu-nx/1.3.6/dist/switch/icon.jpg",
       "pin_asset": true,
       "compatibility_source": "Official Switch 2 release / community listing",
       "activity_score": 90,
-      "metrics_at": "2026-12-27T23:15:21Z"
+      "metrics_at": "2026-12-28T01:23:18Z"
     },
     {
       "name": "dolphin-nx2-nagaa95",
@@ -1902,12 +1902,12 @@
       "install_as": "sdmc:/switch/dolphin-nx2-nagaa95/dolphin-nx2.nro",
       "category": "emulator",
       "stars": 218,
-      "downloads": 482,
+      "downloads": 483,
       "published": 1797541387,
       "pin_asset": true,
       "compatibility_source": "Official Switch 2 release / community listing",
       "activity_score": 92,
-      "metrics_at": "2026-12-27T23:15:21Z"
+      "metrics_at": "2026-12-28T01:23:18Z"
     },
     {
       "name": "kirikiroid2-nx2",

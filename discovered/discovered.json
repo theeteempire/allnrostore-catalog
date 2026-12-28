@@ -62,8 +62,8 @@
       "size": 556722,
       "stars": 35,
       "activity_score": 81,
-      "downloads": 521,
-      "metrics_at": "2026-12-27T23:15:21Z"
+      "downloads": 522,
+      "metrics_at": "2026-12-28T01:23:18Z"
     },
     {
       "name": "sw2-nro-forwarder",
@@ -124,9 +124,9 @@
       "published": 1797786513,
       "size": 30412977,
       "stars": 0,
-      "activity_score": 60,
-      "downloads": 22,
-      "metrics_at": "2026-12-27T06:32:47Z"
+      "activity_score": 61,
+      "downloads": 23,
+      "metrics_at": "2026-12-28T01:23:18Z"
     }
   ]
 }
