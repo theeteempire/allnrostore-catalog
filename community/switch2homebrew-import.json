@@ -73,8 +73,8 @@
       "size": 43124194,
       "stars": 4,
       "activity_score": 66,
-      "downloads": 171,
-      "metrics_at": "2026-12-28T03:17:45Z"
+      "downloads": 172,
+      "metrics_at": "2026-12-28T04:39:33Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -96,8 +96,8 @@
       "member": "GravityRush-NX2-v1.0.0/switch/gravityrush/GravityRush.nro",
       "stars": 8,
       "activity_score": 68,
-      "downloads": 161,
-      "metrics_at": "2026-12-27T00:57:06Z"
+      "downloads": 162,
+      "metrics_at": "2026-12-28T04:39:33Z"
     },
     {
       "name": "lost-odyssey-recomp",
@@ -119,9 +119,9 @@
       "member": "switch/LostOdysseyRecomp/LostOdysseyRecomp.nro",
       "stars": 3,
       "activity_score": 66,
-      "metrics_at": "2026-12-27T13:58:06Z",
+      "metrics_at": "2026-12-28T04:39:33Z",
       "published": 1797911714,
-      "downloads": 37
+      "downloads": 40
     },
     {
       "name": "donkey-kong-country-2-and-3",
@@ -185,9 +185,9 @@
       "size": 2502180,
       "stars": 11,
       "activity_score": 67,
-      "metrics_at": "2026-12-28T01:23:18Z",
+      "metrics_at": "2026-12-28T04:39:33Z",
       "published": 1795065581,
-      "downloads": 92
+      "downloads": 93
     },
     {
       "name": "dr-robotniks-ring-racers",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 68,
-      "downloads": 237,
-      "metrics_at": "2026-12-27T23:15:21Z"
+      "downloads": 240,
+      "metrics_at": "2026-12-28T04:39:33Z"
     },
     {
       "name": "xstarbound",
@@ -254,8 +254,8 @@
       "size": 58013138,
       "stars": 1,
       "activity_score": 67,
-      "downloads": 376,
-      "metrics_at": "2026-12-28T03:17:45Z"
+      "downloads": 377,
+      "metrics_at": "2026-12-28T04:39:33Z"
     },
     {
       "name": "ouncedonut-and-bad-apple",
@@ -298,8 +298,8 @@
       "member": "GMCA-switch2.nro",
       "stars": 174,
       "activity_score": 79,
-      "downloads": 241,
-      "metrics_at": "2026-12-27T13:58:06Z"
+      "downloads": 242,
+      "metrics_at": "2026-12-28T04:39:33Z"
     },
     {
       "name": "force-internal-speakers",
@@ -384,10 +384,10 @@
       "archive_sha256": "609429104ee1801e1ed4e9eb64d646610efe2439966cfe5d601db4d272b75e43",
       "size": 28663955,
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
-      "stars": 63,
+      "stars": 64,
       "activity_score": 74,
-      "downloads": 32,
-      "metrics_at": "2026-12-28T01:23:18Z",
+      "downloads": 33,
+      "metrics_at": "2026-12-28T04:39:33Z",
       "published": 1798069826
     }
   ]
