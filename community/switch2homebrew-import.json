@@ -73,8 +73,8 @@
       "size": 43124194,
       "stars": 4,
       "activity_score": 66,
-      "downloads": 173,
-      "metrics_at": "2026-12-28T12:26:00Z"
+      "downloads": 175,
+      "metrics_at": "2026-12-28T20:55:58Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -96,8 +96,8 @@
       "member": "GravityRush-NX2-v1.0.0/switch/gravityrush/GravityRush.nro",
       "stars": 8,
       "activity_score": 68,
-      "downloads": 162,
-      "metrics_at": "2026-12-28T04:39:33Z"
+      "downloads": 165,
+      "metrics_at": "2026-12-28T20:55:58Z"
     },
     {
       "name": "lost-odyssey-recomp",
@@ -119,9 +119,9 @@
       "member": "switch/LostOdysseyRecomp/LostOdysseyRecomp.nro",
       "stars": 3,
       "activity_score": 67,
-      "metrics_at": "2026-12-28T12:26:00Z",
+      "metrics_at": "2026-12-28T20:55:58Z",
       "published": 1797911714,
-      "downloads": 43
+      "downloads": 44
     },
     {
       "name": "donkey-kong-country-2-and-3",
@@ -163,9 +163,9 @@
       "size": 13054303,
       "stars": 11,
       "activity_score": 73,
-      "metrics_at": "2026-12-28T09:58:53Z",
+      "metrics_at": "2026-12-28T20:55:58Z",
       "published": 1795909084,
-      "downloads": 129
+      "downloads": 130
     },
     {
       "name": "metroid-zero-mission-nx",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 68,
-      "downloads": 242,
-      "metrics_at": "2026-12-28T09:58:53Z"
+      "downloads": 243,
+      "metrics_at": "2026-12-28T20:55:58Z"
     },
     {
       "name": "xstarbound",
@@ -298,8 +298,8 @@
       "member": "GMCA-switch2.nro",
       "stars": 174,
       "activity_score": 79,
-      "downloads": 244,
-      "metrics_at": "2026-12-28T12:26:00Z"
+      "downloads": 245,
+      "metrics_at": "2026-12-28T20:55:58Z"
     },
     {
       "name": "force-internal-speakers",
@@ -385,9 +385,9 @@
       "size": 28663955,
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
       "stars": 65,
-      "activity_score": 74,
-      "downloads": 37,
-      "metrics_at": "2026-12-28T13:53:55Z",
+      "activity_score": 75,
+      "downloads": 44,
+      "metrics_at": "2026-12-28T20:55:58Z",
       "published": 1798069826
     }
   ]
