@@ -62,8 +62,8 @@
       "category": "system",
       "stars": 20,
       "activity_score": 86,
-      "downloads": 734,
-      "metrics_at": "2026-12-28T12:26:00Z",
+      "downloads": 735,
+      "metrics_at": "2026-12-28T13:53:55Z",
       "size": 21403221,
       "published": 1796391229
     },
@@ -198,8 +198,8 @@
       "published": 1798253710,
       "stars": 98,
       "activity_score": 83,
-      "downloads": 76,
-      "metrics_at": "2026-12-28T12:26:00Z"
+      "downloads": 77,
+      "metrics_at": "2026-12-28T13:53:55Z"
     },
     {
       "name": "nhse",
@@ -244,10 +244,10 @@
       "install_as": "sdmc:/switch/nx2-flow/nx2-flow.nro",
       "size": 7231867,
       "published": 1796091096,
-      "stars": 222,
+      "stars": 224,
       "activity_score": 71,
       "downloads": 244,
-      "metrics_at": "2026-12-28T09:58:53Z"
+      "metrics_at": "2026-12-28T13:53:55Z"
     },
     {
       "name": "PKForge",
@@ -336,8 +336,8 @@
       "category": "emulator",
       "stars": 30,
       "activity_score": 82,
-      "downloads": 714,
-      "metrics_at": "2026-12-28T12:26:00Z"
+      "downloads": 715,
+      "metrics_at": "2026-12-28T13:53:55Z"
     },
     {
       "name": "dolphin",
@@ -357,8 +357,8 @@
       "category": "emulator",
       "stars": 22,
       "activity_score": 81,
-      "downloads": 710,
-      "metrics_at": "2026-12-28T12:26:00Z"
+      "downloads": 711,
+      "metrics_at": "2026-12-28T13:53:55Z"
     },
     {
       "name": "eden-switch2",
@@ -379,8 +379,8 @@
       "category": "emulator",
       "stars": 35,
       "activity_score": 85,
-      "downloads": 1345,
-      "metrics_at": "2026-12-28T12:26:00Z"
+      "downloads": 1347,
+      "metrics_at": "2026-12-28T13:53:55Z"
     },
     {
       "name": "mgba",
@@ -563,8 +563,8 @@
       "category": "emulator",
       "stars": 21,
       "activity_score": 85,
-      "downloads": 464,
-      "metrics_at": "2026-12-28T12:26:00Z",
+      "downloads": 466,
+      "metrics_at": "2026-12-28T13:53:55Z",
       "published": 1796768990
     },
     {
@@ -631,8 +631,8 @@
       "category": "emulator",
       "stars": 196,
       "activity_score": 91,
-      "downloads": 328,
-      "metrics_at": "2026-12-28T12:26:00Z",
+      "downloads": 330,
+      "metrics_at": "2026-12-28T13:53:55Z",
       "size": 90418688,
       "published": 1797552789
     },
@@ -719,10 +719,10 @@
       "category": "media",
       "stars": 18,
       "activity_score": 84,
-      "metrics_at": "2026-12-28T12:26:00Z",
+      "metrics_at": "2026-12-28T13:53:55Z",
       "size": 46332206,
       "published": 1796671247,
-      "downloads": 440,
+      "downloads": 441,
       "install_as": "sdmc:/switch/kaitube-beta0.0.2.nro"
     },
     {
@@ -870,10 +870,10 @@
       "icon": "https://raw.githubusercontent.com/theeteempire/sw2store-catalog/main/icons/chromium-nx2.jpg",
       "source": "Curated",
       "category": "network",
-      "stars": 122,
+      "stars": 123,
       "activity_score": 87,
-      "downloads": 955,
-      "metrics_at": "2026-12-28T12:26:00Z"
+      "downloads": 956,
+      "metrics_at": "2026-12-28T13:53:55Z"
     },
     {
       "name": "netsurf-switch2",
@@ -935,8 +935,8 @@
       "category": "network",
       "stars": 42,
       "activity_score": 87,
-      "downloads": 428,
-      "metrics_at": "2026-12-28T12:26:00Z",
+      "downloads": 429,
+      "metrics_at": "2026-12-28T13:53:55Z",
       "size": 489416,
       "published": 1797507985
     },
@@ -1217,8 +1217,8 @@
       "category": "ports",
       "stars": 118,
       "activity_score": 89,
-      "downloads": 412,
-      "metrics_at": "2026-12-28T12:26:00Z",
+      "downloads": 413,
+      "metrics_at": "2026-12-28T13:53:55Z",
       "install_as": "sdmc:/switch/nx2-brerun/nx2-brerun.nro",
       "size": 41525164,
       "published": 1797798594
@@ -1245,10 +1245,10 @@
       "install_as": "sdmc:/switch/nx2-flow/nx2-game.nro",
       "size": 7231867,
       "published": 1796091096,
-      "stars": 222,
+      "stars": 224,
       "activity_score": 71,
       "downloads": 244,
-      "metrics_at": "2026-12-28T09:58:53Z"
+      "metrics_at": "2026-12-28T13:53:55Z"
     },
     {
       "name": "openrct2",
@@ -1504,8 +1504,8 @@
       "size": 22361205,
       "stars": 28,
       "activity_score": 85,
-      "downloads": 370,
-      "metrics_at": "2026-12-28T09:58:53Z",
+      "downloads": 372,
+      "metrics_at": "2026-12-28T13:53:55Z",
       "source": "Curated",
       "shortcut": true
     },
@@ -1576,8 +1576,8 @@
       "published": 1796335710,
       "stars": 11,
       "activity_score": 82,
-      "downloads": 370,
-      "metrics_at": "2026-12-28T12:26:00Z"
+      "downloads": 371,
+      "metrics_at": "2026-12-28T13:53:55Z"
     },
     {
       "name": "nx2-exfat-installer",
@@ -1616,9 +1616,9 @@
       "target": "sdmc:/switch/NS2xUSBDirect",
       "install_as": "sdmc:/switch/NS2xUSBDirect/NS2xUSBDirect.nro",
       "stars": 17,
-      "metrics_at": "2026-12-28T09:58:53Z",
+      "metrics_at": "2026-12-28T13:53:55Z",
       "activity_score": 85,
-      "downloads": 731
+      "downloads": 733
     },
     {
       "name": "seedswap",
@@ -1638,8 +1638,8 @@
       "category": "system",
       "stars": 167,
       "activity_score": 92,
-      "downloads": 605,
-      "metrics_at": "2026-12-28T12:26:00Z",
+      "downloads": 609,
+      "metrics_at": "2026-12-28T13:53:55Z",
       "size": 2623582,
       "published": 1797960869
     },
@@ -1852,13 +1852,13 @@
       "install_as": "sdmc:/switch/90dns-tester-ounce/Switch_90DNS_tester.nro",
       "category": "network",
       "stars": 7,
-      "downloads": 1345,
+      "downloads": 1346,
       "published": 1794603998,
       "icon": "https://raw.githubusercontent.com/souldbminerr/90DNS-Tester/1.0.5-Ounce/appicon.jpg",
       "pin_asset": true,
       "compatibility_source": "Official Switch 2 release / community listing",
       "activity_score": 81,
-      "metrics_at": "2026-12-28T12:26:00Z"
+      "metrics_at": "2026-12-28T13:53:55Z"
     },
     {
       "name": "cemu-nx2-nagaa95",
@@ -1877,13 +1877,13 @@
       "install_as": "sdmc:/switch/cemu-nx2-nagaa95/cemu-nx2.nro",
       "category": "emulator",
       "stars": 255,
-      "downloads": 261,
+      "downloads": 262,
       "published": 1797535276,
       "icon": "https://raw.githubusercontent.com/NaGaa95/Cemu-nx/1.3.6/dist/switch/icon.jpg",
       "pin_asset": true,
       "compatibility_source": "Official Switch 2 release / community listing",
       "activity_score": 90,
-      "metrics_at": "2026-12-28T12:26:00Z"
+      "metrics_at": "2026-12-28T13:53:55Z"
     },
     {
       "name": "dolphin-nx2-nagaa95",
@@ -1902,12 +1902,12 @@
       "install_as": "sdmc:/switch/dolphin-nx2-nagaa95/dolphin-nx2.nro",
       "category": "emulator",
       "stars": 218,
-      "downloads": 500,
+      "downloads": 503,
       "published": 1797541387,
       "pin_asset": true,
       "compatibility_source": "Official Switch 2 release / community listing",
       "activity_score": 92,
-      "metrics_at": "2026-12-28T12:26:00Z"
+      "metrics_at": "2026-12-28T13:53:55Z"
     },
     {
       "name": "kirikiroid2-nx2",
@@ -1926,13 +1926,13 @@
       "install_as": "sdmc:/switch/kirikiroid2-nx2/kirikiroid2-nx2.nro",
       "category": "ports",
       "stars": 2,
-      "downloads": 27,
+      "downloads": 39,
       "published": 1796540686,
       "icon": "https://raw.githubusercontent.com/pdapandapda/Kirikiroid2-NX2/1.0.3/platforms/switch/icon.jpg",
       "pin_asset": true,
       "compatibility_source": "Official Switch 2 release / community listing",
-      "activity_score": 69,
-      "metrics_at": "2026-12-28T12:26:00Z"
+      "activity_score": 70,
+      "metrics_at": "2026-12-28T13:53:55Z"
     }
   ]
 }
