@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "catalog_version": "2.3.0",
-  "updated_at": "2026-12-29T13:59:30Z",
-  "count": 196,
+  "updated_at": "2026-12-29T19:28:24Z",
+  "count": 197,
   "categories": [
     {
       "id": "system",
@@ -1554,6 +1554,30 @@
       "downloads": 364,
       "metrics_at": "2026-12-29T12:50:47Z",
       "backup_url": "https://github.com/theeteempire/sw2store-backups/releases/download/nro-archive/nces-switch2__release__nces-switch2.nro"
+    },
+    {
+      "name": "nuplay-aurora",
+      "title": "NUPlay Aurora",
+      "author": "amariscalc / RikyXerez",
+      "description": "Switch 2 homebrew launcher, retro emulator library, cover art, file browser and USB MTP / Wi-Fi FTP. Manual installation required: extract NUPlay-Aurora-0.5.6-SD.zip from the official GitHub release to the SD root (includes shared resources and multiple NROs). Back up existing files. Catalog SHA-256 identifies the official SD ZIP. No verified one-click install.",
+      "url": "https://github.com/amariscalc/NUPlay",
+      "version": "0.5.6",
+      "release_tag": "v0.5.6",
+      "asset": "NUPlay-Aurora-0.5.6-SD.zip",
+      "sha256": "064e6b27ee4cae734086b3d924325c450a8978c71cd306e87ba79e53d1f5f695",
+      "size": 241745320,
+      "size_bytes": 241745320,
+      "local_only": true,
+      "shortcut": false,
+      "category": "emulator",
+      "target": "sdmc:/switch/NUPlay",
+      "install_as": "sdmc:/switch/NUPlay/NUPlay.nro",
+      "icon": "https://raw.githubusercontent.com/amariscalc/NUPlay/v0.5.6/source/v29/icon.jpg",
+      "stars": 13,
+      "downloads": 11,
+      "metrics_at": "2026-12-29T19:28:24Z",
+      "manual_download_url": "https://github.com/amariscalc/NUPlay/releases/download/v0.5.6/NUPlay-Aurora-0.5.6-SD.zip",
+      "source": "Curated"
     },
     {
       "name": "ouncesx2",
