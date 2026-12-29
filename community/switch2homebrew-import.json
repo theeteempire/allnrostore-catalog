@@ -119,9 +119,9 @@
       "member": "switch/LostOdysseyRecomp/LostOdysseyRecomp.nro",
       "stars": 3,
       "activity_score": 67,
-      "metrics_at": "2026-12-28T22:58:48Z",
+      "metrics_at": "2026-12-29T03:47:19Z",
       "published": 1797911714,
-      "downloads": 45
+      "downloads": 46
     },
     {
       "name": "donkey-kong-country-2-and-3",
@@ -140,8 +140,8 @@
       "sha256": "5d223b221e6dabd8b1ca1ff2bd082c06f53bc3b33f084e6eed8d1ef6972bff9a",
       "size": 15755714,
       "stars": 9,
-      "activity_score": 75,
-      "metrics_at": "2026-12-28T09:58:53Z",
+      "activity_score": 70,
+      "metrics_at": "2026-12-29T03:47:19Z",
       "published": 1795825464,
       "downloads": 184
     },
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 68,
-      "downloads": 244,
-      "metrics_at": "2026-12-28T22:58:48Z"
+      "downloads": 246,
+      "metrics_at": "2026-12-29T03:47:19Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 71,
-      "metrics_at": "2026-12-28T12:26:00Z",
+      "metrics_at": "2026-12-29T03:47:19Z",
       "published": 1796250808,
-      "downloads": 130
+      "downloads": 131
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -298,8 +298,8 @@
       "member": "GMCA-switch2.nro",
       "stars": 174,
       "activity_score": 79,
-      "downloads": 246,
-      "metrics_at": "2026-12-28T22:58:48Z"
+      "downloads": 248,
+      "metrics_at": "2026-12-29T03:47:19Z"
     },
     {
       "name": "force-internal-speakers",
@@ -384,10 +384,10 @@
       "archive_sha256": "609429104ee1801e1ed4e9eb64d646610efe2439966cfe5d601db4d272b75e43",
       "size": 28663955,
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
-      "stars": 65,
+      "stars": 66,
       "activity_score": 75,
-      "downloads": 44,
-      "metrics_at": "2026-12-28T20:55:58Z",
+      "downloads": 45,
+      "metrics_at": "2026-12-29T03:47:19Z",
       "published": 1798069826
     }
   ]
