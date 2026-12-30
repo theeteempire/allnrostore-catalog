@@ -73,8 +73,8 @@
       "size": 43124194,
       "stars": 4,
       "activity_score": 67,
-      "downloads": 189,
-      "metrics_at": "2026-12-30T17:49:00Z"
+      "downloads": 192,
+      "metrics_at": "2026-12-30T23:48:06Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -95,9 +95,9 @@
       "size": 18087287,
       "member": "GravityRush-NX2-v1.0.0/switch/gravityrush/GravityRush.nro",
       "stars": 8,
-      "activity_score": 68,
-      "downloads": 168,
-      "metrics_at": "2026-12-30T09:35:57Z"
+      "activity_score": 69,
+      "downloads": 177,
+      "metrics_at": "2026-12-30T23:48:06Z"
     },
     {
       "name": "lost-odyssey-recomp",
@@ -119,9 +119,9 @@
       "member": "switch/LostOdysseyRecomp/LostOdysseyRecomp.nro",
       "stars": 3,
       "activity_score": 68,
-      "metrics_at": "2026-12-30T17:49:00Z",
+      "metrics_at": "2026-12-30T23:48:06Z",
       "published": 1797911714,
-      "downloads": 61
+      "downloads": 69
     },
     {
       "name": "donkey-kong-country-2-and-3",
@@ -185,9 +185,9 @@
       "size": 2502180,
       "stars": 11,
       "activity_score": 67,
-      "metrics_at": "2026-12-30T09:35:57Z",
+      "metrics_at": "2026-12-30T23:48:06Z",
       "published": 1795065581,
-      "downloads": 96
+      "downloads": 97
     },
     {
       "name": "dr-robotniks-ring-racers",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 68,
-      "downloads": 267,
-      "metrics_at": "2026-12-30T17:49:00Z"
+      "downloads": 276,
+      "metrics_at": "2026-12-30T23:48:06Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 72,
-      "metrics_at": "2026-12-30T17:49:00Z",
+      "metrics_at": "2026-12-30T23:48:06Z",
       "published": 1796250808,
-      "downloads": 140
+      "downloads": 148
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -254,8 +254,8 @@
       "size": 58013138,
       "stars": 2,
       "activity_score": 68,
-      "downloads": 392,
-      "metrics_at": "2026-12-30T17:49:00Z"
+      "downloads": 396,
+      "metrics_at": "2026-12-30T23:48:06Z"
     },
     {
       "name": "ouncedonut-and-bad-apple",
@@ -275,8 +275,8 @@
       "size": 24994521,
       "stars": 4,
       "activity_score": 67,
-      "downloads": 207,
-      "metrics_at": "2026-12-30T17:49:00Z"
+      "downloads": 211,
+      "metrics_at": "2026-12-30T23:48:06Z"
     },
     {
       "name": "gamepad-media-center-aggregator",
@@ -298,8 +298,8 @@
       "member": "GMCA-switch2.nro",
       "stars": 174,
       "activity_score": 79,
-      "downloads": 259,
-      "metrics_at": "2026-12-30T17:49:00Z"
+      "downloads": 264,
+      "metrics_at": "2026-12-30T23:48:06Z"
     },
     {
       "name": "force-internal-speakers",
@@ -319,8 +319,8 @@
       "size": 364711,
       "stars": 3,
       "activity_score": 68,
-      "downloads": 287,
-      "metrics_at": "2026-12-30T17:49:00Z"
+      "downloads": 288,
+      "metrics_at": "2026-12-30T23:48:06Z"
     },
     {
       "name": "openrac",
@@ -386,8 +386,8 @@
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
       "stars": 66,
       "activity_score": 76,
-      "downloads": 56,
-      "metrics_at": "2026-12-30T17:49:00Z",
+      "downloads": 63,
+      "metrics_at": "2026-12-30T23:48:06Z",
       "published": 1798069826
     }
   ]
