@@ -1,0 +1,26 @@
+{
+  "packages": [
+    {
+      "name": "iz2s-platform",
+      "title": "IZ2S Platform",
+      "author": "byizmysh",
+      "description": "Switch 2 homebrew platform with a console launcher and PC Linux control panel. Manual installation only: official SD archive includes shared loader files and hbmenu.nro; review prerequisites (firmware 23.0.1 and specified Civilization VII 1.0.0) and back up your SD setup. No automatic installation or replacement of boot files.",
+      "url": "https://github.com/byizmysh/IZ2S-Platform",
+      "version": "0.7.1",
+      "release_tag": "v0.7.1",
+      "asset": "iz2sciv-core-sd.zip",
+      "sha256": "2417ea3fe924679d81e40f0e58076e31fa8b11ea12c74e46e14988ed68e6531a",
+      "size": 91379947,
+      "size_bytes": 91379947,
+      "local_only": true,
+      "shortcut": false,
+      "protected": true,
+      "category": "system",
+      "icon": "https://raw.githubusercontent.com/byizmysh/IZ2S-Platform/v0.7.1/core/console/recovery/sd-app/icon.png",
+      "stars": 180,
+      "downloads": 19,
+      "metrics_at": "2026-12-30T00:00:00Z",
+      "manual_download_url": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.1"
+    }
+  ]
+}
