@@ -9,6 +9,11 @@ Output: switch2-safe-community-catalog.json at the repository root.
 """
 from __future__ import annotations
 
+if __package__:
+    from .retired_sources import retired
+else:
+    from retired_sources import retired
+
 import hashlib
 import json
 import re
@@ -64,6 +69,8 @@ def build() -> dict:
     seen_names = set()
     seen_urls = set()
     for pkg in packages:
+        if retired(pkg.get("url")) or retired(pkg.get("download_url")):
+            continue
         name = str(pkg.get("name") or "")
         path = install_path(pkg)
         marker = str(pkg.get("marker") or "")

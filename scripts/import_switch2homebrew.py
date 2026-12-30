@@ -6,6 +6,11 @@ installable package entries (direct NRO/ZIP release assets). Informational
 entries without a package are skipped.
 """
 from __future__ import annotations
+
+if __package__:
+    from .retired_sources import retired
+else:
+    from retired_sources import retired
 import json, os, re, hashlib, tempfile, zipfile, tarfile, urllib.request, urllib.parse
 from pathlib import Path
 
@@ -179,6 +184,8 @@ def main():
     skipped = []
     added = 0
     for app_id, repo_url in src.items():
+        if retired(repo_url):
+            continue
         e = entries.get(app_id)
         if not e:
             continue
@@ -278,6 +285,8 @@ def main():
     # (guides, PC tools, runtimes, demos). Keep them visible as local-only
     # reference entries so the catalog covers every Switch 2-specific project.
     for app_id, repo_url in src.items():
+        if retired(repo_url):
+            continue
         e = entries.get(app_id)
         if not e or isinstance(e.get('package'), dict) and e.get('package', {}).get('url'):
             continue

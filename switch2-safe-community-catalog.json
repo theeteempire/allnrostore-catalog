@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "count": 90,
+  "count": 89,
   "generated_from": "https://raw.githubusercontent.com/HerXayah/brewstore-repo/refs/heads/main/catalog.json",
   "filter": "protected paths excluded; SW2Transfer retained as updateable",
   "excluded": [
@@ -275,23 +275,6 @@
       "release_tag": "v2.0.3-switch2-1",
       "download_url": "https://github.com/wowilookgood/dusklight/releases/download/v2.0.3-switch2-1/dusklight.nro",
       "size": 58616767
-    },
-    {
-      "name": "ftpd-plugin",
-      "title": "FTPD Plugin",
-      "author": "NerdsMcGee",
-      "description": "FTP server plugin for kaiHEN.",
-      "version": "v1.0.0",
-      "url": "https://github.com/NerdsMcGee/kaihen-ftpd-plugin",
-      "asset": "kaihen-ftpd-plugin-v1.0.0.zip",
-      "target": "sdmc:/",
-      "marker": "sdmc:/kaihen/plugins/ftpd.nso",
-      "shortcut": false,
-      "sha256": "1b796fd08b2bd0ef9e981c7bb0ad70165aa33d961a428424993b1bd16163f086",
-      "published": 1794608342,
-      "release_tag": "v1.0.0",
-      "download_url": "https://github.com/NerdsMcGee/kaihen-ftpd-plugin/releases/download/v1.0.0/kaihen-ftpd-plugin-v1.0.0.zip",
-      "size": 61978
     },
     {
       "name": "gba-kaihen",

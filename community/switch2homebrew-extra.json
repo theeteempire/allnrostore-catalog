@@ -202,17 +202,6 @@
       "sha256": "276dc28ebedc8934c30b90cd438f04cf82dd204ee3099c84ada5f931fac1f194"
     },
     {
-      "name": "web-file-manager",
-      "title": "Web File Manager",
-      "author": "github",
-      "description": "Plugin de kaiHEN para gestionar archivos de la microSD desde un navegador en la red local. Es un plugin .nso sin protecci?n por contrase?a; no es un NRO instalable desde la tienda.",
-      "url": "https://github.com/OverkillLabs3/webmanager-nx2",
-      "category": "system",
-      "source": "Community",
-      "local_only": true,
-      "sha256": "56908252eeb1e070864b3f81d6f84df0223379cf2ec6b2d9b3dafd2d4c64866c"
-    },
-    {
       "name": "godot-switch2",
       "title": "Godot Editor & Export Templates",
       "author": "github",
