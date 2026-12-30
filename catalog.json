@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_version": "2.3.0",
-  "updated_at": "2026-12-30T00:11:57Z",
+  "updated_at": "2026-12-30T00:28:10Z",
   "count": 198,
   "categories": [
     {
@@ -246,7 +246,7 @@
       "name": "iz2s-platform",
       "title": "IZ2S Platform",
       "author": "byizmysh",
-      "description": "Switch 2 homebrew platform with a console launcher and PC Linux control panel. Manual installation only: official SD archive includes shared loader files and hbmenu.nro; review prerequisites (firmware 23.0.1 and specified Civilization VII 1.0.0) and back up your SD setup. No automatic installation or replacement of boot files.",
+      "description": "Switch 2 launcher and Linux PC panel. Install Package in AllNROStore 6.0.3+ verifies and copies the official SD ZIP without replacing differing files (including hbmenu and KaiHEN). Back up your SD; firmware 23.0.1 and specified Civilization VII 1.0.0 are required. Complete the official external Linux panel setup before use.",
       "url": "https://github.com/byizmysh/IZ2S-Platform",
       "version": "0.7.1",
       "release_tag": "v0.7.1",
@@ -263,7 +263,8 @@
       "downloads": 19,
       "metrics_at": "2026-12-30T00:00:00Z",
       "manual_download_url": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.1",
-      "source": "Curated"
+      "source": "Curated",
+      "install_mode": "package"
     },
     {
       "name": "iz2s-cheese",
@@ -1583,7 +1584,7 @@
       "name": "nuplay-aurora",
       "title": "NUPlay Aurora",
       "author": "amariscalc / RikyXerez",
-      "description": "Switch 2 homebrew launcher, retro emulator library, cover art, file browser and USB MTP / Wi-Fi FTP. Manual installation required: extract NUPlay-Aurora-0.5.6-SD.zip from the official GitHub release to the SD root (includes shared resources and multiple NROs). Back up existing files. Catalog SHA-256 identifies the official SD ZIP. No verified one-click install.",
+      "description": "Native Switch 2 launcher, emulator library, cover art, file browser and USB/Wi-Fi. Install Package in AllNROStore 6.0.3+ verifies and installs the official SD ZIP, including NROs and resources. Existing differing files are never replaced; resolve conflicts manually. Older store versions require manual installation.",
       "url": "https://github.com/amariscalc/NUPlay",
       "version": "0.5.6",
       "release_tag": "v0.5.6",
@@ -1601,7 +1602,8 @@
       "downloads": 11,
       "metrics_at": "2026-12-29T19:28:24Z",
       "manual_download_url": "https://github.com/amariscalc/NUPlay/releases/download/v0.5.6/NUPlay-Aurora-0.5.6-SD.zip",
-      "source": "Curated"
+      "source": "Curated",
+      "install_mode": "package"
     },
     {
       "name": "ouncesx2",

@@ -4,7 +4,7 @@
       "name": "iz2s-platform",
       "title": "IZ2S Platform",
       "author": "byizmysh",
-      "description": "Switch 2 homebrew platform with a console launcher and PC Linux control panel. Manual installation only: official SD archive includes shared loader files and hbmenu.nro; review prerequisites (firmware 23.0.1 and specified Civilization VII 1.0.0) and back up your SD setup. No automatic installation or replacement of boot files.",
+      "description": "Switch 2 launcher and Linux PC panel. Install Package in AllNROStore 6.0.3+ verifies and copies the official SD ZIP without replacing differing files (including hbmenu and KaiHEN). Back up your SD; firmware 23.0.1 and specified Civilization VII 1.0.0 are required. Complete the official external Linux panel setup before use.",
       "url": "https://github.com/byizmysh/IZ2S-Platform",
       "version": "0.7.1",
       "release_tag": "v0.7.1",
@@ -20,7 +20,8 @@
       "stars": 180,
       "downloads": 19,
       "metrics_at": "2026-12-30T00:00:00Z",
-      "manual_download_url": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.1"
+      "manual_download_url": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.1",
+      "install_mode": "package"
     }
   ]
 }
