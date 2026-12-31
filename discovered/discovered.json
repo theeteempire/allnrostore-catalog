@@ -20,8 +20,8 @@
       "size": 18974443,
       "stars": 2,
       "activity_score": 65,
-      "downloads": 40,
-      "metrics_at": "2026-12-31T15:29:33Z"
+      "downloads": 41,
+      "metrics_at": "2026-12-31T21:45:19Z"
     },
     {
       "name": "kaiphotos",
@@ -62,8 +62,8 @@
       "size": 556722,
       "stars": 38,
       "activity_score": 83,
-      "downloads": 569,
-      "metrics_at": "2026-12-31T15:29:33Z"
+      "downloads": 572,
+      "metrics_at": "2026-12-31T21:45:19Z"
     },
     {
       "name": "sw2-nro-forwarder",
@@ -83,8 +83,8 @@
       "size": 597176,
       "stars": 14,
       "activity_score": 76,
-      "downloads": 195,
-      "metrics_at": "2026-12-31T06:53:55Z"
+      "downloads": 197,
+      "metrics_at": "2026-12-31T21:45:19Z"
     },
     {
       "name": "Sons_of_Sparta_NX2",
@@ -92,20 +92,21 @@
       "author": "davidkalil10",
       "description": "Switch 2 homebrew published by davidkalil10 on GitHub.",
       "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2",
-      "version": "0.1.1",
-      "release_tag": "v0.1.1",
+      "version": "0.2.0",
+      "release_tag": "v0.2.0",
       "asset": "sons-of-sparta-nx2.nro",
-      "download_url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.1.1/sons-of-sparta-nx2.nro",
-      "sha256": "84a744e8e9e232433cd57364de44d69fa583f66b75dbc46a297d9eefdf03a269",
+      "download_url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.2.0/sons-of-sparta-nx2.nro",
+      "sha256": "a24589c8f8173c00b4d568d918bb1daad4e9a016e882188a2216ea147ef9db49",
       "icon": "https://github.com/davidkalil10.png?size=200",
       "target": "sdmc:/switch/Sons_of_Sparta_NX2",
       "category": "other",
-      "published": "1796907218",
-      "size": 18476599,
+      "published": 1798738977,
+      "size": 18656823,
       "stars": 5,
-      "activity_score": 65,
-      "downloads": 18,
-      "metrics_at": "2026-12-31T15:29:33Z"
+      "activity_score": 57,
+      "downloads": 1,
+      "metrics_at": "2026-12-31T21:45:19Z",
+      "size_bytes": 18656823
     },
     {
       "name": "SW2Tide",
