@@ -73,8 +73,8 @@
       "size": 43124194,
       "stars": 4,
       "activity_score": 67,
-      "downloads": 208,
-      "metrics_at": "2026-12-31T06:53:55Z"
+      "downloads": 218,
+      "metrics_at": "2026-12-31T15:29:33Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -96,8 +96,8 @@
       "member": "GravityRush-NX2-v1.0.0/switch/gravityrush/GravityRush.nro",
       "stars": 8,
       "activity_score": 69,
-      "downloads": 191,
-      "metrics_at": "2026-12-31T06:53:55Z"
+      "downloads": 204,
+      "metrics_at": "2026-12-31T15:29:33Z"
     },
     {
       "name": "lost-odyssey-recomp",
@@ -118,10 +118,10 @@
       "size": 182629946,
       "member": "switch/LostOdysseyRecomp/LostOdysseyRecomp.nro",
       "stars": 3,
-      "activity_score": 69,
-      "metrics_at": "2026-12-31T06:53:55Z",
+      "activity_score": 70,
+      "metrics_at": "2026-12-31T15:29:33Z",
       "published": 1797911714,
-      "downloads": 83
+      "downloads": 100
     },
     {
       "name": "donkey-kong-country-2-and-3",
@@ -141,9 +141,9 @@
       "size": 15755714,
       "stars": 9,
       "activity_score": 70,
-      "metrics_at": "2026-12-31T06:53:55Z",
+      "metrics_at": "2026-12-31T15:29:33Z",
       "published": 1795825464,
-      "downloads": 196
+      "downloads": 201
     },
     {
       "name": "donkey-kong-country-3",
@@ -163,9 +163,9 @@
       "size": 13054303,
       "stars": 11,
       "activity_score": 69,
-      "metrics_at": "2026-12-31T06:53:55Z",
+      "metrics_at": "2026-12-31T15:29:33Z",
       "published": 1795909084,
-      "downloads": 139
+      "downloads": 143
     },
     {
       "name": "metroid-zero-mission-nx",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 68,
-      "downloads": 292,
-      "metrics_at": "2026-12-31T06:53:55Z"
+      "downloads": 303,
+      "metrics_at": "2026-12-31T15:29:33Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 72,
-      "metrics_at": "2026-12-31T06:53:55Z",
+      "metrics_at": "2026-12-31T15:29:33Z",
       "published": 1796250808,
-      "downloads": 162
+      "downloads": 174
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -253,9 +253,9 @@
       "sha256": "47d456b3b221db54b6a2f8ada0d0c56549f90f9d0a8808df1ce1bb440256e30f",
       "size": 58013138,
       "stars": 2,
-      "activity_score": 68,
-      "downloads": 412,
-      "metrics_at": "2026-12-31T06:53:55Z"
+      "activity_score": 69,
+      "downloads": 422,
+      "metrics_at": "2026-12-31T15:29:33Z"
     },
     {
       "name": "ouncedonut-and-bad-apple",
@@ -275,8 +275,8 @@
       "size": 24994521,
       "stars": 4,
       "activity_score": 67,
-      "downloads": 227,
-      "metrics_at": "2026-12-31T06:53:55Z"
+      "downloads": 236,
+      "metrics_at": "2026-12-31T15:29:33Z"
     },
     {
       "name": "gamepad-media-center-aggregator",
@@ -296,10 +296,10 @@
       "archive_sha256": "a97bd6f5a4ae9fa96be36bc7fc6bdfa79d5de4fe38c6ad7e56908687003165f8",
       "size": 21482244,
       "member": "GMCA-switch2.nro",
-      "stars": 175,
+      "stars": 176,
       "activity_score": 79,
-      "downloads": 286,
-      "metrics_at": "2026-12-31T06:53:55Z"
+      "downloads": 302,
+      "metrics_at": "2026-12-31T15:29:33Z"
     },
     {
       "name": "force-internal-speakers",
@@ -319,8 +319,8 @@
       "size": 364711,
       "stars": 3,
       "activity_score": 68,
-      "downloads": 288,
-      "metrics_at": "2026-12-30T23:48:06Z"
+      "downloads": 289,
+      "metrics_at": "2026-12-31T15:29:33Z"
     },
     {
       "name": "openrac",
@@ -385,9 +385,9 @@
       "size": 28663955,
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
       "stars": 66,
-      "activity_score": 77,
-      "downloads": 84,
-      "metrics_at": "2026-12-31T06:53:55Z",
+      "activity_score": 78,
+      "downloads": 102,
+      "metrics_at": "2026-12-31T15:29:33Z",
       "published": 1798069826
     }
   ]
