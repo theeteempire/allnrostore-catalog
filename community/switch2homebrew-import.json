@@ -73,8 +73,8 @@
       "size": 43124194,
       "stars": 4,
       "activity_score": 68,
-      "downloads": 241,
-      "metrics_at": "2027-01-01T11:50:28Z"
+      "downloads": 249,
+      "metrics_at": "2027-01-01T18:42:26Z"
     },
     {
       "name": "gravity-rush-nx2",
@@ -95,9 +95,9 @@
       "size": 18087287,
       "member": "GravityRush-NX2-v1.0.0/switch/gravityrush/GravityRush.nro",
       "stars": 8,
-      "activity_score": 69,
-      "downloads": 233,
-      "metrics_at": "2027-01-01T11:50:28Z"
+      "activity_score": 70,
+      "downloads": 240,
+      "metrics_at": "2027-01-01T18:42:26Z"
     },
     {
       "name": "lost-odyssey-recomp",
@@ -118,10 +118,10 @@
       "size": 182629946,
       "member": "switch/LostOdysseyRecomp/LostOdysseyRecomp.nro",
       "stars": 3,
-      "activity_score": 70,
-      "metrics_at": "2027-01-01T11:50:28Z",
+      "activity_score": 71,
+      "metrics_at": "2027-01-01T18:42:26Z",
       "published": 1797911714,
-      "downloads": 132
+      "downloads": 140
     },
     {
       "name": "donkey-kong-country-2-and-3",
@@ -141,9 +141,9 @@
       "size": 15755714,
       "stars": 9,
       "activity_score": 70,
-      "metrics_at": "2027-01-01T02:24:43Z",
+      "metrics_at": "2027-01-01T18:42:26Z",
       "published": 1795825464,
-      "downloads": 204
+      "downloads": 207
     },
     {
       "name": "donkey-kong-country-3",
@@ -163,9 +163,9 @@
       "size": 13054303,
       "stars": 11,
       "activity_score": 69,
-      "metrics_at": "2027-01-01T10:39:23Z",
+      "metrics_at": "2027-01-01T18:42:26Z",
       "published": 1795909084,
-      "downloads": 147
+      "downloads": 152
     },
     {
       "name": "metroid-zero-mission-nx",
@@ -185,9 +185,9 @@
       "size": 2502180,
       "stars": 11,
       "activity_score": 68,
-      "metrics_at": "2027-01-01T10:39:23Z",
+      "metrics_at": "2027-01-01T18:42:26Z",
       "published": 1795065581,
-      "downloads": 100
+      "downloads": 102
     },
     {
       "name": "dr-robotniks-ring-racers",
@@ -209,8 +209,8 @@
       "member": "switch/ringracers-ounce/ringracers-ounce.nro",
       "stars": 3,
       "activity_score": 69,
-      "downloads": 333,
-      "metrics_at": "2027-01-01T11:50:28Z"
+      "downloads": 340,
+      "metrics_at": "2027-01-01T18:42:26Z"
     },
     {
       "name": "xstarbound",
@@ -232,9 +232,9 @@
       "member": "switch/xstarbound/xStarbound.nro",
       "stars": 5,
       "activity_score": 73,
-      "metrics_at": "2027-01-01T11:50:28Z",
+      "metrics_at": "2027-01-01T18:42:26Z",
       "published": 1796250808,
-      "downloads": 207
+      "downloads": 218
     },
     {
       "name": "cave-story-nxengine-evo",
@@ -254,8 +254,8 @@
       "size": 58013138,
       "stars": 2,
       "activity_score": 69,
-      "downloads": 445,
-      "metrics_at": "2027-01-01T11:50:28Z"
+      "downloads": 453,
+      "metrics_at": "2027-01-01T18:42:26Z"
     },
     {
       "name": "ouncedonut-and-bad-apple",
@@ -275,8 +275,8 @@
       "size": 24994521,
       "stars": 4,
       "activity_score": 68,
-      "downloads": 261,
-      "metrics_at": "2027-01-01T11:50:28Z"
+      "downloads": 268,
+      "metrics_at": "2027-01-01T18:42:26Z"
     },
     {
       "name": "gamepad-media-center-aggregator",
@@ -298,8 +298,8 @@
       "member": "GMCA-switch2.nro",
       "stars": 176,
       "activity_score": 80,
-      "downloads": 334,
-      "metrics_at": "2027-01-01T11:50:28Z"
+      "downloads": 342,
+      "metrics_at": "2027-01-01T18:42:26Z"
     },
     {
       "name": "force-internal-speakers",
@@ -319,8 +319,8 @@
       "size": 364711,
       "stars": 3,
       "activity_score": 68,
-      "downloads": 292,
-      "metrics_at": "2027-01-01T10:39:23Z"
+      "downloads": 294,
+      "metrics_at": "2027-01-01T18:42:26Z"
     },
     {
       "name": "openrac",
@@ -384,10 +384,10 @@
       "archive_sha256": "609429104ee1801e1ed4e9eb64d646610efe2439966cfe5d601db4d272b75e43",
       "size": 28663955,
       "member": "switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
-      "stars": 66,
+      "stars": 67,
       "activity_score": 79,
-      "downloads": 147,
-      "metrics_at": "2027-01-01T11:50:28Z",
+      "downloads": 154,
+      "metrics_at": "2027-01-01T18:42:26Z",
       "published": 1798069826
     }
   ]
