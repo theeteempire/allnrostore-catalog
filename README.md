@@ -1,6 +1,10 @@
-# SW2 Store catalog
+# Orbit Catalog
 
-الكتالوج الرسمي لتطبيق **SW2 Store** على Switch 2 + kaiHEN. التطبيق يقرأ
+> Official application catalog for [1ne Orbit](https://github.com/theeteempire/1ne-orbit). The new 1.0 generation is in development; existing catalog entries and update history are preserved.
+
+[Live catalog JSON](https://raw.githubusercontent.com/theeteempire/orbit-catalog/refs/heads/main/catalog.json)
+
+الكتالوج الرسمي لتطبيق **1ne Orbit** على Switch 2. الإصدار 1.0 من التطبيق قيد التطوير؛ تاريخ الكتالوج والروابط القديمة محفوظة. التطبيق يقرأ
 `catalog.json` من هذا المستودع عند كل تشغيل، ويعرض زر **Install / Update** لكل
 برنامج، ويتحقق من SHA-256 قبل التثبيت. الكتالوج مخصص لـ Switch 2 فقط.
 
@@ -49,9 +53,9 @@
 
 ## الاستخدام من الجهاز
 
-افتح SW2 Store، ثم **R** أو **X → Sync GitHub catalog** لتحديث القائمة فوراً.
+في الإصدارات السابقة، افتح تطبيق المتجر، ثم **R** أو **X → Sync GitHub catalog** لتحديث القائمة فوراً.
 بدون إعادة تثبيت NRO. في `repos.json` استخدم العنوان
-`https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/refs/heads/main/catalog.json`
+`https://raw.githubusercontent.com/theeteempire/orbit-catalog/refs/heads/main/catalog.json`
 لأن العنوان المختصر `/main/` أعاد نسخة قديمة مؤقتاً من CDN الخاص بـ GitHub.
 
 للتصفح: **Y** يبدّل فلتر الحالة، **ZL + يسار/يمين** أو **C/Z** يبدّلان التصنيف،
