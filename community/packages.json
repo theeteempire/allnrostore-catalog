@@ -92,10 +92,10 @@
       "size": 1140805,
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/nx2-ps5-save-sync.jpg",
       "category": "other",
-      "stars": 3,
+      "stars": 4,
       "activity_score": 64,
       "downloads": 22,
-      "metrics_at": "2027-01-01T10:39:23Z"
+      "metrics_at": "2027-01-01T20:06:34Z"
     },
     {
       "name": "LunaNX",
@@ -286,8 +286,8 @@
       "category": "ports",
       "stars": 201,
       "activity_score": 83,
-      "downloads": 133,
-      "metrics_at": "2027-01-01T18:42:26Z"
+      "downloads": 134,
+      "metrics_at": "2027-01-01T20:06:34Z"
     },
     {
       "name": "aw-nx",
@@ -356,10 +356,10 @@
       "size": 17677907,
       "icon": "https://raw.githubusercontent.com/theeteempire/allnrostore-catalog/main/icons/Moonlight-Switch.jpg",
       "category": "network",
-      "stars": 1769,
+      "stars": 1770,
       "activity_score": 80,
-      "downloads": 52818,
-      "metrics_at": "2027-01-01T18:42:26Z"
+      "downloads": 52842,
+      "metrics_at": "2027-01-01T20:06:34Z"
     },
     {
       "name": "plume-usb",
@@ -434,8 +434,8 @@
       "protected": false,
       "stars": 29,
       "activity_score": 82,
-      "downloads": 639,
-      "metrics_at": "2027-01-01T18:42:26Z"
+      "downloads": 640,
+      "metrics_at": "2027-01-01T20:06:34Z"
     },
     {
       "name": "reset-launch-version",
@@ -484,8 +484,8 @@
       "protected": false,
       "stars": 29,
       "activity_score": 78,
-      "downloads": 888,
-      "metrics_at": "2027-01-01T18:42:26Z"
+      "downloads": 893,
+      "metrics_at": "2027-01-01T20:06:34Z"
     },
     {
       "name": "VersionForge",
@@ -508,8 +508,8 @@
       "protected": false,
       "stars": 19,
       "activity_score": 80,
-      "downloads": 424,
-      "metrics_at": "2027-01-01T18:42:26Z"
+      "downloads": 427,
+      "metrics_at": "2027-01-01T20:06:34Z"
     },
     {
       "name": "ounce-mtp",
@@ -532,8 +532,8 @@
       "protected": false,
       "stars": 14,
       "activity_score": 75,
-      "downloads": 144,
-      "metrics_at": "2027-01-01T18:42:26Z"
+      "downloads": 147,
+      "metrics_at": "2027-01-01T20:06:34Z"
     },
     {
       "name": "kaihen-updater",
@@ -556,8 +556,8 @@
       "protected": false,
       "stars": 25,
       "activity_score": 79,
-      "downloads": 342,
-      "metrics_at": "2027-01-01T18:42:26Z",
+      "downloads": 344,
+      "metrics_at": "2027-01-01T20:06:34Z",
       "size_bytes": 417430
     },
     {
@@ -581,8 +581,8 @@
       "protected": false,
       "stars": 9,
       "activity_score": 74,
-      "downloads": 133,
-      "metrics_at": "2027-01-01T18:42:26Z"
+      "downloads": 134,
+      "metrics_at": "2027-01-01T20:06:34Z"
     },
     {
       "name": "kodi-ns2",
@@ -709,8 +709,8 @@
       "protected": false,
       "stars": 11,
       "activity_score": 74,
-      "downloads": 166,
-      "metrics_at": "2027-01-01T18:42:26Z"
+      "downloads": 169,
+      "metrics_at": "2027-01-01T20:06:34Z"
     },
     {
       "name": "kaiupdater",
@@ -1133,8 +1133,8 @@
       "protected": false,
       "stars": 7,
       "activity_score": 73,
-      "downloads": 151,
-      "metrics_at": "2027-01-01T18:42:26Z"
+      "downloads": 152,
+      "metrics_at": "2027-01-01T20:06:34Z"
     },
     {
       "name": "SMO-Downgrader-NS2",
@@ -1259,8 +1259,8 @@
       "protected": false,
       "stars": 0,
       "activity_score": 58,
-      "downloads": 10,
-      "metrics_at": "2026-12-27T13:58:06Z"
+      "downloads": 11,
+      "metrics_at": "2027-01-01T20:06:34Z"
     },
     {
       "name": "OunceDew-Valley",
@@ -1332,9 +1332,9 @@
       "size": 286776,
       "protected": false,
       "stars": 0,
-      "activity_score": 59,
-      "downloads": 72,
-      "metrics_at": "2027-01-01T18:42:26Z"
+      "activity_score": 60,
+      "downloads": 75,
+      "metrics_at": "2027-01-01T20:06:34Z"
     },
     {
       "name": "tsuki",
@@ -1482,8 +1482,8 @@
       "protected": false,
       "stars": 989,
       "activity_score": 90,
-      "downloads": 370,
-      "metrics_at": "2027-01-01T18:42:26Z"
+      "downloads": 374,
+      "metrics_at": "2027-01-01T20:06:34Z"
     },
     {
       "name": "sonic3air-s2",
@@ -1610,10 +1610,10 @@
       "published": 1798763003,
       "size": 9671655,
       "protected": false,
-      "stars": 1114,
+      "stars": 1115,
       "activity_score": 95,
-      "downloads": 5933,
-      "metrics_at": "2027-01-01T18:42:26Z"
+      "downloads": 6441,
+      "metrics_at": "2027-01-01T20:06:34Z"
     },
     {
       "name": "ounce-hbmenu",
