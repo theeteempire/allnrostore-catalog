@@ -62,8 +62,8 @@
       "size": 556722,
       "stars": 39,
       "activity_score": 83,
-      "downloads": 590,
-      "metrics_at": "2027-01-02T01:39:13Z"
+      "downloads": 597,
+      "metrics_at": "2027-01-02T07:28:51Z"
     },
     {
       "name": "sw2-nro-forwarder",
@@ -83,8 +83,8 @@
       "size": 597176,
       "stars": 14,
       "activity_score": 76,
-      "downloads": 202,
-      "metrics_at": "2027-01-02T00:27:04Z"
+      "downloads": 206,
+      "metrics_at": "2027-01-02T07:28:51Z"
     },
     {
       "name": "Sons_of_Sparta_NX2",
@@ -92,21 +92,21 @@
       "author": "davidkalil10",
       "description": "Switch 2 homebrew published by davidkalil10 on GitHub.",
       "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2",
-      "version": "0.2.1",
-      "release_tag": "v0.2.1",
+      "version": "0.2.3",
+      "release_tag": "v0.2.3",
       "asset": "sons-of-sparta-nx2.nro",
-      "download_url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.2.1/sons-of-sparta-nx2.nro",
-      "sha256": "eafd34ad56eff9b3b1e58352db18b6b8ac9e9bc0381548a8a15cf9288d7b26e3",
+      "download_url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.2.3/sons-of-sparta-nx2.nro",
+      "sha256": "0f5011f5e690618c259a50f998203abcd7977c5d308738af24a1c93c908a2592",
       "icon": "https://github.com/davidkalil10.png?size=200",
       "target": "sdmc:/switch/Sons_of_Sparta_NX2",
       "category": "other",
-      "published": 1798846490,
-      "size": 18660919,
+      "published": 1798874234,
+      "size": 18753083,
       "stars": 5,
-      "activity_score": 58,
-      "downloads": 2,
-      "metrics_at": "2027-01-02T01:39:13Z",
-      "size_bytes": 18660919
+      "activity_score": 55,
+      "downloads": 0,
+      "metrics_at": "2027-01-02T07:28:51Z",
+      "size_bytes": 18753083
     },
     {
       "name": "SW2Tide",
@@ -143,14 +143,14 @@
       "icon": "https://github.com/rodpad.png?size=200",
       "target": "sdmc:/switch/SW2XBOX",
       "category": "emulator",
-      "stars": 3,
-      "downloads": 20,
+      "stars": 6,
+      "downloads": 33,
       "published": "1798836330",
       "size": 51823804,
       "pin_asset": true,
       "discovery_sources": [],
-      "activity_score": 64,
-      "metrics_at": "2027-01-02T01:39:13Z"
+      "activity_score": 67,
+      "metrics_at": "2027-01-02T07:28:51Z"
     }
   ]
 }
