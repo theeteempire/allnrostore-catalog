@@ -20,8 +20,8 @@
       "size": 18974443,
       "stars": 2,
       "activity_score": 66,
-      "downloads": 45,
-      "metrics_at": "2027-01-01T18:42:26Z"
+      "downloads": 46,
+      "metrics_at": "2027-01-02T01:39:13Z"
     },
     {
       "name": "kaiphotos",
@@ -62,8 +62,8 @@
       "size": 556722,
       "stars": 39,
       "activity_score": 83,
-      "downloads": 589,
-      "metrics_at": "2027-01-02T00:27:04Z"
+      "downloads": 590,
+      "metrics_at": "2027-01-02T01:39:13Z"
     },
     {
       "name": "sw2-nro-forwarder",
@@ -103,9 +103,9 @@
       "published": 1798846490,
       "size": 18660919,
       "stars": 5,
-      "activity_score": 57,
-      "downloads": 1,
-      "metrics_at": "2027-01-02T00:27:04Z",
+      "activity_score": 58,
+      "downloads": 2,
+      "metrics_at": "2027-01-02T01:39:13Z",
       "size_bytes": 18660919
     },
     {
@@ -143,14 +143,14 @@
       "icon": "https://github.com/rodpad.png?size=200",
       "target": "sdmc:/switch/SW2XBOX",
       "category": "emulator",
-      "stars": 2,
-      "downloads": 15,
+      "stars": 3,
+      "downloads": 20,
       "published": "1798836330",
       "size": 51823804,
       "pin_asset": true,
       "discovery_sources": [],
-      "activity_score": 62,
-      "metrics_at": "2027-01-02T00:27:04Z"
+      "activity_score": 64,
+      "metrics_at": "2027-01-02T01:39:13Z"
     }
   ]
 }
