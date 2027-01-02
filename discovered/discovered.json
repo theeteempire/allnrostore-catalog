@@ -20,8 +20,8 @@
       "size": 18974443,
       "stars": 2,
       "activity_score": 66,
-      "downloads": 46,
-      "metrics_at": "2027-01-02T01:39:13Z"
+      "downloads": 47,
+      "metrics_at": "2027-01-02T08:31:33Z"
     },
     {
       "name": "kaiphotos",
@@ -62,8 +62,8 @@
       "size": 556722,
       "stars": 39,
       "activity_score": 83,
-      "downloads": 597,
-      "metrics_at": "2027-01-02T07:28:51Z"
+      "downloads": 600,
+      "metrics_at": "2027-01-02T08:31:33Z"
     },
     {
       "name": "sw2-nro-forwarder",
@@ -83,8 +83,8 @@
       "size": 597176,
       "stars": 14,
       "activity_score": 76,
-      "downloads": 206,
-      "metrics_at": "2027-01-02T07:28:51Z"
+      "downloads": 207,
+      "metrics_at": "2027-01-02T08:31:33Z"
     },
     {
       "name": "Sons_of_Sparta_NX2",
@@ -103,9 +103,9 @@
       "published": 1798874234,
       "size": 18753083,
       "stars": 5,
-      "activity_score": 55,
-      "downloads": 0,
-      "metrics_at": "2027-01-02T07:28:51Z",
+      "activity_score": 59,
+      "downloads": 3,
+      "metrics_at": "2027-01-02T08:31:33Z",
       "size_bytes": 18753083
     },
     {
@@ -144,13 +144,13 @@
       "target": "sdmc:/switch/SW2XBOX",
       "category": "emulator",
       "stars": 6,
-      "downloads": 33,
+      "downloads": 36,
       "published": "1798836330",
       "size": 51823804,
       "pin_asset": true,
       "discovery_sources": [],
       "activity_score": 67,
-      "metrics_at": "2027-01-02T07:28:51Z"
+      "metrics_at": "2027-01-02T08:31:33Z"
     }
   ]
 }
